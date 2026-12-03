@@ -1,0 +1,9 @@
+<!-- source: https://instinct.com/ | instinct | 2026-11-23 | retrieved: 2026-11-23 -->
+Instinct — homepage (instinct.com), retrieved 2026-11-23
+
+Instinct is a personal assistant that understands what you're working on and what's important to you.
+The interface is simple: there are no new interfaces. You can text or call it. It can use a phone and computer in the same way that you do.
+It can order ingredients for a new recipe, book a train home for the weekend, order groceries, send flowers to a friend, or find a court for the weekend.
+Copyright © 2026 Instinct
+
+[注] 首页为 JS 单页应用（HTML 仅约 1.6KB），此处为渲染后可读到的首屏文案全文；产品细节需以条款/隐私政策/播客与媒体实测为准。

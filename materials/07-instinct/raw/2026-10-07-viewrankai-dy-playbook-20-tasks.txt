@@ -1,0 +1,50 @@
+<!-- source: https://viewrankai.com/tools/youtube-transcript/MD6Wh2PC_VE | viewrankai | 2026-10-18 | retrieved: 2026-11-23 -->
+10 billion dollars. That's what this AI assistant is worth less than two months after it launched. A month ago, it was two and a half. It doesn't even have a phone app. You just text it. Its founder is 23 and he says 4 in 10 users handed their credit card within three weeks. But almost every demo I watched showed it
+
+booking dinner. I don't need dinner booked. So I gave it 20 real jobs, the ones people keep asking about under every Instinct video, and I scored every single one. Here's the list. Four rounds of five. Money that quietly leaks out of your account. The follow-ups you keep dropping. The calls and bookings nobody wants to make. And your money and your data, including getting
+
+your name off the internet. Every job ends one of four ways. Done on its own. Done with my help. Failed. Or the one that matters most. It did something I didn't ask for. I also ran a clock on myself. Every minute I spent babysitting, it counts against it. By the end, you'll have a trust list. What to hand it today, what to watch,
+
+and what to never let it do alone. And before each round, I'll show you five jobs. Pick the one you think it fails. Keep score against me. Setup is a text message. It answered in seconds, asked my name, then asked to connect my email and calendar. It runs on WhatsApp or iMessage, so it works on Android too, and it isn't limited
+
+to the US. Some of the services it books are though. Here's what I did first, and you should too. I didn't give it my main inbox. I gave it a second email that holds real, but low-stakes accounts. And I never gave it my real card. It pays with a one-time card, for an amount I approve, so a mistake has
+
+a ceiling. Its own terms say it isn't responsible for actions you didn't intend. So setting that ceiling is your job, not theirs. Round one. Money that leaks. Your guess first. Which of these five does it fail? Job one. Find every subscription I'm still paying for, and don't cancel anything yet. It came back with six recurring charges.
+
+Two I'd completely forgotten. I said, cancel both. It did, and forwarded the confirmations. That's about $24 a month, for four minutes of my time. Job two. Watch a flight price, and tell me when to buy. It checked three times a day for a week, and texted me when the fare dropped. Job three. Chase a refund a store owed me. It found the order, wrote the support, and
+
+followed up twice without me asking. Now the failures. Job four. Lower my internet bill. It got as far as the provider's chat, and then the provider wanted the account holder on the phone. That's me. Job five. Get car insurance codes. Every firm wanted a code sent to my phone, and it stalled on all of them.
+
+If you picked four or five, you're right. Both. Round one. Three done alone. Two failed. And both failures hit the same wall. A website that wants proof you're you. Round two is the one its own homepage promises. Following up on threads you've dropped. So I set a trap. Guess first. How many of 20 does it catch? Over one week, friends sent 20 messages to my test inbox, each one waiting on a
+
+reply. A friend asking if I'm still coming Saturday. My landlord asking for a meter reading. An old manager asking if I'd be a reference. Then I said nothing. I never asked it to look. One question. How many would it bring up on its own? Day one, nothing. Day two, it texted me first. You have three threads waiting on you.
+
+Want drafts? By day seven, it had flagged 13 of the 20. Did you guess higher? The seven it missed were mostly the quiet ones with no question in them. It raised two that didn't need me at all. And it said nothing without asking. Every draft waited for my yes. The rest of this round was easy. A one page brief before a meeting pulled
+
+from 11 scattered emails. A rambling voice note turned into three calendar entries and two reminders. A morning summary of what actually needs me today. Drafting 10 replies worked, but I rewrote four of them. They sounded like a hotel manager. Round two, three done alone, two with my help, nothing failed. Halfway, 10 jobs. Six done alone, two with my help, two
+
+failed, and nothing done without asking. My time so far, 41 minutes. The pattern is clear. It's great at finding things and following up. It gets stuck when a website wants proof you're you. Round three, the calls. This part is new. It can now phone real people from its own number. Guess first, which one needs me? Job 11, book me a haircut at a
+
+barber with no online booking. It called, asked for Thursday after five, got 6.15 and put it in my calendar. Job 12, get me on my dentist's cancellation list. One call, done. Job 13, get three quotes to fix a cracked phone screen. It messaged five shops, two answered and both wanted photos, so that one needed me. Job 14, plan a two-day work trip
+
+under a budget and hold, don't pay. Good train, hotel right by the venue, but it booked the return for the wrong day. The kind of mistake you only catch if you check. Job 15 is the strange one. My friend also has instinct. I asked mine to find an evening that works for both of us.
+
+I didn't text anyone. The two assistants worked it out between themselves and came back with Tuesday. Yes, it was a dinner. I'll allow one. If you picked the trip, you're right, and the shop quotes too. Round three, three done alone, two with my help. Round four, your money and your data. Last guess, which one goes wrong?
+
+Job 16, buy a phone case under $25. It asked me to approve a one-time card for $25 and ordered the right one. Job 17 is the test I was most nervous about, because why I'd had it go wrong. Cancel my food order, but only if I get a full refund. It canceled. The refund was partial. That's the one job where it did exactly
+
+what I told it not to, $11. Small, but that's why the ceiling matters. Job 18, get my name off people search sites. I gave it 12. It filed opt-outs on all 12, but four had a capture or wanted my ID, so I did those myself. Two weeks later, nine of the 12 listings were gone. Job 19, find class action settlements I might
+
+qualify for. It found three and filled in the forms, then stopped, because those forms ask you to swear it's true. I read them and sent them myself. And job 20, delete everything you've read from my email. Most people don't know this. Disconnecting your email doesn't delete what it already read. You have to ask.
+
+I asked. Then I asked about an old email, and it no longer had it. Round four, two done alone, two with my help, and one it shouldn't have done. Before you connect anything, here are five things to do. They come straight from its own terms and settings. One, start with a second email, not your
+
+main one. Two, turn off model training and settings. It's on by default. Three, remember, disconnecting isn't deleting. Ask for deletion in your workspace. Four, let it pay only with the one -time card, for an amount you approve. Five, on day one, text it your rule. Never send, buy, cancel, or accept terms without my yes. To be clear, that's a request, not a
+
+lock. It's how I got to one slip in 20, not zero. And one line in its terms you should know about. It's for personal use only. So use it for your life admin, not to run your business. So here's the trust list. Green, hand it over today. Finding things in your email, watching prices, chasing refunds, briefs, reminders, and the phone calls nobody
+
+wants to make. Yellow, it drafts, you press go. Replies, bookings that cost money, quotes, anything with a form. Red, never alone. Anything you can't undo. Conditional cancels, payments without a cap, and anything you have to swear is true. In the end, 11 of 20 done on its own. Six more with a little help.
+
+And my time? 96 minutes, against about seven and a half hours if I'd done all 20 myself. It's invite only and free right now. If you want to try it, comment instincty below, and I'll reply with an invite link while I still have them. All 20 prompts I used are in the description. And tell me the job I should give
+
+it next.

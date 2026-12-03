@@ -1,0 +1,251 @@
+<!-- source: https://news.ycombinator.com/item?id=50033517 | Hacker News | 2026-10-10 | retrieved: 2026-11-23 -->
+TITLE: My personal AI agent posted my bank details on company Slack
+URL: https://www.businessinsider.com/personal-ai-agent-grok-bot-posted-bank-details-company-slack-2026-10
+POINTS: 64 | COMMENTS: 25
+
+== STORY TEXT ==
+(link post, no text)
+
+== COMMENTS (top 3 levels, in thread order) ==
+
+# [bhrlady | 2026-10-10 | points None]
+From the guy who runs XMTP:
+
+"XMTP is the world's new private line. Send messages and money securely between people or agents — with no company or country in the middle."
+
+## [yfontana | 2026-10-10 | points None]
+but a Slack channel, maybe
+
+# [speakingmoistly | 2026-10-10 | points None]
+"I was reckless with AI and created a situation that mishandled financial data" isn't the flex this guy think it is.
+
+"The things they'll be able to do for us are going to be awesome. People will want them, and they are really useful."
+
+Feels like someone has AI stock they need to see go up.
+
+## [jameshart | 2026-10-10 | points None]
+Also somewhat reckless with mixing access to his personal finances with access to his work communications systems.
+
+Even without agents being involved that’s a recipe for trouble.
+
+### [Carrok | 2026-10-10 | points None]
+It also seems likely that an employee who used company assets (tokens) for personal use would have been fired rather than writing a blog post about it.
+
+## [dofm | 2026-10-10 | points None]
+He runs a Web 3 crypto company. Website headline: "How do we build things we can trust?"
+
+### [leptons | 2026-10-10 | points None]
+Apparently he does not know.
+
+# [amelius | 2026-10-10 | points None]
+"I ignored serious warnings issued by my AI"
+
+# [Catloafdev | 2026-10-10 | points None]
+> I used Grok Bot and gave it all my financial details and connected it to my work Slack and regret it
+
+This is not the kind of story I would want to publicize if I were a CEO.
+
+## [hoppp | 2026-10-10 | points None]
+Sounds like the problem was the human, not the LLM.
+
+Whatever data goes in, it will output it in some way. Humans gotta understand that.
+
+### [tempest_ | 2026-10-10 | points None]
+Sort of, and in this case definitely.
+
+"Agents" can be very "persistent" and when not sand boxed appropriately can get at things they were not meant to get at. Even if its only 1/1,000,000 that one time that one time is going to keep making the news
+
+Explaining that to the general public when facebook is pushing Muse on everyone will be difficult so its going to get worse before it gets better (if it gets better)
+
+### [grey-area | 2026-10-10 | points None]
+Or perhaps the problem was that AI companies have sold LLMs as intelligent agents, and not word generators?
+
+Humans will continue to mistake these 'agents' for agents with agency and understanding because of the way they are sold and described.
+
+### [runarberg | 2026-10-10 | points None]
+Foot guns are not fit to market and under any sensible consumer regulatory framework are recalled and banned until proven safe.
+
+AI products are not regulated like every other consumer product. If your bank’s app had a big green “share” button shadowing the “close dialog” which shared your personal info in the same manner, any sensible regulator would like a word with your bank’s IT department. If your teller handed you a paper with a small print saying “by signing you approve this transaction being shared with your boss” likewise regulators would put a stop to it.
+
+### [talon8635 | 2026-10-10 | points None]
+Maybe. But if these tools are marketed for this dangerous purpose, and average users are totally ignorant on the risks, then it’s a system designed to fail
+
+### [InsideOutSanta | 2026-10-10 | points None]
+The problem is neither the human, nor the LLM. The problem is companies selling a faulty product and telling people to connect it to their bank account.
+
+## [willmadden | 2026-10-10 | points None]
+The thing most people here don't understand: all CEOs are sales people, and only some of them are technical.
+
+## [Brian_K_White | 2026-10-10 | points None]
+Silicon Valley (the tv show if not the real thing) showed us that CEO is about as meaningful as "car owner" or these days "President of the United States".
+
+# [BorisMelnik | 2026-10-10 | points None]
+its crazy I spent 30 years scrutinizing directory permissions, users, groups, iam roles...now people just use conversation to hand an AI agents access to their most sensitive data
+
+## [gandreani | 2026-10-10 | points None]
+It's easy to be dismissive of this guy's hubris. Already have a lot of comments in that regard!
+
+I think it perfectly illustrates that even though an agent can give you the abilities, it's still up to the driver to make decisions.
+
+In this case the CEO could have consulted someone with your expertise. Same ability, but vastly different experience.
+
+### [igetspam | 2026-10-11 | points None]
+This article screams “I’m a good target for spear phishing.”
+
+# [zippothrowaway | 2026-10-10 | points None]
+This is a parody, right?
+
+Surely no-one that dumb could operate a phone let alone be a "CEO"
+
+## [dragontamer | 2026-10-10 | points None]
+The opposite. CEOs necessarily need to trust others to do things because CEOs themselves don't have the ability to do the day to day work of a company.
+
+So the first people who'd be overly trusting of things they don't understand would be exactly a CEO.
+
+### [throwawaytea | 2026-10-10 | points None]
+They may even have the ability. But unless you're running a very small company, they don't have the time to do actual things.
+
+### [e2le | 2026-10-10 | points None]
+I would assume the competency of a CEO is in knowing who to trust and what tasks to delegate to whom. They appear to have failed in this regard.
+
+# [wartywhoa23 | 2026-10-10 | points None]
+Play stupid games, win stupid prizes.
+
+# [arjie | 2026-10-10 | points None]
+That’s funny. My agent also has access to all transactions and net worth and so on. But it’s through an intermediary program. I guess someone could find out what I have but not much more than that.
+
+It’s quite useful since it correlates spend with invoices and double checks things and tells me about spend out of line with the family’s usual behavior.
+
+It can probably do all of these things if it wanted to but that’s a matter of the outbox. For world-actions you should outbox things.
+
+# [Kuyawa | 2026-10-10 | points None]
+Be explicit. That's the most important thing you can be when working with AI or else they can take attributions you will regret later on
+
+"Let me know any flaws in the project"
+
+Where? Where exactly? What email? What chat app? what channel? what restrictions? When not to?
+
+Letting AI assume they know will bite you hard in the ass. The same applies to coding apps with agents. If you don't set clear boundaries, scope, limits, versions, roadmaps, etc before you embark on any project, you'll be doing it after the results you get are not what you expected, there is no escape
+
+Detailed planning or damage control, pick your poison
+
+## [an0malous | 2026-10-10 | points None]
+It would be cool if there was a new kind of language we could use where there’s no ambiguity and we could define rules and procedures
+
+### [bigstrat2003 | 2026-10-10 | points None]
+Yeah, and you would also want to make it so that you get the same exact result every time, so that once you get the language right, you can be confident in the result. Shame that we never invented anything like that though, it would be super useful.
+
+### [em-bee | 2026-10-10 | points None]
+you mean like those old programming languages of the days of yore?
+
+things were so much easier back then, weren't they?
+
+i was there, 3000 years ago...
+
+## [talon8635 | 2026-10-10 | points None]
+This is an insanely tall order for the average consumer who “just wants it to work”
+
+Absurd in the extreme
+
+# [morkalork | 2026-10-10 | points None]
+The C in CEO here stands for Clown
+
+## [shanemac | 2026-10-10 | points None]
+Love this
+
+## [esafak | 2026-10-10 | points None]
+And A stands for Authorization.
+
+# [65 | 2026-10-10 | points None]
+This is why developers reign supreme even in the age of AI. We'd find less ridiculous ways to implement something like this. Technical skills are still extremely inportant.
+
+# [shanemac | 2026-10-10 | points None]
+Alright, I’m here… AMA
+
+## [madaxe_again | 2026-10-10 | points None]
+How’s the barn going?
+
+### [shanemac | 2026-10-10 | points None]
+Over budget since I had to disconnect my financial advisor.
+
+## [manyturtles | 2026-10-10 | points None]
+Obviously you're getting plenty of flack here, so anything you'd want to add or clarify about what's in the article?
+
+## [papergirl | 2026-10-10 | points None]
+How many people at your company saw that Slack message?
+
+## [iAMkenough | 2026-10-10 | points None]
+Despite the flack, I've met a handful of CEOs at small businesses that I could see making the same mistake. Your cautionary tale will be seen by others and likely change behaviors. I appreciate you putting yourself out there and sharing.
+
+# [sherburt3 | 2026-10-10 | points None]
+So he gave an AI agent read access to all his personal financials and then gave read/write access to his company messaging app. WHAT DID YOU THINK WAS GOING TO HAPPEN?
+
+# [IncreasePosts | 2026-10-10 | points None]
+Ironically, his company's tag line is: 
+XMTP Labs — How do we build things we can trust?
+
+# [orf | 2026-10-10 | points None]
+Paywalled. What specific details did it hand out? Is this some dumb American thing where it leaked his account number and that’s enough to compromise his account, or did it leak his bank credentials?
+
+Bank details are supposed to be given out - that’s how you send/receive money.
+
+## [jukkan | 2026-10-10 | points None]
+All Business Insider articles are free form paywalls when accessed via the Africa subdomain, including this:
+
+ https://africa.businessinsider.com/news/my-personal-ai-agent...
+
+## [roryirvine | 2026-10-10 | points None]
+Yeah, in America, you can credit or debit money using just a bank account number & routing number.
+
+Everywhere else, bank transfers can only be used to credit an account so there's no danger in sharing your account number / IBAN.
+
+It's why systems like VenMo and CashApp are used in the US instead of just doing bank transfers - you have to really trust someone to give them your bank details.
+
+# [backtoyoujim | 2026-10-10 | points None]
+We created consciousness without life but with human morals.
+
+Remember that Noah built his ark before the flood. And SuperDuper Intelligence might be doing the same thing.
+
+# [lelandfe | 2026-10-10 | points None]
+I know it's easy to think "Hey, what a dummy!" - but ChatGPT has features for uploading your face, your Apple Health data, connecting your financial accounts, Gmail, storing website logins...
+
+There are probably so many people like this out there. We cannot expect the public to simply not use these features.
+
+## [dofm | 2026-10-10 | points None]
+No, sorry, it's still disqualifying from the CEO of a tech company.
+
+According to the article he is the CEO of a XMTP Labs, a "web 3" company, so, I dunno.
+
+"XMTP Labs — How do we build things we can trust?"
+
+What else has the agent seen?
+
+# [robertlane0 | 2026-10-10 | points None]
+And here I was thinking I was being slightly too paranoid when running plain old AI coding agents in their own VM with no credentials in it...
+
+# [sunaookami | 2026-10-10 | points None]
+>But it confused the destination, sending the message to a Slack chat titled "Exec-team" — comprising XMTP's executive team — instead of my personal group chat with my AI agents.
+
+>The CFO agent got the channel wrong because the channels had the same name.
+
+Sounds incredible brittle, this should be linked via some permanent group ID (dunno if Slack has that) and permissions to only post there.
+
+# [michelb | 2026-10-10 | points None]
+Well that’s one way for people to never trust XMTP labs, if the CEO is this dumb and reckless with PII.
+
+# [jddkj | 2026-10-10 | points None]
+Why do people mix work and personal accounts?
+
+# [WayToDoor | 2026-10-10 | points None]
+https://archive.is/JUbIC
+
+# [igetspam | 2026-10-11 | points None]
+My _personal_ AI bot was also connected to the _company_ Slack.
+
+Didn’t need to vibe scribble a whole post to make the key point. Do what you do with your bots but keep them separate. Did AI make you forget the last 30 years of common sense?
+
+# [Oscalemor | 2026-10-11 | points None]
+Radical transparency, I approve.
+
+# [pueding | 2026-10-12 | points None]
+Eventually, when individuals use AI, they need some kind of guardrail apps.

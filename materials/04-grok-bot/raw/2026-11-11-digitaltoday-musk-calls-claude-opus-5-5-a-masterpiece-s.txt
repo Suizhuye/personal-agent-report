@@ -1,0 +1,101 @@
+<!-- source: https://www.digitaltoday.co.kr/en/view/124180/musk-calls-claude-opus-5-5-a-masterpiece-says-grok-4-8-wont-beat-it | digitaltoday | 2026-11-11 | retrieved: 2026-11-23 -->
+Musk calls Claude Opus 5.5 a masterpiece, says Grok 4.8 will not beat it 
+ Updated 10:40 PM KST, Mon November 23, 2026
+ | Mobile Web 
+ Header Search Form 
+ Search articles 
+ Search 
+ ENGLISH 
+ JAPANESE 
+ CHINESE 
+ VIETNAMESE 
+ KOREAN 
+ AI & Enterprise 
+ Musk calls Claude Opus 5.5 a masterpiece, says Grok 4.8 will not beat it
+ Elon Musk says xAI’s Grok 4.8 will lag Anthropic’s Claude Opus 5.5 as Grok 5 is expected in 2 to 3 months.
+ Generating...
+ AI Summary
+ Elon Musk (일론 머스크), founder of xAI, said his company’s next AI model Grok 4.8 will not surpass Anthropic’s Claude Opus 5.5, calling the rival model a masterpiece. He said Grok 4.8 has finished pre-training and is undergoing reinforcement learning, with training data for supervised fine-tuning overhauled. xAI plans a limited soft rollout to some bot users later this week. Musk also said Grok 5 should exceed Opus 5.5 in 2 to 3 months.
+ Writer Seung-a Yoo 
+ published 2026-11-11 14:11:56 
+ More sharing options 
+ Print 
+ Copy Link 
+ Copy Link 
+ Share this article on Twitter 
+ Twitter 
+ Share this article on Facebook 
+ Facebook 
+ Link copied to clipboard.
+ Elon Musk praised Claude Opus 5.5's performance, calling it a masterpiece. [Photo: Shutterstock] 
+ [Digital Today intern reporter Seung-a Yoo] Elon Musk (일론 머스크), founder of xAI, acknowledged that his company’s next artificial intelligence model, Grok 4.8, will not outperform Anthropic’s Claude Opus 5.5. He also called the rival model a &quot;masterpiece.&quot;
+ On Nov. 10 (local time), IT and blockchain outlet Decrypt reported that Musk said on X, formerly Twitter, that Grok 4.8’s performance would be &quot;not as good&quot; as Claude Opus 5.5.
+ Musk said Grok 4.8 has completed pre-training and is now undergoing reinforcement learning. He added that the supervised fine-tuning data used to train AI systems to follow instructions has also been overhauled. xAI plans a limited soft rollout to some bot users as early as later this week.
+ Musk said Grok 4.8 is &quot;not&quot; at an amazing level yet, but stressed that the underlying structure was &quot;built correctly this time.&quot; That means it will be released first to some users to check performance before the official launch.
+ He also disclosed an overhaul of the technology stack. xAI is discontinuing the machine-learning framework JAX and SGLang, used to run and serve AI models, and has rewritten its inference and reinforcement-learning systems from scratch in C and C++. Inference is the process by which AI generates an answer to a user’s question. Musk said the code is &quot;a bit of C++ added to C,&quot; and added that Starlink engineers also contributed to building Grok’s training and inference systems.
+ Musk said the follow-up model, Grok 5, should surpass Claude Opus 5.5. He put the timing at 2 to 3 months later. He did not present specific comparison scores or a confirmed release schedule.
+ Anthropic unveiled Claude Opus 5.5 on Sept. 22. Anthropic said the model delivers performance close to the top-tier Fable 5.1 on most tasks while cutting operating costs by 40 percent compared with the previous Opus model for typical tasks. It focuses on complex programming and multi-step AI agent tasks.
+ In Anthropic’s Terminal-Bench 4.0 evaluation, Claude Opus 5.5 scored 66.4 percent. OpenAI’s GPT-6 Astra scored 57.9 percent. The evaluation measures how successfully AI agents complete complex tasks in a command-line environment. Meanwhile, the model that posted a low score on the existing leaderboard was not Grok 4.8 but the earlier version, Grok 4.7. Grok 4.8’s official comparison score has not yet been released.
+ In the near term, the limited launch of Grok 4.8 slated for this week will be the key point to watch. Attention is on how much xAI has improved performance through its new software structure, and whether the Grok 5 that Musk has flagged can surpass Claude Opus 5.5 within 2 to 3 months.
+ @Dimdv99 @tetsuoai Not as good. Opus 5.5 is a masterpiece. But Grok 5 should exceed Opus 5.5 and maybe that happens in 2 or 3 months, with continued acceleration thereafter.
+ About the Author
+ Seung-a Yoo 
+ ysah@d-today.co.kr 
+ Keyword
+ #xAI 
+ #Claude Opus 5.5 
+ #Grok 4.8 
+ #Anthropic 
+ #Terminal-Bench 4.0 
+ This content was produced with the assistance of AI and reviewed by our editorial team. You can read the original version in Korean here .
+ Copyright © DigitalToday. All rights reserved. Unauthorized reproduction and redistribution are prohibited. 
+ Article search 
+ Search 
+ AI Editor’s Pick 
+ Trending 
+ 1 
+ South Korea exports top $1 trillion for first time, eyes global No. 4 spot 
+ 2 
+ South Korea to simplify power grid impact review for AI data centres, add fast-track for large projects 
+ 3 
+ Nvidia posts first results since Jensen Huang resignation; revenue doubles to $115.84 billion 
+ 4 
+ Nvidia chips reach China via Southeast Asian data centres amid U.S. export curbs 
+ 5 
+ SoftBank's Son once weighed $1 trillion takeover of SK Hynix; chances slim 
+ 6 
+ KT, LG Electronics implement quantum secure direct communication, succeed in sending image and text data 
+ 7 
+ Kim Beom-su acquitted again in SM stock manipulation appeal, easing Kakao management uncertainty 
+ 8 
+ KOSPI slumps 5 percent below 4,800 as foreigners, institutions sell over 2 trillion won 
+ 9 
+ South Korea, Japan seek to expand data transfer and AI privacy cooperation 
+ 10 
+ ETRI develops technology to solve server memory shortages, pilots at U.S. data center 
+ 1 
+ iPhone 18 Pro seen getting major camera upgrade, with design largely unchanged 
+ 2 
+ GPT-5.6 rumours stir community as users spot ChatGPT and Codex performance gains 
+ 3 
+ Toss Bank pursues global remittance PoC with Solana 
+ 4 
+ Cardano considered SpaceX spaceflight project; Hoskinson says talks halted over pricing 
+ 5 
+ Japan to invest 100 trillion won in physical AI through 2040, make humanoid robots national strategy 
+ 6 
+ SakanaAI launches multi-model AI system Fugu 
+ 7 
+ Science ministry says K-AI models expand into specialised fields from cancer treatment to defence and chip design 
+ 8 
+ MrBeast becomes first YouTube creator to top 500 million subscribers 
+ 9 
+ OpenAI updates GPT-5.5-Cyber, expands collaboration with security firms 
+ 10 
+ AI cost concerns surge as OpenAI, Anthropic step up South Korea push 
+ Digital Today Media Information
+ 3F, 223, Teheran-ro, Gangnam-gu, Seoul, Republic of Korea 
+ Tel : +82-2-786-1104 
+ Copyright © 2025 DigitalToday. 
+ All rights reserved . Contact: 
+ d-today@d-today.co.kr

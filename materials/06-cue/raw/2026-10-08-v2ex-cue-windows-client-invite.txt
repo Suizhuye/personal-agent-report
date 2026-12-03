@@ -1,0 +1,14 @@
+<!-- source: https://v2ex.skullbloc.com/t/1247166 | v2ex | 2026-10-08 | retrieved: 2026-11-23 -->
+Share Invitation Code
+Cue's Windows client is here, with invite codes, first come first served
+Cue 的 Windows 客户端来了，附邀请码，先到先得
+xiaomi2023
+·
+1 month ago
+邀请码：
+T9X8Y
+Manus 2.0 发布时带出来的个人 Agent 「 Cue 」，今天 Windows 版有了（设置页里看到有邀请码 T9X8Y ，分享出来）。
+简单介绍下这货是干嘛的：每个 Agent 有自己的邮箱、手机号、钱包和一台电脑，能替你发消息、接电话并做摘要，还能在你设定的预算内付款；背后有云电脑，关了本机也能继续跑任务。算是把 Manus 那套"交代一件事、自己分步骤干完"的能力，搬到了个人生活场景。
+这轮主要是桌面、网页、移动端全端上线，iOS 也可以用了。官方此前还放过一个公开抢先体验码 MEETCUE ，两个码都可以试试。
+Translating...
+View on V2EX →

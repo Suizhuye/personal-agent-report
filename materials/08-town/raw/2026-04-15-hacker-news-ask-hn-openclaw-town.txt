@@ -1,0 +1,22 @@
+<!-- source: https://news.ycombinator.com/item?id=47783940 | hacker-news | 2026-04-15 | retrieved: 2026-11-23 -->
+Ask HN: Who is using OpenClaw?  (story 47783940)
+https://news.ycombinator.com/item?id=47783940
+story points=342 created=2026-04-15T19:22:10.000Z total_comments=382
+
+== 与 Town 相关的评论（原文，按时间）==
+
+[comment 47786671] by littlemishka on 2026-04-15
+Hey, I'm an engineer on Town (town.com) -- we built the product version of this. Morning briefings, email, calendar, web research, all wired up as a hosted thing. No Mac Mini in a closet, no competing security models gridlocking each other. We spent a lot of time making the "just works" part actually work because honestly that's the hard part nobody talks about. Free right now and would genuinely love your feedback since you clearly know what you want out of this.
+
+[comment 47786595] by littlemishka on 2026-04-15
+I work on something called Town (town.com) and your morning debriefer is basically a preset workflow we ship out of the box. You connect your Google Calendar and email, flip it on, and it just sends you a daily rundown. No cron jobs, no token tuning, no "I fixed myself" lies. Took us a while to get the reliability right but it genuinely doesn't break every other morning. It's free still for early tester, feel free to give it a shot!
+
+[comment 47786653] by littlemishka on 2026-04-15
+I'm an engineer at Town (town.com) -- morning briefing + email digest is literally a stock workflow we ship. You connect your accounts and it just runs. No self-hosted stack to babysit, so it doesn't break when we push updates (that was a fun problem to solve on our end tbh). Free right now if you want to try it.
+
+[comment 47791050] by chaosprint on 2026-04-16
+I think this article covers it well. https://entropytown.com/articles/2026-03-12-openclaw-sandbox... In fact, I haven't even installed it yet.
+
+
+== 说明 ==
+三条推广评论均来自同一账号 littlemishka，在同一帖内相隔数分钟发布，均自称 Town 工程师并给出 town.com 与“目前免费”的邀请。

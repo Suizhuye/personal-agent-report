@@ -1,0 +1,26 @@
+<!-- source: https://itunes.apple.com/lookup (Apple iTunes Store API, country=us) | Apple App Store | 2026-11-23 | retrieved: 2026-11-23 -->
+TITLE: App Store 美区 AI 助手类应用评级快照（自采，Apple iTunes Lookup API）
+METHOD: 2026-11-23 通过 itunes.apple.com/lookup?id=<app_id>&country=us 逐个取 averageUserRating 与 userRatingCount；
+        同一 API 返回的 version / currentVersionReleaseDate 一并记录，便于判断评分是否属于当前版本。
+        注意：userRatingCount 是历史累计评分数，不代表当前版本满意度；样本量差异极大（16 vs 683,676），
+        因此本表只能用于'评分与规模对照'，不能当作产品质量排序。
+
+| 应用 | 开发者 | 版本 | 平均分 | 累计评分人数 | 当前版本发布日 |
+|---|---|---|---|---|---|
+| ChatGPT | OpenAI | 1.2026.315 | 4.82 | 12,489,694 | 2026-11-21 |
+| Google Gemini | Google | 1.2026.4570305 | 4.73 | 2,453,501 | 2026-11-20 |
+| Grok | X Corp | 1.4.66 | 4.87 | 1,632,092 | 2026-11-23 |
+| Muse from Meta | Meta | 16.2 | 4.85 | 676,493 | 2026-11-19 |
+| Meta AI | Meta | 300.0.0 | 4.69 | 304,992 | 2026-11-20 |
+| Microsoft Copilot | Microsoft | 2.116.1 | 4.70 | 1,397,547 | 2026-11-16 |
+| Claude by Anthropic | Anthropic | 1.261119.19 | 4.73 | 311,302 | 2026-11-21 |
+| Perplexity | Perplexity AI | 26.46.0 | 4.82 | 529,098 | 2026-11-18 |
+| Manus | Butterfly Effect | 26.19.16 | 4.73 | 40,883 | 2026-11-22 |
+| Dot – AI Personal Assistant | Emotion Computer | 2.2.0 | 4.70 | 57 | 2026-06-03 |
+| Today: Personal AI Assistant | Today AI PTE. LTD. | 1.26.0 | 3.75 | 16 | 2026-11-15 |
+
+读数：
+1) 分发规模与满意度不相关：ChatGPT 4.82（1,249 万评分）与 Grok 4.87（163 万）、Muse 4.85（68 万）都在 4.7–4.9；
+   Today 3.75（16 个评分）、Dot 4.70（57 个）说明新品连'被评价'的规模都没到。
+2) 评分普遍虚高——4.7 以上是'默认给五星'的行为基线，用户真正的判断在评论正文里（见 appstore-reviews-sample）。
+3) 同一家公司内部差异可作对照：Meta AI 4.69 vs Muse 4.85，说明'新形态+强营销'会先拉高评分，不等于留存。

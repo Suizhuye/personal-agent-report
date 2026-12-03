@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="GBK">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>给AI员工配上电话号码和信用卡：Grok Bot想让机器人真正"入职"-AI应用-至顶网</title>
+    <meta name="Keywords" content="Lauren Tan,AI团队成员,Grok Bot,zhiding,zhiding.cn,至顶网,AI应用">
+    <meta name="Description" content="本文复盘了Y Combinator旗下The Light Cone节目对Grok Bot核心团队Lauren Tan与Roman Ugarte的访谈：这款产品如何用7周时间从内部原型走向正式发布，又如何通过赋予机器人独立身份、工具权限与持续在线能力，让AI从执行任务的工具，逐步演变为被企业信任并授权的真正团队成员。">
+    <link rel="stylesheet" href="https://icon.zhiding.cn/zhiding/homePage_2026/css/main.min.css"/>
+    <link rel="stylesheet" href="https://icon.zhiding.cn/js/swiper-11.0.3/swiper-bundle.min.css">
+</head>
+
+<body>
+<header class="site-header">
+    <div class="info-bar">
+    <ul class="shell">
+        <li>至顶科技：</li>
+        <li class="current"><a href="https://www.zhiding.cn/" target="_blank" alt="至顶网" title="至顶网">至顶网</a></li>
+        <li><a href="https://www.techwalker.com/" target="_blank" alt="科技行者" title="科技行者">科技行者</a></li>
+        <li><a href="https://www.solidot.org/" target="_blank" alt="Solidot" title="Solidot">Solidot</a></li>
+    </ul>
+</div>
+<div class="utility-bar shell">
+    <a class="brand" href="https://www.zhiding.cn" aria-label="至顶网首页" target="_self">
+        <img src="https://icon.zhiding.cn/zhiding/homePage_2026/images/logos/zdwlogo-svg.svg" alt="至顶网">
+    </a>
+    <nav class="product-nav" aria-label="产品与栏目">
+        <a href="https://www.zhiding.cn/zd-ai-lab" target="_self">至顶AI实验室</a>
+        <a href="https://www.zhiding.cn/insights" target="_self">至顶智库</a>
+        <a href="https://www.zhiding.cn/talk" target="_self">原点Talk</a>
+        <a href="https://www.techwalker.com/list-0-0-349578-1-1.htm" target="_self">对话科技行者</a>
+        <a href="https://www.zhiding.cn/files/klist-0-350886-1.htm" target="_self">机器人新纪元</a>
+        <a href="https://www.zhiding.cn/files/klist-0-353442-1.htm" target="_self">AI学派</a>
+        <a href="https://www.zhiding.cn/ai-inspired" target="_self">智能启示录</a>
+        <a href="https://www.zhiding.cn/go-global" target="_self">出海启示录</a>
+        <a href="https://www.zhiding.cn/gaofei" target="_self">高飞的电子替身</a>
+    </nav>
+    <div class="header-actions">
+        <a class="search-button" href="https://s.zhiding.cn/s.php" aria-label="搜索" target="_blank"><span></span></a>
+        <button class="menu-button" aria-label="打开菜单"><i></i><i></i></button>
+    </div>
+</div>
+<div class="channel-row-wrap">
+    <nav class="channel-row shell" aria-label="主频道">
+        <a href="https://www.zhiding.cn" target="_self">首页</a>
+        <a href="https://www.zhiding.cn/ai" target="_self">人工智能</a>
+        <a href="https://www.zhiding.cn/energy" target="_self">能源电力</a>
+        <a href="https://www.zhiding.cn/chips" target="_self">芯片</a>
+        <div class="nav-dropdown">
+            <a href="https://www.zhiding.cn/ai-infrastructure" target="_self">AI基础设施 <svg class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M958.577476 311.180252c0 15.286148-5.878894 29.522384-16.564257 40.166815L551.623951 741.043556c-1.39272 1.425466-2.577708 2.537799-3.846608 3.449565l-2.905166 2.304486c-11.416004 11.362792-24.848944 16.945951-39.068807 16.945951-14.475689 0-28.010961-5.708002-38.110993-16.056698L79.475588 355.310332c-10.467399-10.613732-16.236799-24.786523-16.236799-39.893592 0-14.772448 5.599532-28.726252 15.753799-39.286772 10.18599-10.497075 24.390503-16.539698 38.95215-16.539698 14.382569 0 28.009937 5.723352 38.366819 16.142655l350.169241 353.968777 359.428116-358.485651c10.30981-10.248412 23.781636-15.909341 37.994336-15.909341 14.889105 0 28.859281 6.05081 39.333844 16.999163C953.126324 282.725176 958.577476 296.556183 958.577476 311.180252z" fill="currentColor"></path></svg></a>
+            <div class="dropdown-panel">
+                <a href="https://www.zhiding.cn/server" target="_self">服务器与整机</a>
+                <a href="https://www.zhiding.cn/stor-age" target="_self">存储</a>
+                <a href="https://www.zhiding.cn/network_security" target="_self">网络与安全</a>
+                <a href="https://www.zhiding.cn/aidc" target="_self">智算中心</a>
+            </div>
+        </div>
+        <a href="https://www.zhiding.cn/models" target="_self">模型</a>
+        <a href="https://www.zhiding.cn/server" target="_self" class="subChannel subItem">服务器与整机</a>
+        <a href="https://www.zhiding.cn/ai-applications" target="_self">AI应用</a>
+        <a href="https://www.zhiding.cn/stor-age" target="_self" class="subChannel subItem">存储</a>
+        <a href="https://www.zhiding.cn/edge-ai" target="_self">端侧AI</a>
+        <a href="https://www.zhiding.cn/network_security" target="_self" class="subChannel subItem">网络与安全</a>
+        <a href="https://www.zhiding.cn/physical-ai" target="_self">物理AI</a>
+        <a href="https://www.zhiding.cn/aidc" target="_self" class="subChannel subItem last">智算中心</a>
+        <a href="https://www.zhiding.cn/ai4s-and-ai4good" target="_self">AI科学与公共服务</a>
+        <a href="https://www.zhiding.cn/ai-economy" target="_self">智能经济</a>
+        <a href="https://www.zhiding.cn/biz" target="_self">商用办公</a>
+        <a href="https://www.zhiding.cn/news" target="_self">云资讯</a>
+
+        <a href="https://www.zhiding.cn/zd-ai-lab" target="_self" class="subChannel">至顶AI实验室</a>
+        <a href="https://www.zhiding.cn/insights" target="_self" class="subChannel">至顶智库</a>
+        <a href="https://www.zhiding.cn/gaofei" target="_self" class="subChannel">高飞的电子替身</a>
+        <a href="https://www.zhiding.cn/ai-inspired" target="_self" class="subChannel">智能启示录</a>
+        <a href="https://www.zhiding.cn/go-global" target="_self" class="subChannel">出海启示录</a>
+        <a href="https://www.zhiding.cn/talk" target="_self" class="subChannel">原点Talk</a>
+        <a href="https://www.zhiding.cn/files/klist-0-350886-1.htm" target="_self" class="subChannel">机器人新纪元</a>
+    </nav>
+</div>
+</header>
+<main>
+    <section class="top-ad shell-wide" aria-label="广告">
+        
+<div id="AD1080" style="width:1200px;height:90px;text-align:center;float:none;"><a href="https://www.solidot.org" target="_blank"><img width="1200" height="90" src="http://am.zhiding.cn/www/images/202607/default_ads_solidot_1200_0716.jpg" alt="" border="0"></a></div>
+
+    </section>
+    <article>
+        <div class="article-head shell">
+            			<div class="breadcrumb"><a href="/">首页</a><i>/</i><a>AI应用</a><i>/</i><span></span></div>
+			<div class="title-main">
+			    <h1 class="title-tags">给AI员工配上电话号码和信用卡：Grok Bot想让机器人真正"入职" <span>原创</span></h1>
+			    <p class="dek">本文复盘了Y Combinator旗下The Light Cone节目对Grok Bot核心团队Lauren Tan与Roman Ugarte的访谈：这款产品如何用7周时间从内部原型走向正式发布，又如何通过赋予机器人独立身份、工具权限与持续在线能力，让AI从执行任务的工具，逐步演变为被企业信任并授权的真正团队成员。</p>
+				<div class="byline">
+					<div class="avatar">智</div>
+					<div><strong>智顶顶</strong><span>2026-11-16  · 阅读约5分钟</span></div>
+					<div class="head-actions">
+						<div class="share shareWx">
+							<img src="https://icon.zhiding.cn/zhiding/homePage_2026/images/wx.png" alt="">
+							<div class="sharePopup"></div>
+						</div>
+						<button>↗ 分享</button>
+					</div>
+				</div>
+			</div>
+            <div class="article-rule"></div>
+        </div>
+        <div class="article-layout shell">
+            <div class="article-body">
+                               <div class="txts">
+                    <p style="text-align:center"><img src="https://img.zhiding.cn/6/492/liVCbrTUtuQvA_600.jpeg" width="600"></p>
+<p>当一家公司开始给AI机器人办&quot;工牌&quot;——独立的身份、专属电话号码、甚至一张信用卡——软件工程的边界就已经悄悄挪动了。这不是一个比喻，而是Grok Bot团队正在做的事情。</p>
+<p>Lauren Tan和Roman Ugarte是这款产品的孵化者，带着它用7周时间从第一行代码走到正式发布。两人做客Y Combinator的The Light Cone节目，复盘了Grok Bot从内部原型到被X默认私信集成的全过程——以及他们如何重新定义&quot;一个AI团队成员&quot;应该是什么样子。</p>
+<p>Grok Bot的起点很朴素：工程团队已经被AI编程彻底改变了工作方式，长时间运行、带着明确目标、能调用合适工具的智能体，正在大幅提升效率。问题是，这种效率能不能复制到工程师之外的其他岗位？</p>
+<p>1. 三条原则：以机器人为单位组织工作</p>
+<p>Grok Bot的设计起点不是聊天框，也不是文件系统，而是&quot;机器人&quot;本身。公司内部的工作被重新组织成围绕一个个具名的bot展开，而不是围绕对话记录或文档。</p>
+<p>第二条原则是工具对等。团队认为，指望一个机器人在没有自己&quot;电脑&quot;的情况下为公司创造价值是不现实的——日常工作里人并不是每天都在手动调用MCP，所以机器人需要能像人一样真正使用和操作相同的工具。</p>
+<p>第三条是始终在线。借鉴了循环（loop）这类工程思路，如果机器人可以长时间运行、主动带着想法和洞察找上门，而不是等着被人戳一下才动一动，它的价值会远远超过一个被动响应的工具。这三条原则落地后，内部发布的反馈出现了一个有意思的钟形曲线：最AI友好的员工和公司里最不AI友好的一批人，都对Grok Bot很买账——它&quot;刚好嵌进了他们的工作流&quot;。</p>
+<p>2. 从个人任务到完整岗位的信任升级曲线</p>
+<p>Grok Bot在真实场景里跑出了一条清晰的采用路径。人们先让机器人做一些基础任务，发现它表现不错，就开始给它更多工具权限；接着不再给具体任务,而是给一个结果或目标；目标也完成得不错,索性直接交出一整个岗位,看它能跑多远。</p>
+<p>performance marketing团队是一个具体例子：他们把Google Ads和Facebook Ads的登录权限、预算都交给了自己的bot，并让它去和设计团队的bot对话，拿到设计团队bot生成的素材做A/B测试。支持团队的bot则有能力复现问题、顶住源源不断的工单压力,把部分工单从头到尾独立处理完。</p>
+<p>这正在变成一种模式：公司里的领域专家创建一个bot,把它分享给团队,它就成了一个被管理、拥有自己身份凭证的AI员工。</p>
+<p>3. &quot;外环&quot;：把上下文搬运的苦活交给机器人</p>
+<p>Lauren描述了Grok Bot给她个人工作流带来的变化，她称之为&quot;outer loop&quot;（外环）。在用Cursor这类工具的时代，她要先去Slack跟同事讨论一个bug或功能需求，再手动把讨论内容总结、复制粘贴进自己的agent里。</p>
+<p>Grok Bot接入Slack之后，这道搬运的工序消失了——bot直接出现在工作发生的地方。她现在可以像对待真正的同事一样,在Slack的一个讨论串里,甚至在X上@一个bot,整个过程显得异常自然。这段&quot;最后一公里&quot;过去是手工完成的,现在bot已经站在了同一个场域里,带来的生产力提升相当可观。</p>
+<p>4. 一个脑子一个bot，还是一堆专家bot</p>
+<p>关于到底该建一个全能bot还是一堆专才bot，两人给出了不同却互补的答案。Lauren的观点是，Grok Bot的美妙之处在于拆分方式完全由使用者决定——&quot;你可以用适合自己大脑的方式去搭建你的bot&quot;。</p>
+<p>她观察到用户里出现了横向切分和纵向切分两种做法：横向是按客户划分，一个客户配一个什么都干的bot；纵向是按职能划分，工程师bot、市场bot各管一块。Lauren自己偏好横向、偏少量但专精的bot配置。</p>
+<p>Roman的组织逻辑则更接近招聘思维。他把建公司时&quot;招一个一睁眼就惦记着某个问题&quot;的员工类比为建bot——与其要一个同时操心一百件事的超人全能员工，不如拥有一支各管一摊、各自执着的小型bot团队。这些bot会主动带着洞察来找他，而不是等他去问。在他看来，这种&quot;身份感&quot;正是bot区别于过去那些更全知全能、单一策略打天下的AI方案的关键所在。</p>
+<p>5. 小企业比大公司更先尝到甜头</p>
+<p>团队访谈头部用户时得到了一个意外结论：最早对Grok Bot表现出近乎狂热态度的，并不是技术团队众多的大公司，反而是小企业。原因并不复杂——小企业是招聘最吃力的一群人。记账、簿记这类长期招不到人手的工作,现在只需要几个小时就能在Grok Bot里&quot;雇&quot;到一个新员工,而且账做得几乎无可挑剔。这个场景恰好印证了&quot;出于必要而非炫技&quot;的采用逻辑：不是因为AI很酷，而是因为招不到人。</p>
+<p>6. 团队机器人：从个人工具到共享的组织资产</p>
+<p>大约两周前，Grok Bot上线了team bots功能，让bot可以在团队内共享。设置方式类似一个&quot;bot管理员&quot;拥有写入权限，其他成员可以共用同一个bot。团队观察到一个重复出现的模式：公司里总有那么一个人格外喜欢搭建这类工具，往往是工程部门里的某个人，但这种角色也正在GTM工程师、支持工程师等岗位里出现——他们搭好一个bot之后,把它分享给整个部门使用,这个bot就从个人效率工具变成了组织层面可以调度、可以信任的资产。</p>
+<p>Grok Bot从7周打磨出的内部原型,走到被集成进X默认私信,再到团队共享bot的落地,走的始终是同一条线：让机器人拥有身份、拥有工具、拥有持续在线的主动性,然后在真实的信任积累中，从执行单个任务，逐步接管一整个岗位。这条路径眼下仍处在早期，但无论是执着于某个问题的专才bot，还是被整个团队共用的domain bot，指向的都是同一个判断——AI团队成员不是一个概念，而是正在被具体地雇用、授权和管理。</p>
+                 </div>
+                <div class="article-end">
+                    <div class="source">Y Combinator 作者：智顶顶</div>
+                    <div class="tags">
+                    <a href="//www.zhiding.cn/files/klist-0-381942-1.htm" target="_blank">Lauren Tan</a><a href="//www.zhiding.cn/files/klist-0-381941-1.htm" target="_blank">AI团队成员</a><a href="//www.zhiding.cn/files/klist-0-374372-1.htm" target="_blank">Grok Bot</a>
+                    </div>
+                </div>
+            </div>
+            <aside class="article-side">
+                <div class="pip-ad">
+                    <div>
+<div id="AD8659" style="width:300px;height:300px;text-align:center;float:none;"><a href="https://www.zhiding.cn/zd-ai-lab" target="_blank"><img width="300" height="300" src="http://am.zhiding.cn/www/images/202607/default_ads_ailab_300_0717.jpg" alt="" border="0"></a></div>
+</div>
+                </div>
+                <section class="hotword-widget">
+                   <div class="widget-head">
+                        <div><span>LIVE INDEX</span>
+                            <h3>动态热词</h3>
+                        </div>
+                    </div>
+                    <div data-hotwords><div class="hotword-group"><span>公司</span><div class="hotword-list"><a href="https://www.zhiding.cn/files/klist-0-343545-1.htm" target="_blank">OpenAI</a><a href="https://www.zhiding.cn/files/klist-0-351644-1.htm" target="_blank">Anthropic</a><a href="https://www.zhiding.cn/files/klist-0-353621-1.htm" target="_blank">DeepSeek</a><a href="https://www.zhiding.cn/files/klist-0-326698-1.htm" target="_blank">腾讯</a><a href="https://www.zhiding.cn/files/klist-0-330471-1.htm" target="_blank">华为</a></div></div><div class="hotword-group"><span>产品</span><div class="hotword-list"><a href="https://www.zhiding.cn/files/klist-0-352575-1.htm" target="_blank">Claude</a><a href="https://www.zhiding.cn/files/klist-0-350391-1.htm" target="_blank">ChatGPT</a><a href="https://www.zhiding.cn/files/klist-0-270862-1.htm" target="_blank">Gemini</a><a href="https://www.zhiding.cn/files/klist-0-351863-1.htm" target="_blank">Grok</a><a href="https://www.zhiding.cn/files/klist-0-364012-1.htm" target="_blank">OpenClaw</a></div></div><div class="hotword-group"><span>人物</span><div class="hotword-list"><a href="https://www.zhiding.cn/files/klist-0-351183-1.htm" target="_blank">山姆·奥特曼</a><a href="https://www.zhiding.cn/files/klist-0-110835-1.htm" target="_blank">黄仁勋</a><a href="https://www.zhiding.cn/files/klist-0-370508-1.htm" target="_blank">杨立昆</a><a href="https://www.zhiding.cn/files/klist-0-370507-1.htm" target="_blank">梁文锋</a></div></div></div>
+                </section>
+                <div class="side-reading"><span>RECOMMENDED</span>
+                    <h3>推荐阅读</h3>
+                    <a href="//www.zhiding.cn/ai-applications/2026/1113/3205845.shtml" target="_blank" title="停止蔓延失控：五步驯服"孤儿"AI智能体"><b>01</b><em>停止蔓延失控：五步驯服"孤儿"AI智能体</em></a><a href="//www.zhiding.cn/ai-applications/2026/1113/3205843.shtml" target="_blank" title="OpenAI收购小型软件公司以增强Codex功能"><b>02</b><em>OpenAI收购小型软件公司以增强Codex功能</em></a><a href="//www.zhiding.cn/ai-applications/2026/1113/3205836.shtml" target="_blank" title="孩之宝用AI让角色"活起来"，但设有严格限制"><b>03</b><em>孩之宝用AI让角色"活起来"，但设有严格限制</em></a><a href="//www.zhiding.cn/ai-applications/2026/1113/3205835.shtml" target="_blank" title="九家韩国初创公司角逐Disrupt 2027创业战场200强"><b>04</b><em>九家韩国初创公司角逐Disrupt 2027创业战场200强</em></a>
+                </div>
+                <div class="sidebar-secondary">
+                                        <section class="magazine-widget">
+                        <div class="widget-head">
+                            <div>
+                                <span>MAGAZINE</span>
+                                <h3>AI启示录</h3>
+                            </div>
+                            <a href="//www.zhiding.cn/dxinsight">更多期刊 ↗</a>
+                            <button class="magazineSwiper-prev" aria-label="上一组">←</button>
+			    <button class="magazineSwiper-next" aria-label="下一组">→</button>
+                        </div>
+                        <div class="swiper magazineSwiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/1019" title="33台发动机，近10万张卡！商业火箭的一次国产算力极限验证" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-129.jpg" alt="33台发动机，近10万张卡！商业火箭的一次国产算力极限验证">
+                            </a>
+                            <p>33台发动机，近10万张卡！商业火箭的一次国产算力极限验证</p>
+                        </div><div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/1014" title="PEC 2026 AI创新者大会" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-128.jpg" alt="PEC 2026 AI创新者大会">
+                            </a>
+                            <p>PEC 2026 AI创新者大会</p>
+                        </div><div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/1012" title="“晚”走的伯恩光学，做AI却赶了个“早”" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-127.jpg" alt="“晚”走的伯恩光学，做AI却赶了个“早”">
+                            </a>
+                            <p>“晚”走的伯恩光学，做AI却赶了个“早”</p>
+                        </div><div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/0914" title="工业+AI如何落地？魏桥国科交出答卷" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-126.jpg" alt="工业+AI如何落地？魏桥国科交出答卷">
+                            </a>
+                            <p>工业+AI如何落地？魏桥国科交出答卷</p>
+                        </div><div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/0724" title="埃森哲：100年前是电机，今天是AI，企业价值正在重新排序" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-125.jpg" alt="埃森哲：100年前是电机，今天是AI，企业价值正在重新排序">
+                            </a>
+                            <p>埃森哲：100年前是电机，今天是AI，企业价值正在重新排序</p>
+                        </div><div class="swiper-slide">
+                            <a href="//www.zhiding.cn/dxinsight/0722" title="AI+软件：打开智能新空间" target="_blank">
+                                <img src="https://icon.zhiding.cn/zhiding/s-magazine/images2/pic-123.jpg" alt="AI+软件：打开智能新空间">
+                            </a>
+                            <p>AI+软件：打开智能新空间</p>
+                        </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </aside>
+        </div>
+    </article>
+    <section class="more-stories">
+         <div class="shell">
+            <div class="section-heading">
+                <div class="tits">
+                    <span>RELATED STORIES</span>
+                    <h2>相关文章</h2>
+                </div>
+            </div>
+            <div class="related-grid">
+                <article>
+                    <div class="imgBox">
+                       <a href="//www.zhiding.cn/ai-applications/2026/1103/3204627.shtml" target="_blank">
+                            <img src="//img.zhiding.cn/6/213/lij8Qgmj35X1Y_600.png" alt="Grok Bot成本过高，马斯克宣布限制使用额度">
+                       </a>
+                    </div>
+                    <div class="tags">
+                        <a href="//www.zhiding.cn/files/klist-0-338273-1.htm" target="_blank" title="马斯克" target="_blank">马斯克</a><a href="//www.zhiding.cn/files/klist-0-335464-1.htm" target="_blank" title="SpaceX" target="_blank">SpaceX</a><a href="//www.zhiding.cn/files/klist-0-374372-1.htm" target="_blank" title="Grok Bot" target="_blank">Grok Bot</a>
+                    </div>
+                    <a href="//www.zhiding.cn/ai-applications/2026/1103/3204627.shtml" target="_blank"><h3>Grok Bot成本过高，马斯克宣布限制使用额度</h3></a>
+                </article>
+                <article>
+                    <div class="imgBox">
+                       <a href="//www.zhiding.cn/ai-applications/2026/0918/3199771.shtml" target="_blank">
+                            <img src="//img.zhiding.cn/6/330/lij0Fec6vfLAY_600.png" alt="Claude Code重推Projects功能 管理云端多智能体协作">
+                       </a>
+                    </div>
+                    <div class="tags">
+                        <a href="//www.zhiding.cn/files/klist-0-351644-1.htm" target="_blank" title="Anthropic" target="_blank">Anthropic</a><a href="//www.zhiding.cn/files/klist-0-370736-1.htm" target="_blank" title="Claude Code" target="_blank">Claude Code</a><a href="//www.zhiding.cn/files/klist-0-374372-1.htm" target="_blank" title="Grok Bot" target="_blank">Grok Bot</a>
+                    </div>
+                    <a href="//www.zhiding.cn/ai-applications/2026/0918/3199771.shtml" target="_blank"><h3>Claude Code重推Projects功能 管理云端多智能体协作</h3></a>
+                </article>
+                <article>
+                    <div class="imgBox">
+                       <a href="//www.zhiding.cn/ai-applications/2026/0911/3199118.shtml" target="_blank">
+                            <img src="//img.zhiding.cn/6/422/li1BZDJNlZTo_600.jpeg" alt="把团队关进“洞穴“一个月：Grok Bot 拒绝寄生在 Cursor 身上">
+                       </a>
+                    </div>
+                    <div class="tags">
+                        <a href="//www.zhiding.cn/files/klist-0-4022-1.htm" target="_blank" title="cursor" target="_blank">cursor</a><a href="//www.zhiding.cn/files/klist-0-374372-1.htm" target="_blank" title="Grok Bot" target="_blank">Grok Bot</a><a href="//www.zhiding.cn/files/klist-0-376602-1.htm" target="_blank" title="罗曼·乌加特" target="_blank">罗曼·乌加特</a>
+                    </div>
+                    <a href="//www.zhiding.cn/ai-applications/2026/0911/3199118.shtml" target="_blank"><h3>把团队关进“洞穴“一个月：Grok Bot 拒绝寄生在 Cursor 身上</h3></a>
+                </article></div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="shell footer-main">
+        <div><a class="brand footer-brand" href="//www.zhiding.cn">
+            <img src="https://icon.zhiding.cn/zhiding/homePage_2026/images/logos/zdwlogo-svg.svg" alt="至顶网">
+        </a>
+        </div>
+        <nav class="site-info-links" aria-label="网站信息">
+            <a href="//www.zhiding.cn/i/zdnet/2026/about.html" target="_blank">网站介绍</a>
+            <a href="//www.zhiding.cn/i/zdnet/2026/team.html" target="_blank">内容团队</a>
+            <a href="//www.zhiding.cn/i/zdnet/2026/careers.html" target="_blank">招聘信息</a>
+            <a href="//www.zhiding.cn/i/zdnet/2026/brand.html" target="_blank">品牌素材</a>
+            <a href="//www.zhiding.cn/i/zdnet/2026/contact.html" target="_blank">联系我们</a>
+            <a href="//www.zhiding.cn/i/zdnet/2026/link.html" target="_blank">友情链接</a>
+        </nav>
+        <div class="footer-sites"><span>旗下站点</span>
+            <a title="科技行者" href="http://www.techwalker.com" target="_blank">科技行者 ↗</a>
+            <a title="奇客Solidot" href="https://www.solidot.org" target="_blank">奇客Solidot ↗</a>
+        </div>
+    </div>
+    <div class="footer-copyright shell">
+        <p>&copy; 2026 北京第二十六维信息技术有限公司 版权所有&nbsp; · &nbsp;<a href="https://beian.miit.gov.cn" target="_blank">京ICP备15039648号-7</a>&nbsp; · &nbsp;京ICP证161336号&nbsp; · &nbsp;<img border="0" src="https://icon.zhiding.cn/beian/icon.png">京公网安备 11010802021500号&nbsp; · &nbsp;京网文(2025) 0096-033号&nbsp; · &nbsp;(京)字第20868号</p>
+        <p>举报电话：010-62641205 &nbsp; 涉未成年人举报专线：010-62641208 &nbsp; 举报邮箱：jubao@zhiding.cn &nbsp; 网上有害信息举报专区：<a href="https://www.12377.cn" target="_blank">https://www.12377.cn</a> &nbsp; <a href="https://www.zhiding.cn/i/zdnet/2026/report.html" target="_blank">公开举报受理处置规则</a></p>
+    </div>
+</footer>
+
+<script src="https://icon.zhiding.cn/jsn/jquery-1.9.1.min.js"></script>
+<script src="https://icon.zhiding.cn/js/swiper-11.0.3/swiper-bundle.min.js"></script>
+<script src="https://icon.zhiding.cn/zhiding/homePage_2026/js/qrcode.min.js"></script>
+<script src="https://icon.zhiding.cn/zhiding/homePage_2026/js/app.js"></script>
+<script src="//pv.zhiding.cn/js/pv.js"></script>
+<script src="https://icon.zhiding.cn/jsn/job/rank/wx-jssdk.js"></script>
+<script>
+     WXJSSDK({
+        title:  '给AI员工配上电话号码和信用卡：Grok Bot想让机器人真正"入职"',
+        desc:   '本文复盘了Y Combinator旗下The Light Cone节目对Grok Bot核心团队Lauren Tan与Roman Ugarte的访谈：这款产品如何用7周时间从内部原型走向正式发布，又如何通过赋予机器人独立身份、工具权限与持续在线能力，让AI从执行任务的工具，逐步演变为被企业信任并授权的真正团队成员。',
+        link:   window.location.href,
+        imgUrl: 'https://img.zhiding.cn/6/492/liVCbrTUtuQvA_300.jpeg'
+    });
+</script>
+</body>
+</html>

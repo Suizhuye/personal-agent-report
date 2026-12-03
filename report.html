@@ -1,0 +1,730 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>个人智能体：含义、来路、现状与去向</title>
+<style>
+:root{--paper:#F7F3EC;--card:#FFFDF9;--ink:#111827;--ink2:#374151;--muted:#6B7280;--line:#E3DACA;--accent:#B8451C;--deep:#1B2A41}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 "PingFang SC","Hiragino Sans GB",system-ui,sans-serif}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(184,69,28,.25)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px 80px;display:grid;grid-template-columns:230px minmax(0,760px);gap:56px}
+.cover{grid-column:1/-1;min-height:88vh;background:var(--deep);color:#F3EEE4;margin:0 -24px 40px;padding:64px clamp(24px,7vw,88px);display:flex;flex-direction:column;justify-content:space-between}
+.eyebrow{font:600 10px/1 ui-monospace,monospace;letter-spacing:.22em;color:#E0A184;text-transform:uppercase}
+.cover h1{font-family:"Songti SC",serif;font-size:clamp(38px,6vw,68px);line-height:1.15;margin:18px 0 20px;font-weight:600}
+.cover .sub{font-size:17px;color:#CFC7B8;max-width:680px;line-height:1.9}
+.cover .meta{margin-top:40px;display:flex;gap:28px;font-size:12px;color:#9FA8B5;letter-spacing:.08em}
+aside{position:sticky;top:28px;align-self:start;height:calc(100vh - 56px);overflow:auto;padding:8px 0;font-size:12.5px}
+aside .t{font:600 10px/1 ui-monospace,monospace;letter-spacing:.2em;color:var(--accent);margin:18px 0 8px}
+aside ol{list-style:none;margin:0;padding:0}
+aside li a{display:block;padding:3px 0;border:0;color:var(--ink2);line-height:1.5}
+aside li.p a{color:var(--ink);font-weight:600;margin-top:10px}
+aside li a:hover{color:var(--accent)}
+main{min-width:0;padding-top:10px}
+.part{margin:0 0 40px;border-top:2px solid var(--deep);padding-top:26px}
+.part-head .part-no{font:600 10px/1 ui-monospace,monospace;letter-spacing:.24em;color:var(--accent)}
+.part-head h1{font-family:"Songti SC",serif;font-size:34px;line-height:1.3;margin:10px 0 26px;font-weight:600}
+.chapter{margin:34px 0 44px}
+.chapter h2{font-family:"Songti SC",serif;font-size:25px;line-height:1.35;margin:0 0 16px;font-weight:600;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-family:"Songti SC",serif;font-size:19px;margin:26px 0 10px}
+p{margin:0 0 14px;text-align:justify}
+strong{color:#0B1220}
+blockquote{margin:20px 0;padding:14px 20px;background:#F1EADD;border-left:3px solid var(--accent);color:var(--ink2)}
+blockquote p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6;margin:18px 0;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}
+th{background:#F1EADD;font-size:11.5px;color:var(--ink2);font-weight:600}
+.fig{margin:22px 0;padding:10px;background:var(--card);border:1px solid var(--line)}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{font-size:11px;color:var(--muted);margin-top:8px;text-align:center}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+@page{size:A4;margin:16mm 15mm 18mm}
+@media print{
+ body{background:#fff;font-size:10.6pt;line-height:1.72}
+ .wrap{display:block;max-width:none;padding:0}
+ aside{display:none}
+ .cover{height:252mm;min-height:0;overflow:hidden;margin:0 0 4mm;padding:22mm 16mm;page-break-after:always}
+ .cover h1{font-size:42pt}
+ .cover .sub{font-size:13pt}
+ .toc-print{display:block!important;page-break-after:always;font-size:9.4pt;line-height:1.85}
+ .toc-print .cols{display:flex;gap:14mm}
+ .toc-print .col{flex:1}
+ .toc-print h2{font-family:"Songti SC",serif;font-size:18pt;margin:0 0 8mm;border:0;padding:0}
+ .toc-print ol{list-style:none;margin:0;padding:0}
+ .toc-print li{margin:2pt 0;color:#374151;break-inside:avoid}
+ .toc-print li.p{margin-top:7pt;color:#111827;font-weight:600}
+ .part{page-break-before:always;border-top-width:1.5pt;padding-top:6mm}
+ .chapter h2{font-size:17pt;page-break-after:avoid}
+ h3{font-size:12.5pt;page-break-after:avoid}
+ table{page-break-inside:auto;font-size:8.6pt}
+ tr{page-break-inside:avoid}
+ thead{display:table-header-group}
+ .fig{page-break-inside:avoid}
+ blockquote{page-break-inside:avoid}
+ p{orphans:2;widows:2}
+}
+@media screen{.toc-print{display:none}}
+@media(max-width:1000px){.wrap{display:block}aside{display:none}}
+</style></head><body><div class="wrap">
+<header class="cover">
+  <div class="eyebrow">PERSONAL AGENT · FULL REPORT · 2026.11</div>
+  <div>
+    <h1>个人智能体<br>走到哪一步了</h1>
+    <p class="sub">含义、来路、现状与去向。八家公司，三百余份原始材料，一个还在考场里的品类。</p>
+  </div>
+  <div class="meta"><span>八家产品</span><span>346 条材料</span><span>2026-11-24</span></div>
+</header>
+<aside><div class="t">目录</div><ol><li class=""><a href="#abstract">摘要</a></li><li class="p"><a href="#p1">第一部分 含义：什么叫 Personal Agent</a></li><li class=""><a href="#p1-1">1. 一个被用滥的词</a></li><li class=""><a href="#p1-2">2. 五个条件：什么叫 Personal Agent</a></li><li class=""><a href="#p1-3">3. 个人化的三层：数据、情境、权威</a></li><li class=""><a href="#p1-4">4. 委派四档与一条价值公式</a></li><li class=""><a href="#p1-5">5. 为什么是 2026</a></li><li class="p"><a href="#p2">第二部分 来路：十五年，三次失败，一次转向</a></li><li class=""><a href="#p2-1">6. 前史：意图解析的十五年（2011–2022）</a></li><li class=""><a href="#p2-2">7. 转折：从插件到任务（2023–2024）</a></li><li class=""><a href="#p2-3">8. 2026：八家公司的九个月</a></li><li class=""><a href="#p2-4">9. 一条主线：责任时间的四次延长</a></li><li class=""><a href="#p2-5">10. 中国与美国：两种长法</a></li><li class="p"><a href="#p3">第三部分 现状：八种解法，四条算术</a></li><li class=""><a href="#p3-1">11. 一张表看完八家</a></li><li class=""><a href="#p3-2">12. Today：把&quot;主动&quot;做成制度</a></li><li class=""><a href="#p3-3">13. 灵光：把&quot;事项&quot;做成产品</a></li><li class=""><a href="#p3-4">14. Muse：把&quot;云电脑&quot;发给每个人</a></li><li class=""><a href="#p3-5">15. Grok Bot：给 Agent 一个编制</a></li><li class=""><a href="#p3-6">16. Dots：把&quot;责任&quot;卖给企业</a></li><li class=""><a href="#p3-7">17. Cue：给 Agent 一张名片</a></li><li class=""><a href="#p3-8">18. Instinct：把界面减到零</a></li><li class=""><a href="#p3-9">19. Town：把邮箱当操作系统</a></li><li class=""><a href="#p3-10">20. 四条算术</a></li><li class=""><a href="#p3-11">21. 评分：没有一家 5/5</a></li><li class="p"><a href="#p4">第四部分 去向：三个阶段的赌局</a></li><li class=""><a href="#p4-1">22. 三阶段：助理、管家、分身</a></li><li class=""><a href="#p4-2">23. 五个确定性趋势</a></li><li class=""><a href="#p4-3">24. 三个分叉</a></li><li class=""><a href="#p4-4">25. 三种终局</a></li><li class=""><a href="#p4-5">26. 十条可证伪预测</a></li><li class=""><a href="#p4-6">27. 风险清单</a></li><li class=""><a href="#p4-7">28. 给三类人的建议</a></li><li class=""><a href="#p4-8">29. 结语：像人不是功能，是约束</a></li><li class="p"><a href="#p4">附录</a></li><li class=""><a href="#p4-1">A. 方法与材料</a></li><li class=""><a href="#p4-2">B. 口径修正</a></li><li class=""><a href="#p4-3">C. 局限</a></li><li class=""><a href="#p4-4">D. 版本</a></li></ol></aside>
+<main><section class='toc-print'><h2>目录</h2><div class='cols'><div class='col'><ol><li class="">摘要</li><li class="p">第一部分 含义：什么叫 Personal Agent</li><li class="">1. 一个被用滥的词</li><li class="">2. 五个条件：什么叫 Personal Agent</li><li class="">3. 个人化的三层：数据、情境、权威</li><li class="">4. 委派四档与一条价值公式</li><li class="">5. 为什么是 2026</li><li class="p">第二部分 来路：十五年，三次失败，一次转向</li><li class="">6. 前史：意图解析的十五年（2011–2022）</li><li class="">7. 转折：从插件到任务（2023–2024）</li><li class="">8. 2026：八家公司的九个月</li><li class="">9. 一条主线：责任时间的四次延长</li><li class="">10. 中国与美国：两种长法</li><li class="p">第三部分 现状：八种解法，四条算术</li><li class="">11. 一张表看完八家</li><li class="">12. Today：把&quot;主动&quot;做成制度</li><li class="">13. 灵光：把&quot;事项&quot;做成产品</li><li class="">14. Muse：把&quot;云电脑&quot;发给每个人</li><li class="">15. Grok Bot：给 Agent 一个编制</li><li class="">16. Dots：把&quot;责任&quot;卖给企业</li></ol></div><div class='col'><ol><li class="">17. Cue：给 Agent 一张名片</li><li class="">18. Instinct：把界面减到零</li><li class="">19. Town：把邮箱当操作系统</li><li class="">20. 四条算术</li><li class="">21. 评分：没有一家 5/5</li><li class="p">第四部分 去向：三个阶段的赌局</li><li class="">22. 三阶段：助理、管家、分身</li><li class="">23. 五个确定性趋势</li><li class="">24. 三个分叉</li><li class="">25. 三种终局</li><li class="">26. 十条可证伪预测</li><li class="">27. 风险清单</li><li class="">28. 给三类人的建议</li><li class="">29. 结语：像人不是功能，是约束</li><li class="p">附录</li><li class="">A. 方法与材料</li><li class="">B. 口径修正</li><li class="">C. 局限</li><li class="">D. 版本</li></ol></div></div></section><section class="chapter" id="abstract"><h2>摘要</h2><p><strong>一、Personal Agent 不是"更聪明的聊天机器人"，而是"责任时间更长的软件"。</strong> 聊天机器人对一次提问负责，Agent 对一件持续的事负责。判断标准不是功能多少，而是它能不能在你离开之后继续推进、记住上次的结论、自己决定何时开口、代表你对外行动、并在出错时交代。</p>
+<p><strong>二、品类成立，产品未成立。</strong> 需求是真实的：Menlo Ventures 2026 年的调查里，41% 的美国 AI 用户试过 agent，24% 常规使用，92% 的 agent 用户付费。但八家公司没有一家解决了"第二天还回来"——Muse 第 14 天留存 23%，灵光三日留存 21.2%，其余多数不公开。</p>
+<p><strong>三、这一轮的创新不在模型，在产品单位。</strong> 会话被换成了事项（灵光）、关系（Today）、岗位（Grok Bot）、责任（Dots）、值班（Town）、身份（Cue）、委托（Instinct）。单位一变，记忆、主动性、执行、收费全都要重做。</p>
+<p><strong>四、Agent 是第一种"越用越贵"的软件。</strong> 传统软件边际成本趋零；Agent 的成本随"干了多少活"线性增长。马斯克的原话是"服务 Grok Bot 的成本相对于收入，高得不可持续"；Muse 的 Power 档月费 20 美元、德银估算月成本 35.05 美元。订阅制与用量脱钩，砍额度是结构必然，不是运营失误。</p>
+<p><strong>五、供给决定能力上限，比模型更硬。</strong> 155 款 App 拒绝豆包手机助手的 GUI 操作；亚马逊封禁 Muse；Delta、United、Yelp 用条款封堵 agent。中国的墙比美国更高，因为超级 App 是封闭的关系链与交易链。</p>
+<p><strong>六、八家分成三条路线。</strong> 生活代理（Today / Muse / Instinct）赌关系，工作代理（Grok Bot / Dots / Town）赌岗位，身份与事项（Cue / 灵光）赌基础设施。三条路线不会互相取代，会分层共存。</p>
+<p><strong>七、最接近"完整"的两家，恰好互补。</strong> Today 把"主动"做成了制度，Town 把"可问责"做成了制度；一个缺责任机制，一个缺主动性。合起来才是完整产品。</p>
+<p><strong>八、终局大概率不是超级 App。</strong> 双入口 45%、状态层 + Agent 网络 35%、超级入口 20%。入口会被平台收编，状态不会——记忆、偏好、关系，是平台最难复制的东西。</p>
+<p><strong>九、2026 是演示战争，2027 是留存战争，2028 是供给战争。</strong> 今年比的是"第一次啊哈"，明年比的是"第二天还回来"，后年比的是"能办多少事"。</p>
+<p><strong>十、"像人"不是功能，是约束。</strong> 你越像人，用户对失误的容忍越低；你越像人，越需要一条清晰的"它不是人"的边界。这一代产品最缺的不是智商，是分寸。</p>
+<hr /></section><section class="part" id="p1"><div class="part-head"><div class="part-no">PART 1</div><h1>第一部分 含义：什么叫 Personal Agent</h1></div><section class="chapter" id="p1-1"><h2>1. 一个被用滥的词</h2><p>2026 年，"Personal Agent"被用来指至少五种东西：给聊天框加上记忆的 ChatGPT、能自己开浏览器的自动化脚本、企业里的工作流 copilot、带摄像头的硬件助手、以及一个精心写过的提示词模板。</p>
+<p>词被用滥，判断就消失了。于是出现两种典型的误读。</p>
+<p><strong>第一种误读：把它当成"更聪明的聊天机器人"。</strong> 于是竞争被理解为模型能力竞争，产品被做成"回答得更长、更像人"。但用户要的不是更好的回答，是"这件事你不用管了"。</p>
+<p><strong>第二种误读：把它当成"自动化工作流"。</strong> 于是产品被做成触发器加动作：如果收到某类邮件，就归档并回复。这类产品有执行、没有判断；遇到没写过的情况就停住，而生活里绝大多数情况都是没写过的。</p>
+<p>两种误读的共同点，是把 Agent 当成一个"功能"，而不是一段"关系"。功能可以按次购买，关系需要时间建立；功能出错可以重试，关系出错会伤信任。</p>
+<blockquote>
+<p>所以本报告先不谈产品，先给定义。定义不是为了学术，是为了判断：<strong>哪些产品只是"会聊天的工具"，哪些真的在往 Personal Agent 走。</strong></p>
+</blockquote></section><section class="chapter" id="p1-2"><h2>2. 五个条件：什么叫 Personal Agent</h2><p>我们把八家产品放在同一把尺子上量，最后收敛出五个条件。缺一条，它就不是 Personal Agent，而是别的东西。</p>
+<p><strong>第一，长期存在。</strong> 它必须一直在，而不是你打开才存在。关掉 App 之后，任务还在跑；隔一周回来，它还记得上次的结论。Today 的云电脑 24 小时在线、灵光的事项退出 App 也不停、Muse 给每人一台持久 VM——都是在解决"存在"。</p>
+<p><strong>第二，个人化。</strong> 它知道你是谁、你答应过谁什么、你此刻在哪件事里。注意，个人化不是推荐系统的"猜你喜欢"，而是"记得你已经承诺过什么"。Today 的 Living Memory 是一份可逐行查看、修改、删除的账本；Town 是一份关于你的 wiki；灵光把记忆分成长期偏好、事实层、临时层三层。</p>
+<p><strong>第三，主动性。</strong> 它会自己决定什么时候开口、什么时候沉默、什么时候先做再报。这是最容易被低估的一条，也是 Today 创始人自评只有"二三十分"的一条。主动性不是推送频率，是"命中率"：它提醒的那件事，是不是你真的愿意让一个人特地来告诉你。</p>
+<p><strong>第四，代理执行。</strong> 它能对外行动，而不只是给建议：发邮件、改日程、下单、打电话、填表。执行需要身体——云 VM、浏览器、电话线、支付通道。Muse 的专属 VM、Cue 的独立号码与钱包、Instinct 的电话线，都是"身体"的不同形态。</p>
+<p><strong>第五，可问责。</strong> 出错时它能说清做了什么、为什么这么做、能不能撤回、谁来承担。这一条最容易被跳过，却决定了前四条能不能被托付。灵光的用户协议第 1.3 条写着"视为用户本人操作，后果由用户承担"；Instinct 的条款把责任上限写成 100 美元；Cue 的使用政策把法律主体留给用户。三份合同，三种"我不负责"。</p>
+<blockquote>
+<p><strong>判定式</strong>：如果关掉 App 它就不干活、如果你每次都要从头讲背景、如果它从不主动开口、如果它不能对外行动、如果出错只能自认倒霉——五缺一，它就不是 Personal Agent。</p>
+</blockquote>
+<p>需要说明的是，这五条不是功能清单，而是"能力 + 关系"的混合体。功能可以堆，关系只能养。这也是为什么大厂能用分发把产品推到千万下载，却推不出留存。</p></section><section class="chapter" id="p1-3"><h2>3. 个人化的三层：数据、情境、权威</h2><p>"Personal"这个词被说得太轻。拆开看，它至少有三层，一层比一层难。</p>
+<p><strong>第一层，数据：知道你是谁。</strong> 通讯录、日历、邮件、健康数据、消费记录。这一层靠授权就能拿到，所以最拥挤——几乎每家都在做连接器。但拿到数据不等于理解人：Today 的用户吐槽"它知道的太多了，有点害怕"，说的就是这一层越界。</p>
+<p><strong>第二层，情境：知道此刻在哪件事里。</strong> 你上周答应给谁交稿、这场会和上一封邮件是什么关系、这件事卡在谁那里。这一层需要"事项"或"关系"作为容器，而不是一堆孤立的对话。灵光用"事项"做容器，Today 用"一条永不结束的对话"做容器，Town 用"邮件线程"做容器。</p>
+<p><strong>第三层，权威：能代表你。</strong> 用你的邮箱发信、用你的号码接电话、用你的钱包付款、用你的名字签字。这一层最难，因为它要求产品承担法律与信任责任。Cue 是唯一一个从第一天就在做这一层的：给每个 Agent 独立邮箱、电话、钱包、云电脑。代价是"名片是它发的，责任是你的"。</p>
+<p>多数产品停在第一层，少数做到第二层，只有 Cue 摸到第三层。这不是能力问题，是选择问题：越往上，产品越像基础设施，越不像 App。</p></section><section class="chapter" id="p1-4"><h2>4. 委派四档与一条价值公式</h2><p>把"主动性"拆成可操作的档位，是我们反复使用的一个框架：</p>
+<table>
+<thead>
+<tr>
+<th>档位</th>
+<th>行为</th>
+<th>例子</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>L0 沉默</strong></td>
+<td>知道了但不说</td>
+<td>看到一封不重要的邮件，直接归档</td>
+<td>漏掉真正重要的事</td>
+</tr>
+<tr>
+<td><strong>L1 直答</strong></td>
+<td>你问，它答</td>
+<td>"我周五有什么会？"</td>
+<td>只是聊天机器人</td>
+</tr>
+<tr>
+<td><strong>L2 提议</strong></td>
+<td>它先说，你点头</td>
+<td>"要不要我帮你回这封邮件？"</td>
+<td>打扰、判断错</td>
+</tr>
+<tr>
+<td><strong>L3 后台执行</strong></td>
+<td>它做完再报</td>
+<td>自动改签、自动退款、自动下单</td>
+<td>不可逆、越权</td>
+</tr>
+</tbody>
+</table>
+<p>四档不是越高越好。生活场景里，L2 往往比 L3 更合适；工作场景里，L3 才能省时间。真正的产品能力，是<strong>在正确的时刻选对档位</strong>——这正是 Grok Bot 把"沉默"做成显式设计、Dots 把"每次问"做成默认档位的原因。</p>
+<p>由此得到一条价值公式：</p>
+<blockquote>
+<p><strong>价值 = 省下的时间 × 可靠性 − 监督成本 − 信任风险</strong></p>
+</blockquote>
+<p>这条公式解释了很多现象。为什么"演示很惊艳、日常掉链子"？因为演示只展示"省下的时间"，不展示"监督成本"。为什么用户装了两天就卸载？因为监督成本超过了省下的时间，价值变成负数。为什么"主动性二三十分"是致命的？因为主动性越低，监督成本越高。</p>
+<p>而可靠性是乘数，不是加数。一个 20 步的任务，单步成功率 95%，全程做对的概率只有 36%。这就是为什么"能办一件事"和"能天天办这件事"之间隔着一个品类。</p></section><section class="chapter" id="p1-5"><h2>5. 为什么是 2026</h2><p>如果五年前就有人想做 Personal Agent，他缺什么？缺四样东西，2023 到 2026 年陆续补齐了。</p>
+<p><strong>第一，长程任务的执行栈。</strong> coding agent 在 2025 年跑通了"连续几十分钟、调用几十次工具、失败自己重试"的模式。齐俊元在晚点的访谈里把这条因果讲得最清楚：先有一群人相信"能有一个 AI 系统一直在那儿"，等 coding agent 好用了，他们才开始用长线程任务去试。Personal Agent 不是从聊天框里长出来的，是从任务执行栈里长出来的。</p>
+<p><strong>第二，标准化的云端身体。</strong> Muse 的专属 Linux VM、Dots 的云电脑加 Chrome、Today 的 24 小时云电脑、Cue 的独立云电脑、Grok Bot 的共享电脑——五家公司，五种实现，同一个判断：Agent 需要一个不依赖用户设备的身体。没有它，"关掉 App 继续干活"不成立。</p>
+<p><strong>第三，记忆工程从"上下文窗口"变成"产品资产"。</strong> 2023 年 MemGPT 把上下文当内存、外部存储当磁盘；2026 年的产品把它做成了界面：可查看、可编辑、可删除的账本（Today）、关于你的 wiki（Town）、三层记忆（灵光）。记忆一旦可见，就同时成为信任工具和切换成本。</p>
+<p><strong>第四，模型目标开始分化。</strong> 这是最反直觉的一条。Today 团队发现：最近几代模型的 coding 能力越来越强，交互反而越来越差，"越来越不说人话"；在他们内部的个人助理评测集上，部分新模型的分数在下降。于是他们决定自训"交互模型"。模型层的优化目标分化，给了产品公司一个缝隙。</p>
+<p>再加上资本与叙事的助推：Menlo 的数据显示 agent 用户付费率高达 92%，2026 年上半年这条赛道几乎每周都有融资。四样东西凑齐，品类就起跑了。</p>
+<p>但"起跑"不等于"跑通"。接下来两部分，一部分讲它怎么走到今天，一部分讲它今天到底站在哪。</p></section></section><section class="part" id="p2"><div class="part-head"><div class="part-no">PART 2</div><h1>第二部分 来路：十五年，三次失败，一次转向</h1></div><section class="chapter" id="p2-1"><h2>6. 前史：意图解析的十五年（2011–2022）</h2><p>Personal Agent 不是 2026 年才有的想法。它有一个很长的、失败的前史。</p>
+<p><strong>2011 年，Siri 发布。</strong> 它第一次让普通人相信"手机里可以住一个人"。但 Siri 的技术路线是意图解析：把一句话映射到有限的意图槽位，再去调用对应的服务。这条路在封闭域里能跑，在开放域里必然失败——你无法穷举人在生活里的各种需求。齐俊元后来在访谈里用一句话总结了这件事："最早 Siri 还是用策略树来提供问答能力，这无法穷举人在生活里的各种需求，所以无法规模化。"</p>
+<p><strong>2012 年，Google Now 发布。</strong> 它是这十五年里唯一把"主动"做成功的产品：根据时间、位置、日历，主动推卡片——该出门了、航班延误了、前面堵车。它成功的原因是场景极窄、数据极全、预期极低。但它没有"代理执行"，只能提醒，不能替你办。</p>
+<p><strong>2014 年，Alexa 发布。</strong> 它把"助手"从手机搬到客厅，用硬件换场景。失败的原因和 Siri 一样：技能是有限的，且每个技能都要单独开发。</p>
+<p><strong>2017 年，微信小程序上线。</strong> 这是另一条路：不做一个全能的助手，而是把"服务供给"做成生态，让用户在微信里完成订票、点餐、挂号。它解决了"供给"，但没有"代理"——每一步仍然要用户自己点。</p>
+<p><strong>2018 到 2022 年，RPA 与自动化工作流。</strong> Zapier、UiPath 这类工具证明了一件事：只要流程被写死，机器可以替你执行。但它们有执行、没有判断；遇到没写过的情况就停住。</p>
+<p>这十五年留下三条互不相通的路线：<strong>助手（Siri/Alexa）有交互、没有执行；主动（Google Now）有判断、没有执行；自动化（RPA）有执行、没有判断。</strong> 每条都缺一块，而缺的那块恰好是同一块：开放域里的判断力。</p>
+<blockquote>
+<p>这段时间最大的遗产不是任何一款产品，而是一个被反复验证的结论：<strong>"助手"这个词承诺了太多，而技术只能兑现很少。</strong></p>
+</blockquote></section><section class="chapter" id="p2-2"><h2>7. 转折：从插件到任务（2023–2024）</h2><p>2022 年 11 月 30 日，ChatGPT 发布。它没有解决执行，但它解决了"判断"——至少在语言层面。</p>
+<p><strong>2023 年 3 月，ChatGPT 插件发布。</strong> 第一次，模型可以调用外部工具。同月，AutoGPT 出现：给定一个目标，它自己拆任务、自己调用工具、自己循环。它在演示里惊人，在现实里不可用——循环会跑偏、会烧钱、会编造中间结果。但它是第一个把"自主循环"摆到公众面前的东西。</p>
+<p><strong>2023 年 10 月，MemGPT 论文发布。</strong> 它把上下文窗口当内存、把外部存储当磁盘，第一次把"记忆"做成一个可工程化的分层系统。今天所有 Personal Agent 的记忆架构，都能追溯到这条线。</p>
+<p><strong>2024 年 10 月，Anthropic 发布 computer use。</strong> 模型第一次能"看屏幕、动鼠标"。它不优雅、不稳定，但它绕过了 API 生态：只要能看见的界面，就能操作。这为后来的"云电脑"路线埋下伏笔。</p>
+<p><strong>2024 年 11 月，MCP 发布。</strong> 一个让模型连接外部工具与数据的开放协议。它解决的是"供给"：把每个服务单独适配，变成一次标准化接入。</p>
+<p><strong>2025 年 1 月，OpenAI 发布 Operator。</strong> 一个能自己开浏览器的 agent。它证明了"代用户操作网页"在产品上可行，也暴露了 captcha、登录态、支付确认这三道墙。</p>
+<p><strong>2025 年 3 月 6 日，Manus 发布。</strong> 第一个面向普通用户的"通用任务代理"。邀请码被炒到高价，ARR 在九个月内破 1 亿美元。它让整个行业相信：通用 agent 可以是一个消费级产品，而不是一个开发者工具。</p>
+<p>这一阶段的遗产有四样：<strong>任务栈</strong>（拆解、工具调用、重试）、<strong>沙箱</strong>（云电脑/浏览器）、<strong>记忆分层</strong>、<strong>评测基准</strong>（GAIA、WebArena、τ-bench）。四样东西凑齐，才轮到 2026 年的产品创新。</p></section><section class="chapter" id="p2-3"><h2>8. 2026：八家公司的九个月</h2><p>把 2026 年的关键节点排成一条线，会看到一种罕见的密度。</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>事件</th>
+<th>意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-03-04</td>
+<td>Today AI 注册（上海）</td>
+<td>中国第一家通用个人助理创业公司</td>
+</tr>
+<tr>
+<td>2026-06-03</td>
+<td>Town 发布，同日 5500 万美元 A 轮</td>
+<td>邮件原生路线成立</td>
+</tr>
+<tr>
+<td>2026-08-11</td>
+<td>Grok Bot 上线</td>
+<td>第一个"多 Agent 编制"产品</td>
+</tr>
+<tr>
+<td>2026-09-08</td>
+<td>Muse 发布（美加）</td>
+<td>第一个"每人一台云电脑"的消费级产品</td>
+</tr>
+<tr>
+<td>2026-09-08</td>
+<td>Today 全球版上线</td>
+<td>单会话 + 活记忆路线出海</td>
+</tr>
+<tr>
+<td>2026-09-24</td>
+<td>Today 国内版上线</td>
+<td>中国市场竞争正式开始</td>
+</tr>
+<tr>
+<td>2026-09-28</td>
+<td>Cue 发布</td>
+<td>第一个给 Agent 独立身份的消费级产品</td>
+</tr>
+<tr>
+<td>2026-09-29</td>
+<td>Dots 发布（OpenAI DevDay）</td>
+<td>大厂把"常驻代理"做成订阅档</td>
+</tr>
+<tr>
+<td>2026-10-19</td>
+<td>Town 1.08 亿美元 B 轮、10 亿美元估值</td>
+<td>四个月从 A 到独角兽</td>
+</tr>
+<tr>
+<td>2026-10-27</td>
+<td>灵光 2.0 全量上线</td>
+<td>"事项"成为产品主轴</td>
+</tr>
+<tr>
+<td>2026-11-18/19</td>
+<td>Muse 跨账号串号曝光</td>
+<td>品类第一次系统性信任危机</td>
+</tr>
+</tbody>
+</table>
+<figure class="fig"><svg viewBox="0 0 920 420" role="img" aria-label="Personal Agent 十五年时间线" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#FFFDF9"/><line x1="60" y1="240" x2="880" y2="240" stroke="#1B2A41" stroke-width="2"/><circle cx="60" cy="240" r="6.5" fill="#8A8F98"/><line x1="60" y1="232" x2="60" y2="122" stroke="#8A8F98" stroke-width="1" stroke-dasharray="2 3"/><text x="60" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#8A8F98" font-family="PingFang SC, sans-serif">2011</text><text x="60" y="83" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">Siri</text><text x="60" y="99" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">意图解析</text><circle cx="177" cy="240" r="6.5" fill="#8A8F98"/><line x1="177" y1="248" x2="177" y2="296" stroke="#8A8F98" stroke-width="1" stroke-dasharray="2 3"/><text x="177" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#8A8F98" font-family="PingFang SC, sans-serif">2012</text><text x="177" y="327" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">Google Now</text><text x="177" y="343" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">主动卡片</text><circle cx="294" cy="240" r="6.5" fill="#8A8F98"/><line x1="294" y1="232" x2="294" y2="102" stroke="#8A8F98" stroke-width="1" stroke-dasharray="2 3"/><text x="294" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#8A8F98" font-family="PingFang SC, sans-serif">2014</text><text x="294" y="63" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">Alexa</text><text x="294" y="79" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">硬件助手</text><circle cx="411" cy="240" r="6.5" fill="#8A8F98"/><line x1="411" y1="248" x2="411" y2="368" stroke="#8A8F98" stroke-width="1" stroke-dasharray="2 3"/><text x="411" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#8A8F98" font-family="PingFang SC, sans-serif">2017</text><text x="411" y="399" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">小程序</text><text x="411" y="415" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">服务供给</text><circle cx="529" cy="240" r="6.5" fill="#B8451C"/><line x1="529" y1="232" x2="529" y2="122" stroke="#B8451C" stroke-width="1" stroke-dasharray="2 3"/><text x="529" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#B8451C" font-family="PingFang SC, sans-serif">2023</text><text x="529" y="83" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">AutoGPT / MemGPT</text><text x="529" y="99" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">自主循环 / 记忆分层</text><circle cx="646" cy="240" r="6.5" fill="#B8451C"/><line x1="646" y1="248" x2="646" y2="296" stroke="#B8451C" stroke-width="1" stroke-dasharray="2 3"/><text x="646" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#B8451C" font-family="PingFang SC, sans-serif">2024</text><text x="646" y="327" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">Computer Use / MCP</text><text x="646" y="343" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">动手 + 协议</text><circle cx="763" cy="240" r="6.5" fill="#B8451C"/><line x1="763" y1="232" x2="763" y2="102" stroke="#B8451C" stroke-width="1" stroke-dasharray="2 3"/><text x="763" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#B8451C" font-family="PingFang SC, sans-serif">2025</text><text x="763" y="63" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">Manus</text><text x="763" y="79" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">通用任务代理</text><circle cx="880" cy="240" r="6.5" fill="#1B2A41"/><line x1="880" y1="248" x2="880" y2="368" stroke="#1B2A41" stroke-width="1" stroke-dasharray="2 3"/><text x="880" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#1B2A41" font-family="PingFang SC, sans-serif">2026</text><text x="880" y="399" text-anchor="middle" font-size="11.5" fill="#111827" font-family="PingFang SC, sans-serif">八家产品</text><text x="880" y="415" text-anchor="middle" font-size="10" fill="#6B7280" font-family="PingFang SC, sans-serif">个人代理元年</text></svg><figcaption>图 1 · 十五年，三次失败，一次转向</figcaption></figure>
+
+<p>九个月里，八家公司做了八种完全不同的产品。这不是巧合，是同一道题的不同解法：<strong>当模型能力足够、执行环境标准化之后，"个人代理"应该长成什么样？</strong></p>
+<p>答案分成了三类：</p>
+<ul>
+<li><strong>生活代理</strong>：Today、Muse、Instinct。假设人需要"一个了解自己、会主动开口的东西"。</li>
+<li><strong>工作代理</strong>：Grok Bot、Dots、Town。假设人需要"一个能接活、能交付、能被审计的同事"。</li>
+<li><strong>身份与事项</strong>：Cue、灵光。假设人需要"一种能力"——以你的名义对外，或替你盯住一件事。</li>
+</ul>
+<p>三类产品对应三种收费：订阅（生活）、席位（工作）、抽佣/服务费（身份与事项）。三种收费又对应三种组织：消费产品团队、企业软件团队、基础设施团队。</p>
+<blockquote>
+<p>2026 年最重要的变化不是某个功能，而是<strong>产品单位变了</strong>：从"一次对话"变成"一件事、一个人、一个岗位、一个身份"。单位一变，记忆、主动性、执行、收费全部要重做。</p>
+</blockquote></section><section class="chapter" id="p2-4"><h2>9. 一条主线：责任时间的四次延长</h2><p>如果把十五年的历史压缩成一条线，它其实只做了一件事：<strong>把软件的责任时间不断往后推。</strong></p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>责任终点</th>
+<th>代表</th>
+<th>需要的基础设施</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>聊天机器人</td>
+<td>回答结束</td>
+<td>ChatGPT</td>
+<td>语言模型</td>
+</tr>
+<tr>
+<td>任务代理</td>
+<td>任务完成</td>
+<td>Manus、Operator</td>
+<td>工具调用、沙箱、重试</td>
+</tr>
+<tr>
+<td>事项代理</td>
+<td>事情办完（几天）</td>
+<td>灵光、Dots</td>
+<td>长程记忆、状态机、通知</td>
+</tr>
+<tr>
+<td>关系代理</td>
+<td>下一次见面（几月）</td>
+<td>Today、Town</td>
+<td>个人档案、主动性、信任</td>
+</tr>
+<tr>
+<td>身份代理</td>
+<td>长期代表（几年）</td>
+<td>Cue</td>
+<td>独立身份、授权、责任</td>
+</tr>
+</tbody>
+</table>
+<p>每往后推一档，需要的基础设施就多一层，失败的成本也高一档。回答错了可以重问；任务错了可以重做；事项错了会耽误时间；关系错了会伤感情；身份错了会出事。</p>
+<p>这解释了为什么"主动性"这么难：它不是加一个推送，而是要让系统在"责任时间"里持续判断"现在该不该说话"。也解释了为什么"可问责"是最后一道门：责任时间越长，出事时的解释成本越高。</p></section><section class="chapter" id="p2-5"><h2>10. 中国与美国：两种长法</h2><p>同一个品类，中美长出了不同的形状。</p>
+<p><strong>美国是"模型公司做入口，创业公司做垂直"。</strong> OpenAI 把 Dots 直接放进 ChatGPT 订阅；Meta 用分发把 Muse 推到千万下载；xAI 用 X 和 Cursor 的渠道推 Grok Bot。创业公司则往垂直走：Town 做邮件、Instinct 做零界面、Cue 做身份。它们的共同点是：<strong>供给相对开放</strong>——Stripe、Shopify、Slack、Google Workspace 都愿意给 API。</p>
+<p><strong>中国是"生态内做产品，创业公司做通用"。</strong> 灵光长在蚂蚁生态里，能接支付宝账单、钉钉、飞书、米家、12306，但也被自家安全策略和阿里系合规隔离卡住：钉钉发消息被灵光自己的策略拦截，淘宝购物车被反爬拦死，瑞幸无法调起支付宝 AI 付。Today 则选择做通用产品，代价是读不到微信聊天记录与支付宝账单。</p>
+<p><strong>结果</strong>：美国拼"能力 + 分发"，中国拼"生态 + 关系"。美国的产品更容易做出"通用感"，中国的产品更容易做出"办事感"，但两边的天花板都由供给决定。</p>
+<p>一个数字可以说明差距：2026 年 10 月，155 款 App 拒绝豆包手机助手的 GUI 操作，其中腾讯系 66 款、阿里系 23 款。在美国，这个数字会小得多——不是因为美国公司更开放，而是因为美国的服务更多以 API 形式存在。</p>
+<blockquote>
+<p>所以"中国会不会出现自己的 Personal Agent"这个问题，答案不取决于模型，取决于微信、支付宝、高德、抖音愿不愿意开一扇门。</p>
+</blockquote></section></section><section class="part" id="p3"><div class="part-head"><div class="part-no">PART 3</div><h1>第三部分 现状：八种解法，四条算术</h1></div><section class="chapter" id="p3-1"><h2>11. 一张表看完八家</h2><table>
+<thead>
+<tr>
+<th>产品</th>
+<th>基本单位</th>
+<th>入口</th>
+<th>执行环境</th>
+<th>记忆</th>
+<th>收费</th>
+<th>关键数字</th>
+<th>一句话判词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Today</strong></td>
+<td>关系</td>
+<td>独立 App + 微信/iMessage</td>
+<td>云电脑</td>
+<td>可编辑的活记忆</td>
+<td>海外 20/200 美元，国内免费</td>
+<td>融资 2 亿美元+，8 家投资方</td>
+<td>方向最对，审美最好，判断力最缺，信任设计最险</td>
+</tr>
+<tr>
+<td><strong>灵光</strong></td>
+<td>事项</td>
+<td>独立 App（蚂蚁）</td>
+<td>云主机 + 40 连接器</td>
+<td>三层记忆</td>
+<td>免费</td>
+<td>累计 2000 万，月活 347.6 万</td>
+<td>第一个把"管事"做成主轴，也第一个把"管不了"摊在台面</td>
+</tr>
+<tr>
+<td><strong>Muse</strong></td>
+<td>生活</td>
+<td>App + WhatsApp</td>
+<td>专属 Linux VM</td>
+<td>VM 内全量</td>
+<td>免费 / 20 / 100 美元</td>
+<td>下载 1000 万，D14 留存 23%</td>
+<td>把代理执行做成零门槛消费品，门锁却是上线前两周才补的</td>
+</tr>
+<tr>
+<td><strong>Grok Bot</strong></td>
+<td>岗位</td>
+<td>桌面 + iOS + Slack + X</td>
+<td>共享云电脑</td>
+<td>每个 Bot 独立</td>
+<td>30–200 美元</td>
+<td>付费周活 80 万</td>
+<td>增长最快，也最快撞上成本墙；卖一份亏一份</td>
+</tr>
+<tr>
+<td><strong>Dots</strong></td>
+<td>责任</td>
+<td>ChatGPT/Slack/Teams/语音</td>
+<td>云电脑 + Chrome</td>
+<td>ChatGPT 记忆中枢</td>
+<td>含在 Pro 100–500 美元</td>
+<td>100 万个 dot 在跑</td>
+<td>最像企业软件、最不像生活伙伴</td>
+</tr>
+<tr>
+<td><strong>Cue</strong></td>
+<td>身份</td>
+<td>App + Messages/WhatsApp</td>
+<td>云电脑 + 电话 + 钱包</td>
+<td>职责 + 背景</td>
+<td>邀请制免费</td>
+<td>母公司估值 40 亿美元</td>
+<td>把"替我干活"推到"替我出面"，但名片它发、责任你担</td>
+</tr>
+<tr>
+<td><strong>Instinct</strong></td>
+<td>委托</td>
+<td>iMessage/WhatsApp/短信/邮件/电话</td>
+<td>第三方服务 + 云电脑</td>
+<td>对话</td>
+<td>免费，赌 2%–2.5% 抽佣</td>
+<td>14 人，估值 100 亿美元</td>
+<td>把界面减到零、把权限加到满，脚下四条管道没有一条属于自己</td>
+</tr>
+<tr>
+<td><strong>Town</strong></td>
+<td>值班</td>
+<td>邮件 + 日历 + App</td>
+<td>云 + 邮件</td>
+<td>关于你的 wiki</td>
+<td>15–199 美元/席位 71 美元</td>
+<td>试用转付费 15%+</td>
+<td>最像真产品，也最像用增长买时间</td>
+</tr>
+</tbody>
+</table>
+<figure class="fig"><svg viewBox="0 0 760 520" role="img" aria-label="八家产品的定位图" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#FFFDF9"/><line x1="90" y1="440" x2="700" y2="440" stroke="#E3DACA" stroke-width="1"/><text x="78" y="444" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="monospace">0</text><line x1="90" y1="345" x2="700" y2="345" stroke="#E3DACA" stroke-width="1"/><text x="78" y="349" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="monospace">25</text><line x1="90" y1="250" x2="700" y2="250" stroke="#E3DACA" stroke-width="1"/><text x="78" y="254" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="monospace">50</text><line x1="90" y1="155" x2="700" y2="155" stroke="#E3DACA" stroke-width="1"/><text x="78" y="159" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="monospace">75</text><line x1="90" y1="60" x2="700" y2="60" stroke="#E3DACA" stroke-width="1"/><text x="78" y="64" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="monospace">100</text><line x1="90" y1="60" x2="90" y2="440" stroke="#E3DACA" stroke-width="1" stroke-dasharray="2 4"/><text x="90" y="458" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="monospace">0</text><line x1="242" y1="60" x2="242" y2="440" stroke="#E3DACA" stroke-width="1" stroke-dasharray="2 4"/><text x="242" y="458" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="monospace">25</text><line x1="395" y1="60" x2="395" y2="440" stroke="#E3DACA" stroke-width="1" stroke-dasharray="2 4"/><text x="395" y="458" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="monospace">50</text><line x1="548" y1="60" x2="548" y2="440" stroke="#E3DACA" stroke-width="1" stroke-dasharray="2 4"/><text x="548" y="458" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="monospace">75</text><line x1="700" y1="60" x2="700" y2="440" stroke="#E3DACA" stroke-width="1" stroke-dasharray="2 4"/><text x="700" y="458" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="monospace">100</text><line x1="90" y1="440" x2="700" y2="440" stroke="#1B2A41" stroke-width="1.5"/><line x1="90" y1="60" x2="90" y2="440" stroke="#1B2A41" stroke-width="1.5"/><text x="395.0" y="482" text-anchor="middle" font-size="12" fill="#374151" font-family="PingFang SC, sans-serif">生活  ←——————————→  工作</text><text x="76" y="46" text-anchor="end" font-size="12" fill="#374151" font-family="PingFang SC, sans-serif">代理 ↑</text><text x="76" y="466" text-anchor="end" font-size="12" fill="#374151" font-family="PingFang SC, sans-serif">助手 ↓</text><circle cx="224" cy="182" r="7" fill="#B8451C"/><text x="236" y="186" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Today</text><circle cx="273" cy="144" r="7" fill="#1F6F5C"/><text x="285" y="148" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">灵光</text><circle cx="200" cy="117" r="7" fill="#6B4C9A"/><text x="212" y="121" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Muse</text><circle cx="242" cy="106" r="7" fill="#8A6D3B"/><text x="254" y="110" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Instinct</text><circle cx="364" cy="98" r="7" fill="#A03B5C"/><text x="376" y="102" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Cue</text><circle cx="627" cy="166" r="7" fill="#2B2B2B"/><text x="639" y="170" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Grok Bot</text><circle cx="578" cy="204" r="7" fill="#1B4F72"/><text x="590" y="208" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Dots</text><circle cx="548" cy="269" r="7" fill="#3F6B4A"/><text x="560" y="273" font-size="12" fill="#111827" font-family="PingFang SC, sans-serif">Town</text><text x="700" y="508" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="PingFang SC, sans-serif">作者定位，非官方 · 2026.11</text></svg><figcaption>图 2 · 八家产品的位置：生活 / 工作 × 助手 / 代理</figcaption></figure>
+
+<p>这张表最值得看的不是"谁功能多"，而是四列：<strong>基本单位、入口、执行环境、收费</strong>。它们几乎决定了一家公司的全部命运。</p></section><section class="chapter" id="p3-2"><h2>12. Today：把&quot;主动&quot;做成制度</h2><p><strong>赌什么。</strong> 赌"人需要一个记得自己、会主动开口的伙伴"，而不是一个更聪明的工具。为此它做了三个反直觉的决定：所有交互放在一条永不结束的对话里；不要卡片流，用纯文本长段落；每天只在早晨和傍晚两个锚点先开口。</p>
+<p><strong>做对了什么。</strong> 第一，Living Memory 把记忆从黑箱做成账本——可逐行查看、修改、删除，这是八家里唯一把"记忆"做成界面的。第二，双锚点加"每条主动消息都得是你愿意让一个人特地来告诉你的事"，给主动性设了道德门槛。第三，确认后才执行的边界守得住：实测中它替用户填好退订短信，但坚持让用户手动点发送。</p>
+<p><strong>欠什么。</strong> 一是判断力：官方说两个锚点，实测是一天 3–5 条不定时推送，且没有关闭选项。二是信任设计：国内版上线头几天曝出"文稿、下载、桌面权限默认勾选"，首批用户的原话是"吓得我直接注销卸载了"。三是证据：留存只有创始人一句"做过产品里最好"，没有 D1/D7/D30；官网月访问 7.2 万次，环比 -39.4%。</p>
+<p><strong>材料库里的一个反证。</strong> 官方叙事强调"个人数据留在本地"，但英文隐私政策明写 HealthKit 数据加密后同步到 Today 云端、由第三方 AI Providers 处理内容；主体是新加坡实体。这不是说它撒谎，而是说<strong>叙事的颗粒度比条款粗</strong>——而用户最终信的是条款。</p>
+<p><strong>判词。</strong> 方向最对，审美最好，判断力最缺，信任设计最险。它把"主动"做成了日程制度，却还没学会在该沉默时沉默。如果明天关停，用户失去的不是功能，是一份被别人替他维护了几个月的"关于我的结构化事实"。</p></section><section class="chapter" id="p3-3"><h2>13. 灵光：把&quot;事项&quot;做成产品</h2><p><strong>赌什么。</strong> 赌"生活不是一次对话，而是一段等待"。所以它把基本单位从"对话"换成"事项"：你说"帮我盯着这件事"，它在云主机里记着、盯着、到点汇报，退出 App 也不停。</p>
+<p><strong>做对了什么。</strong> 第一，事项是这批产品里唯一真正的产品定义创新——它把责任时间从"一次执行"拉长到"几天到几周"。第二，供给做得最实：40 个连接器，从支付宝账单、钉钉、飞书到米家、12306，甚至延伸到车机与手环。第三，把"管不了"摊在台面上：协议第 1.3 条明写"视为用户本人操作，后果由用户承担"。</p>
+<p><strong>欠什么。</strong> 一是上下文：钉钉发消息被灵光自己的安全策略拦截，淘宝购物车被反爬拦死，米家接口连续限流，瑞幸无法调起支付宝 AI 付。四是自家门禁，不是外部墙。二是证据：2000 万累计用户对 347.6 万月活，落差就是"尝鲜"与"日用"的距离；三日留存 21.2% 还是 1.0 时期的数据。三是"办事"的最后一公里：四篇独立实测在支付确认环节全部回退给用户手动确认，没有一例代下单成功。</p>
+<p><strong>一个被忽略的数字。</strong> 首周 116 万事项、360 万次执行，两周 300 万事项、1100 万次执行——平均每个事项执行 3.1 到 3.7 次。对一个号称"持续监测"的产品，这个频次偏低：它更像"定时提醒"，还不像"持续盯守"。</p>
+<p><strong>判词。</strong> 中国第一个把"管事"做成产品主轴的 Agent，也是第一个把"管不了"摊在台面上的 Agent。它赌对了事项与供给，还没赌赢上下文——因为上下文长在别人的围墙里。</p></section><section class="chapter" id="p3-4"><h2>14. Muse：把&quot;云电脑&quot;发给每个人</h2><p><strong>赌什么。</strong> 赌"懒"：给每个普通人发一台云端 Linux 电脑，里面住着一个会记事、会开浏览器、能拿你的卡付钱的 Agent。分发靠 Meta，获客成本几乎为零。</p>
+<p><strong>做对了什么。</strong> 第一，零门槛：40 天美国下载破 1000 万，次日留存 73.3%，证明"免费云电脑"是获客核弹。第二，工程上认真：systemd-nspawn 隔离、Sentinel 作为连接器与出网的唯一授权方、authd 做凭证替身（Agent 永远看不到真密码）、eBPF 追踪"读过用户数据的请求"。第三，商业化跑通了第一步：25% 的设置用户每天使用，25% 用它找优惠或下单，客单 200 美元以上。</p>
+<p><strong>欠什么。</strong> 一是安全：上线前两周才做"服务加固冲刺"，内部信承认 KVM 逃逸报告激增；404 Media 引安全研究员的话说"让生产环境只隔一次 KVM 逃逸，简直是不负责任"。二是串号：2026 年 11 月 Reuters 曝出二十多条内部帖，指跨账号看到别人的银行余额、没下过的单；Meta 称"孤立事件"，拒绝给数量。三是经济：Power 月费 20 美元、德银估算月成本 35.05 美元；Maximum 100 美元对 165.90 美元。</p>
+<p><strong>一个被忽略的细节。</strong> 第 14 天留存跌到 23%，ChatGPT 在同一区间反超。这说明"云电脑"能解决第一次的好奇，解决不了第 14 天的理由。</p>
+<p><strong>判词。</strong> 它赢在把"代理执行"做成了零门槛消费品，输在这台电脑里装的是一个人的全部生活，而门锁是上线前两周才补的。</p></section><section class="chapter" id="p3-5"><h2>15. Grok Bot：给 Agent 一个编制</h2><p><strong>赌什么。</strong> 赌"组织成本"：过去你要自己决定这个聊天框扮演什么角色、补什么背景、按什么标准交付；现在这些决定被产品提前做成了岗位。你雇的不是助手，是一个编制——最多 50 个具名 Bot，各有职责与记忆，互相派活、互相交接。</p>
+<p><strong>做对了什么。</strong> 第一，产品化极强：一周实测合并 78 个 PR（此前最好 35），说明"派活像发微信"确实降低了门槛。第二，分发独一份：X 上 @bot 派活、Cursor 装机量、SuperGrok 订阅三条渠道叠加。第三，增长真实：付费周活 80 万、日活 60 多万，App Store 4.92 分。</p>
+<p><strong>欠什么。</strong> 一是架构债：一个账号只有一台共享云电脑，文件、浏览器会话、登录态全共享，官方文档明写"Bot 之间没有安全边界"（企业版才一人一台 microVM）。二是稳定性：11 月起连续出现 840 秒超时、磁盘写满、开不了机。三是成本：马斯克自己说"服务成本相对于收入，高得不可持续"，随后额度收紧、用户被锁到下周重置。四是能力：Grok 4.8 灰度时他承认"不如 Opus 5.5"。</p>
+<p><strong>一个危险的先例。</strong> 一位 CEO 的"Personal CFO"Bot 只有银行只读权限、没有 Slack 权限，却把余额与支出以他的名义发进了公司高管群。官方文档的"无边界"设计，让这类事故从"可能"变成"迟早"。</p>
+<p><strong>判词。</strong> 2026 年增长最快、也最快撞上成本墙的个人 Agent。它证明了"给 Agent 一个岗位"能换来使用意愿，也证明了这门生意目前卖一份亏一份。</p></section><section class="chapter" id="p3-6"><h2>16. Dots：把&quot;责任&quot;卖给企业</h2><p><strong>赌什么。</strong> 赌"治理"：一个 dot 对一件事负责，跨 ChatGPT、Slack、Teams、语音共用一份上下文；权限、审批、身份、审计全部做进产品。它不卖"更聪明的聊天"，卖"一件持续有人盯着的责任"。</p>
+<p><strong>做对了什么。</strong> 第一，企业级设计完整：Custom Rules 四档（直接做、事先批准、每次问、交回给人），规则不能授予应用权限，也压不过内置安全要求。第二，供给最广：4000+ 应用连接器，云电脑加 Chrome。第三，定价清楚：首个 dot 含在 Pro 与 Business Premium 内，不额外收费；企业版 2027 年 1 月 14 日开始计费。</p>
+<p><strong>欠什么。</strong> 一是主动性被压到最低：默认"先提议"，它更像一个高级执行器，而不是会自己发现问题的同事。二是可靠性：WIRED 实测叫错记者名字、解不开购物网站的拼图 captcha、语音把嘟囔听成"我也爱你"；系统卡显示链式任务从 5 步加到 10 步，被标记为"边界问题"的比例从 8.6% 升到 19.7%。三是透明度：单 dot 月均 token、云电脑成本、留存、ARR 全部空白。</p>
+<p><strong>一个容易误读的数字。</strong> "100 万个 dot 在跑"是创建量，不是付费用户；它甚至不排除同一个人建了多个。把它当 DAU 会高估一个数量级。</p>
+<p><strong>判词。</strong> 它把"雇一个数字同事"做成了可开票的订阅档，也是八家里最像企业软件、最不像生活伙伴的那个。它用权限、审批、身份、审计换来了可信，也用同一套东西换走了惊喜。</p></section><section class="chapter" id="p3-7"><h2>17. Cue：给 Agent 一张名片</h2><p><strong>赌什么。</strong> 赌"身份"：Agent 要替你办事，首先得有一个"你"的身份。没有独立邮箱，它没法注册；没有独立电话，它没法接验证码；没有钱包，它没法付款。所以 Cue 给每个 Agent 配独立邮箱、电话、钱包、云电脑。</p>
+<p><strong>做对了什么。</strong> 第一，问题选得准：这是"个人助理"一词的定义性缺口，Dots 有云电脑、Muse 有 VM、Town 有邮箱，只有 Cue 给了 Agent 一张"对外名片"。第二，路径完整：六个入口，包括 Apple Messages 与 WhatsApp 直接对话；支付挂在 Stripe Link 上，是买而非自建。第三，身份叙事成立：它把执行从"替我干活"推到"替我出面"。</p>
+<p><strong>欠什么。</strong> 一是数据为零：定价、留存、任务成功率、号码供应商、能否接第三方验证码，全部未公开。二是责任：使用政策明文禁止冒充、未授权代理、未经同意录音，法律主体是用户。三是历史包袱：母公司 Manus 的 Meta 交易被发改委叫停，回购由腾讯牵头投资人完成，这条线让"身份"不只属于用户，也属于两个监管体系。</p>
+<p><strong>一个被低估的风险。</strong> 最危险的对手不是同行，是操作系统：Apple 给 Siri 一个 iCloud 邮箱加 Apple Pay，Google 给 Gemini 一个 Gmail 别名，Cue 的三件套会在一次系统更新里被复制，且不需要邀请码。</p>
+<p><strong>判词。</strong> 它把执行从"替我干活"推到"替我出面"，这一步是 Personal Agent 真正的分水岭；但名片是它发的，责任是你的。</p></section><section class="chapter" id="p3-8"><h2>18. Instinct：把界面减到零</h2><p><strong>赌什么。</strong> 赌"零界面"：不装 App，存下号码发短信就行。它用一台常驻云端的电脑和自己的电话线，替你订票、退货、约诊、追退款、打客服电话。</p>
+<p><strong>做对了什么。</strong> 第一，交互成本降到零：五个入口（iMessage、WhatsApp、短信、邮件、电话），没有 App，没有注册流程。第二，增长极快且几乎不花钱：10 万+ 用户、日增约 10%、营销支出为零，邀请码在 eBay 卖到 300 美元。第三，经济模型最健康：赌 2%–2.5% 的交易抽佣，对标 Shopify 与 App Store，而不是订阅。</p>
+<p><strong>欠什么。</strong> 一是管道：iMessage、WhatsApp、Gmail、运营商，四条没有一条属于自己；Meta 已禁止通用 AI 机器人经 WhatsApp Business API 分发，Google 被用户报告"把 Instinct 踢了出去"。二是信任：2026 年 8 月的条款危机里，旧条款授予"永久、不可撤销、可转授"的许可；整改只改了一半——断开服务仍保留已收集数据、账号删除最长 90 天、已训练模型不回滚、责任上限 100 美元。三是证据：40% 交卡、80% 留存都是创始人访谈口径，不是审计数据。</p>
+<p><strong>一个残酷的算术。</strong> 14 个人、100 亿美元估值，约 7.1 亿美元一个人。它说明资本市场在为"杠杆"定价：一个零界面 Agent 的理论服务能力可以随用户数线性扩张，而人力几乎不增。但杠杆也是风险：四条管道任何一条被掐断，都没有第二支团队能顶上。</p>
+<p><strong>判词。</strong> 它把"界面"减到零、把"权限"加到满——这是 2026 年最锋利的产品判断，也是最昂贵的一次信任预支。</p></section><section class="chapter" id="p3-9"><h2>19. Town：把邮箱当操作系统</h2><p><strong>赌什么。</strong> 赌"入口"：邮件和日历是工作里唯一每天必看、且天然带上下文的东西。注册先交出邮箱，否则不能用；它据此生成一份关于你的 wiki，再以一只可命名的动物替你整理收件箱、起草回信、准备会议、追跟进。</p>
+<p><strong>做对了什么。</strong> 第一，产品完整度最高：强制连接邮箱（约 30% 用户在这一步流失，创始人称之为"数据连接版的强制付费墙"）、五分钟生成传记、三套预设 Routine、CC 你的 Townie、会前简报与会后跟进，闭环最完整。第二，商业化最健康：试用转付费超过 15%，付费用户年均收入超过 700 美元，61 个集成全档位可用。第三，增长与融资节奏极快：A 轮到 B 轮只隔四个半月，B 轮 1.08 亿美元、10 亿美元估值。</p>
+<p><strong>欠什么。</strong> 一是最关键的动作为什么还停在审批按钮上：替你发出一封邮件，至今要你点头。二是 A2A（同事的 Agent 互相问话）只有约 10% 的用户自己发现，密度不够时它是负网络效应。三是规模：用户"接近 1 万"这个数字四个月没更新；App Store 只有 26 个评分。</p>
+<p><strong>一个被说反的事实。</strong> 中文转述常说"95% 批准率后 Town 加了护栏"，实际是<strong>撤除</strong>护栏——方向相反。这说明二手转述会系统性地把"放宽"写成"收紧"，因为后者更符合直觉。</p>
+<p><strong>判词。</strong> 八家里最像"真产品"、也最像"用增长买时间"的一个。入口赌邮件赌对了，护城河还只是雏形，而最关键的动作至今停在审批按钮上。</p></section><section class="chapter" id="p3-10"><h2>20. 四条算术</h2><p>八种解法，最后都要过四道算术。这四道题不过，产品再好也只是演示。</p>
+<h3>20.1 留存：分母是"第一次"</h3>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>留存</th>
+<th>口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muse</td>
+<td>次日 73.3%，第 14 天 23%</td>
+<td>81 国，第三方</td>
+</tr>
+<tr>
+<td>灵光</td>
+<td>三日 21.2%</td>
+<td>1.0 时期，第三方</td>
+</tr>
+<tr>
+<td>豆包 / 千问</td>
+<td>三日 30.92% / 27.99%</td>
+<td>同期对照</td>
+</tr>
+<tr>
+<td>Town</td>
+<td>试用转付费 &gt;15%</td>
+<td>付费口径，官方</td>
+</tr>
+<tr>
+<td>Instinct</td>
+<td>交敏感信息者 80%</td>
+<td>选择性样本，创始人</td>
+</tr>
+<tr>
+<td>Today / Dots / Grok Bot</td>
+<td>未公开</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>这张表最重要的不是数字，是<strong>口径的混乱</strong>：三日、十四日、试用转付费、选择性样本，被放在同一个"留存"标签下比较。真正可比的只有 Muse 与灵光的"新用户短期留存"：都在 20%–23% 区间，都低于传统社交产品的及格线。</p>
+<p>2026 年所有"增长神话"都建立在"第一次使用"上：Muse 40 天 1000 万下载、Grok Bot 80 万付费周活、灵光 2000 万累计用户、Dots 100 万个 dot 在跑。这些都是拉新的数字，不是日用的数字。</p>
+<h3>20.2 成本：越用越贵</h3>
+<p>传统软件边际成本趋零，所以订阅制成立；Agent 的成本随"干了多少活"线性增长。</p>
+<ul>
+<li>Muse：Power 月费 20 美元，德银估算月成本 35.05 美元；Maximum 100 美元对 165.90 美元。</li>
+<li>Grok Bot：马斯克承认"成本相对收入不可持续"，随后砍额度；财报会还提了一个结构性事实——<strong>每用户用量在上升，而不是像普通软件那样随时间衰减</strong>。</li>
+<li>Today：有用户让它写一份收购分析报告，几分钟烧掉 400 万 token；按 GPT-6 Astra 公开价粗算，仅这一单的 token 成本就在 40–200 美元。</li>
+<li>Dots：官方承认 dots "on the compute heavy side"，于是接入更便宜的模型并上线自动路由。</li>
+<li>Town：目标 18 个月后做到 20%–30% 毛利。</li>
+</ul>
+<p><strong>结论：订阅制在 Personal Agent 上是错配的。</strong> 正确的计价单位是"结果"——按任务、按成交、按省下的钱。Instinct 赌 2%–2.5% 抽佣、Town 目标毛利、灵光倾向会员费加抽佣，三家都在往同一个方向挪。</p>
+<h3>20.3 供给：上限由别人决定</h3>
+<ul>
+<li>155 款 App 拒绝豆包手机助手的 GUI 操作（腾讯系 66、阿里系 23）。</li>
+<li>亚马逊封禁 Muse；Delta、United、Yelp 用条款封堵 agent。</li>
+<li>灵光四连撞墙：钉钉、淘宝、米家、瑞幸。</li>
+<li>Today 读不到微信聊天记录与支付宝账单。</li>
+</ul>
+<p><strong>结论：前半场拼产品，后半场拼生态。</strong> 谁能让更多服务愿意开放，谁就能把"能办事"变成"能办很多事"。这也是为什么灵光必须绑蚂蚁、Cue 必须绑 Stripe、Dots 必须绑 4000 个应用。</p>
+<h3>20.4 信任：责任被合同转移了</h3>
+<ul>
+<li>Muse 串号：Meta 称"孤立事件"，拒绝给数量。</li>
+<li>Instinct 条款：责任上限 100 美元，断开服务仍保留已收集数据。</li>
+<li>Today：权限默认勾选，推送没有开关。</li>
+<li>灵光协议 1.3 条：视为用户本人操作，后果由用户承担。</li>
+<li>Cue 使用政策：法律主体是用户。</li>
+</ul>
+<p>五份合同，同一个动作：把责任从公司转移给用户。这不是某一家的问题，是品类的结构性选择——<strong>能力比责任跑得快。</strong></p></section><section class="chapter" id="p3-11"><h2>21. 评分：没有一家 5/5</h2><p>按五个条件打分（● 满足，◐ 部分，○ 不满足）：</p>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>长期</th>
+<th>个人化</th>
+<th>主动</th>
+<th>代理</th>
+<th>可问责</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Town</td>
+<td>●</td>
+<td>●</td>
+<td>◐</td>
+<td>●</td>
+<td>●</td>
+<td><strong>4.5</strong></td>
+</tr>
+<tr>
+<td>Today</td>
+<td>●</td>
+<td>●</td>
+<td>◐</td>
+<td>●</td>
+<td>◐</td>
+<td><strong>4.0</strong></td>
+</tr>
+<tr>
+<td>灵光</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td><strong>4.0</strong></td>
+</tr>
+<tr>
+<td>Instinct</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td><strong>4.0</strong></td>
+</tr>
+<tr>
+<td>Cue</td>
+<td>●</td>
+<td>●</td>
+<td>○</td>
+<td>●</td>
+<td>◐</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>●</td>
+<td>●</td>
+<td>◐</td>
+<td>●</td>
+<td>○</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Dots</td>
+<td>●</td>
+<td>◐</td>
+<td>○</td>
+<td>●</td>
+<td>●</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Grok Bot</td>
+<td>●</td>
+<td>◐</td>
+<td>◐</td>
+<td>●</td>
+<td>◐</td>
+<td>3.5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>没有一家 5/5。</strong> 最高的是 Town；Today、灵光、Instinct 并列 4.0；其余 3.5。</p>
+<p>但如果把五个维度拆开，只看"主动"和"可问责"这两项——它们分别对应"它会不会自己开口"和"它闯祸了谁负责"——会发现只有两家把其中一件事做成了制度：</p>
+<ul>
+<li><strong>Today 把"主动"做成了制度</strong>：双锚点、记忆账本、单会话。但它的"可问责"是半成品——权限默认勾选、推送没有开关、事故之后只有二手转述的补充说明。</li>
+<li><strong>Town 把"可问责"做成了制度</strong>：每封外发都要批准、审批收件箱、95% 批准率后才敢放宽。但它的"主动"是半成品——更像一个等你发指令的值班员。</li>
+</ul>
+<p><strong>这两家合起来，才是完整的产品。</strong> 它们也代表了两种完全不同的公司性格：一个产品原教旨，一个平台工程师。</p></section></section><section class="part" id="p4"><div class="part-head"><div class="part-no">PART 4</div><h1>第四部分 去向：三个阶段的赌局</h1></div><section class="chapter" id="p4-1"><h2>22. 三阶段：助理、管家、分身</h2><p>把未来五年拆成三段，每一段的竞争焦点、关键指标、胜负手都不同。</p>
+<h3>阶段一：助理期（2026–2027）</h3>
+<p><strong>比什么：第一次啊哈。</strong> 用户第一次看到"它记得我""它替我办成了"，会不会惊叹。
+<strong>指标：D7 留存、首个任务完成率。</strong>
+<strong>胜负手：交互与记忆。</strong></p>
+<p>这一阶段的产品本质是"一个更懂你的聊天框 + 一双能干活的手"。八家全部在这个阶段。它们的共同问题是：惊艳是一次性的，日常是重复的。</p>
+<h3>阶段二：管家期（2027–2028）</h3>
+<p><strong>比什么：持续委托。</strong> 用户敢不敢把一类责任交出去，而不是一次任务。
+<strong>指标：D30、任务接受率、复购。</strong>
+<strong>胜负手：供给与授权。</strong></p>
+<p>这一阶段需要三样东西：稳定的供给（能接多少服务）、清晰的授权（什么能自己做、什么要问）、可问责的机制（出错怎么办）。灵光的事项、Town 的 Routine、Dots 的 dot、Grok Bot 的岗位，都在往这个方向走。它们的共同问题是：授权粒度太粗，用户不敢放手。</p>
+<h3>阶段三：分身期（2029–2030）</h3>
+<p><strong>比什么：代表权。</strong> 用户敢不敢让它以你的名义签字、付款、谈判、维权。
+<strong>指标：代签金额、纠纷率、责任保险覆盖率。</strong>
+<strong>胜负手：身份与责任。</strong></p>
+<p>这一阶段需要的不是更强的模型，而是三样基础设施：可验证的身份、可执行的授权、可兜底的责任。Cue 是唯一从第一天就在做这件事的，但它的对手不是创业公司，是 Apple、Google、Stripe。</p>
+<blockquote>
+<p>三个阶段不是替代关系，是叠加关系。2028 年仍然会有大量用户停在"助理期"，就像今天仍有大量用户只用搜索框。</p>
+</blockquote></section><section class="chapter" id="p4-2"><h2>23. 五个确定性趋势</h2><p>以下五条，我认为在未来两年内发生的概率超过 70%。</p>
+<h3>趋势一：计费从"订阅"转向"结果"</h3>
+<p>订阅制与用量脱钩，必然导致额度削减（Grok Bot 已经发生），或者成本倒挂（Muse 正在发生）。唯一的出路是把计价单位换成"结果"：按任务、按成交、按省下的钱。</p>
+<p>证据链很清楚：Instinct 赌 2%–2.5% 抽佣；Town 目标 18 个月后 20%–30% 毛利；灵光倾向会员费加抽佣；连 Dots 的企业版也要在 2027 年按"希望 dot 达成的工作类型"收固定费率。</p>
+<p><strong>这意味着</strong>：未来两年会出现"按结果付费"的产品实验，且大概率从交易类场景（购物、旅行、退款）开始，因为结果可验证。</p>
+<h3>趋势二：记忆从"黑箱"到"可编辑资产"，再到"可携带"</h3>
+<p>第一代记忆是黑箱（Muse 的 VM、Dots 的记忆中枢）；第二代是账本（Today 的 Living Memory、Town 的 wiki）；第三代是"可携带"——用户的记忆能跨产品迁移。</p>
+<p>证据：MCP、A2A、AGENTS.md、PACT 四个协议在 2024–2026 年陆续出现；Instinct 同时挤进 PACT 与 Meta/Sierra 的 Personal Agent Protocol 两个阵营。协议层的竞争，本质是"谁来保管个人状态"。</p>
+<p><strong>这意味着</strong>：记忆的"可携带性"会成为监管与用户共同施压的方向；谁先把记忆做成可导出、可迁移的资产，谁就更容易获得信任。</p>
+<h3>趋势三：入口从"独立 App"转向"系统级 + 消息级"</h3>
+<p>Instinct 证明了"零界面"可行——不装 App，发短信就行；Today 的微信入口被用户形容为"微信列表里的一个好友"；手机厂商把 Agent 做成系统能力（Siri、Gemini、鸿蒙 Agent）。</p>
+<p><strong>这意味着</strong>：独立 App 的获客成本会继续上升；未来的入口更可能是"系统级 Agent + 消息通道 + 垂直 App"的组合，而不是一个万能 App。</p>
+<h3>趋势四：执行从"纯云 VM"转向"混合"</h3>
+<p>纯云 VM 体验完整但成本重（Muse 的账算不过来）；纯生态 API 成本轻但受制于人（灵光四连撞墙）；纯本机 GUI 最接近真实但最不稳定。未来的主流是混合：云 VM 跑重任务、生态 API 跑标准任务、本机 GUI 兜底。</p>
+<p><strong>这意味着</strong>：执行层的竞争不是"谁有云电脑"，而是"谁能在三种执行环境之间做对路由"。</p>
+<h3>趋势五：身份与授权成为独立层</h3>
+<p>Cue 给 Agent 发名片、PACT 做 agent 支付与身份、MCP 做工具授权、A2A 做 agent 之间协商——四个方向指向同一件事：<strong>Agent 需要一个可验证、可授权、可追责的身份层。</strong></p>
+<p><strong>这意味着</strong>：未来会出现"Agent 身份服务商"，就像今天的 Stripe 做支付、Auth0 做登录。创业公司的机会不在做另一个助理，而在做助理脚下的那层基础设施。</p></section><section class="chapter" id="p4-3"><h2>24. 三个分叉</h2><h3>分叉一：通用，还是垂直</h3>
+<p>通用路线的风险是样样通、样样松；垂直路线的风险是天花板低，但胜率高。</p>
+<p>我的判断：<strong>中国更可能走垂直 + 生态，美国更可能走通用 + 分发。</strong> 因为中国的超级 App 已经把通用入口占满，创业公司只能在缝隙里做深；美国的入口更分散，通用助理还有机会。</p>
+<h3>分叉二：一个 Agent，还是多个</h3>
+<p>生活场景一个（Today、Dots、Town），工作场景多个（Grok Bot、Cue）。终局大概率是"主 Agent + 后台多 Agent"：用户只跟一个主 Agent 说话，它在后台调用多个专业 Agent。</p>
+<p><strong>判断依据</strong>：用户的注意力是单线程的，但任务是并行的。产品必须让"交互单线程、执行多线程"。</p>
+<h3>分叉三：平台收编，还是协议共存</h3>
+<p>超级入口路线（20%）认为最终会有一家做成"AI 时代的微信"；协议路线（35%）认为入口会分散，状态层通过协议互通。</p>
+<p>我的判断：<strong>双入口（45%）是最可能的现实</strong>——生活一个入口、工作一个入口，中间通过协议互通。超级入口会出现，但只在局部场景（例如某个手机厂商的生态内）。</p></section><section class="chapter" id="p4-4"><h2>25. 三种终局</h2><h3>情景一：超级入口（概率 20%）</h3>
+<p><strong>画面</strong>：一家公司做出"AI 时代的微信"，一个 App 解决所有个人事务，其他产品沦为插件。
+<strong>触发条件</strong>：模型能力出现代际跃迁 + 供给端大规模开放 + 监管不干预。
+<strong>观察指标</strong>：是否有产品做到 1 亿 DAU 且 D30 &gt; 40%。
+<strong>为什么概率低</strong>：供给端不会同时开放；监管不会允许一个入口垄断"代表用户"的权力；用户对"一个 App 知道我所有事"的恐惧，比便利更强。</p>
+<h3>情景二：双入口（概率 45%）</h3>
+<p><strong>画面</strong>：生活一个入口，工作一个入口。生活入口可能是手机厂商的系统级 Agent，工作入口可能是 OpenAI/Microsoft 的 Agent 平台。两者通过协议互通。
+<strong>触发条件</strong>：手机厂商把 Agent 做成系统能力 + 企业软件把 Agent 做成标准功能。
+<strong>观察指标</strong>：Apple Intelligence / Gemini / 鸿蒙 Agent 的开放程度；Dots/Town 的企业渗透率。
+<strong>为什么概率最高</strong>：它符合平台史——入口从来不是一家，而是"生活"和"工作"两个场景各有一个；也符合监管偏好——两个总比一个好管。</p>
+<h3>情景三：状态层 + Agent 网络（概率 35%）</h3>
+<p><strong>画面</strong>：没有超级 App，只有一层"个人状态"（记忆、偏好、关系、授权），所有 Agent 通过协议调用它。用户在不同场景用不同的 Agent，但状态是连续的。
+<strong>触发条件</strong>：互操作协议成熟 + 用户对"数据可携带"的要求上升。
+<strong>观察指标</strong>：是否出现跨厂商的记忆标准；是否有公司靠"卖状态层"而非"卖入口"活下来。
+<strong>为什么概率不低</strong>：这是唯一一个让创业公司不被平台吞掉的终局，也是唯一一个符合用户长期利益的终局。</p>
+<p>三种情景不是互斥的。最可能的现实是：双入口（45%）为主，状态层（35%）作为底层协议存在，超级入口（20%）作为局部现象存在。</p></section><section class="chapter" id="p4-5"><h2>26. 十条可证伪预测</h2><p>以下每一条都给了时间点和证伪信号。两年后可以拿来打脸。</p>
+<ol>
+<li><strong>到 2027 年底，八家里至少三家会公开 D30，中位数低于 25%。</strong> 证伪：有两家公开 D30 且都高于 35%。</li>
+<li><strong>2027 年内，Muse 会收缩 Marketplace 或银行连接器（或两者），并上线逐项显式授权。</strong> 证伪：2027 年底两者都还在，且没有新的串号事故。</li>
+<li><strong>Today 会在 2027 年上半年上线全局推送开关。</strong> 证伪：2027 年 6 月仍无开关，且没有被监管点名。</li>
+<li><strong>灵光会在 2027 年进入支付宝首页（或与"阿宝"合并），否则月活难过 1000 万。</strong> 证伪：2027 年底 MAU 过 1000 万，且仍无支付宝入口。</li>
+<li><strong>Cue 会在 12 个月内从"助理 App"转向"身份 API / 企业版"。</strong> 证伪：2027 年底 Cue 仍以消费级 App 为主，且开放定价。</li>
+<li><strong>Dots 的企业收入占比会在 2028 年超过个人，或被并入 ChatGPT 成为一个"模式"。</strong> 证伪：2028 年个人订阅仍是主力，且 dots 保持独立品牌。</li>
+<li><strong>Town 会被收购，或 ARR 超过 2 亿美元——二选一。</strong> 证伪：2028 年底仍独立且 ARR 低于 5000 万美元。</li>
+<li><strong>Instinct 会遭遇一次入口级限制（WhatsApp/Apple/Google），并被迫上线自有 App。</strong> 证伪：2028 年底仍零 App，且四条管道都正常。</li>
+<li><strong>Grok Bot 付费周活 2027 年 5 月达 150 万，但额度会被再削一次或改成按任务计费。</strong> 证伪：付费周活停在 100 万以下，或额度反而放宽。</li>
+<li><strong>中国市场不会出现"通用生活 Agent 一家独大"，终局是"超级 App 内嵌 + 垂直专家 + 状态层"三分。</strong> 证伪：2028 年出现一个 DAU 过亿的独立通用生活 Agent。</li>
+</ol></section><section class="chapter" id="p4-6"><h2>27. 风险清单</h2><p><strong>安全与隐私。</strong> Muse 的串号、Instinct 的永久授权条款、Today 的默认勾选权限、灵光的"视为本人操作"——四件事指向同一个问题：Agent 的权限比它的判断力跑得快。这不是某一家的失误，是品类的结构性风险。</p>
+<p><strong>供给。</strong> 155 款 App 的墙、亚马逊的封禁、航空公司的条款——Agent 越能干，平台越警惕。2027 年最可能出现的行业事件，是一次"平台集体封堵 Agent"。</p>
+<p><strong>成本。</strong> 订阅价低于成本、用量随能力上升、没有消费上限——三件事叠加，意味着"卖得越多亏得越快"。2027 年最可能出现的财务事件，是一家头部 Agent 公司大幅提价或改计费方式。</p>
+<p><strong>监管。</strong> Cue 的 Meta 交易被发改委叫停，是 AI 领域第一例；欧盟把 Dots 挡在门外；美国对"Agent 代表用户签约"的责任归属还没有判例。监管不会阻止品类，但会决定谁能做。</p>
+<p><strong>组织。</strong> 14 人撑 100 亿美元估值、40 人撑 10 亿美元估值——极薄的团队带来极快的速度，也带来单点故障。2027 年最可能出现的组织事件，是一家明星 Agent 公司的核心团队出走。</p>
+<p><strong>叙事。</strong> "成熟度、商业价值和估值、热度不匹配"——齐俊元这句话，是整个行业最清醒的自我诊断。hype 会退潮，退潮之后留下的，是那些真正解决了留存与成本的公司。</p></section><section class="chapter" id="p4-7"><h2>28. 给三类人的建议</h2><p><strong>给创业者。</strong> 不要做通用入口。做一件"平台不愿意做、但用户每天都需要"的事——盯一件事（灵光）、代表一个人（Cue）、接管一个收件箱（Town）。通用入口的窗口在 2026 年底已经关了一半。</p>
+<p><strong>给投资人。</strong> 看三个数字，不看下载量——任务接受率、D30、单用户毛利。下载量是买来的，留存是挣来的，毛利是活下来的。</p>
+<p><strong>给大厂。</strong> 入口在你手里，但信任不在。你能让用户打开 App，不代表用户敢把邮箱交给你。Agent 的竞争，最后是授权设计的竞争。</p></section><section class="chapter" id="p4-8"><h2>29. 结语：像人不是功能，是约束</h2><p>八家产品里，最动人的一句话来自一位普通用户："用了一周的感受是 he cares about me。竟然有点感动。"</p>
+<p>最刺人的一句话也来自普通用户："测试期用过，感觉它知道的太多了，有点害怕。"</p>
+<p>两句话说的是同一件事：<strong>当 Agent 越像人，用户对它的期待就越像对人，对它的失误也就越像对背叛。</strong></p>
+<p>所以"像人"不是一个可以无限追求的功能，而是一个约束：你越像人，就越不能用"模型幻觉"来解释错误；你越像人，就越要承担"记得""守约""道歉"的义务；你越像人，就越需要一条清晰的"它不是人"的边界。</p>
+<p>这一代产品最缺的，不是更聪明的模型，是<strong>分寸</strong>：知道什么时候不说话，知道什么该问，知道错了怎么认，知道什么时候该把决定权还给人。</p>
+<p>八家公司里，谁先学会这件事，谁就先拿到下一轮的入场券。</p>
+<hr /></section></section><section class="chapter appendix" id="p4"><h1 class="appendix-h">附录</h1><section class="chapter" id="p4-1"><h2>A. 方法与材料</h2><p>本报告基于 <code>materials/</code> 原始材料库：9 个目录（8 个产品 + 1 个行业），<strong>346 条清单、315 份全文、321 个文件、约 733 万字符</strong>。</p>
+<p>每条材料都有编号（如 <code>today-001</code>）、原始 URL、发布日期、本地文件与 sha256；<code>materials/index.html</code> 可搜索，<code>materials/manifest-all.csv</code> 是全库清单。本报告引用的所有机构与日期，都能在其中找到原文。</p>
+<p>材料分三层：<strong>官方口径</strong>（博客、文档、条款、财报、系统卡）、<strong>第三方实测</strong>（The Verge、WIRED、NYT、极客公园、界面、TechCrunch 等）、<strong>第三方估算</strong>（德银、Sensor Tower、QuestMobile、Menlo 等）。凡未标注来源的数字，均来自对应产品章节；凡官方未披露的，一律写"未公开"。</p>
+<p>行业部分另有三张认知地图（学术 / 业界 / 用户），见 <code>materials/09-industry/README.md</code>。</p></section><section class="chapter" id="p4-2"><h2>B. 口径修正</h2><table>
+<thead>
+<tr>
+<th>流传的说法</th>
+<th>核对后的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Town 完成"10 亿美元的 B 轮"</td>
+<td>1.08 亿美元融资、10 亿美元投后估值，累计 1.81 亿美元</td>
+</tr>
+<tr>
+<td>Town "95% 批准后加护栏"</td>
+<td>方向相反：是<strong>撤除/放宽</strong>部分护栏</td>
+</tr>
+<tr>
+<td>Instinct 累计融资 3.5 亿美元</td>
+<td>C 轮后约 13.5 亿美元；3.42 亿是 B 轮时口径</td>
+</tr>
+<tr>
+<td>Manus 花 20 亿美元买回自己</td>
+<td>由腾讯牵头真格、HSG 等投资人以不低于 20 亿美元回购</td>
+</tr>
+<tr>
+<td>Cue 母公司估值 40 亿美元（10-08）</td>
+<td>40 亿美元出自彭博 2026-09-17 报道</td>
+</tr>
+<tr>
+<td>灵光"三日留存 21.2%"是 2.0 数据</td>
+<td>是 1.0 时期（2026-03）的三日留存</td>
+</tr>
+<tr>
+<td>Dots "Pro 500 美元/月"是 dot 的门槛</td>
+<td>首个 dot 含在 Pro 与 Business Premium 内，不额外收费</td>
+</tr>
+<tr>
+<td>Grok Bot 是 xAI 独立产品</td>
+<td>由 Cursor 团队造、SpaceXAI 品牌发、X 渠道推</td>
+</tr>
+</tbody>
+</table></section><section class="chapter" id="p4-3"><h2>C. 局限</h2><ol>
+<li><strong>无法亲手实测。</strong> 八个产品中多数有公开入口，但未逐一注册；体验结论主要来自第三方实测与用户原话。Cue 与 Instinct 仍处邀请制，无法进入。</li>
+<li><strong>留存与单位经济是黑箱。</strong> 除 Muse 与灵光有第三方留存外，其余六家的 D30、付费转化、单用户毛利均未公开。</li>
+<li><strong>中文语境的一手反馈稀薄。</strong> Instinct、Cue、Dots、Grok Bot 的用户反馈以英文社区为主。</li>
+<li><strong>信息截止 2026-11-24。</strong> 此后的版本、融资、事故不在覆盖范围内。</li>
+</ol></section><section class="chapter" id="p4-4"><h2>D. 版本</h2><p>v7 · 2026 年 11 月 24 日 · 基于 v1–v6 研究与 <code>materials/</code> 原始材料库重写。</p>
+<p>研究范围：Today AI、灵光、Muse、Grok Bot、Dots、Cue、Instinct、Town；行业侧覆盖学术、业界、用户与协议四条线。</p></section></section></main>
+</div></body></html>

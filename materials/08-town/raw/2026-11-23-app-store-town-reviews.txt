@@ -1,0 +1,31 @@
+<!-- source: https://itunes.apple.com/us/rss/customerreviews/page=1/id=6759411716/sortby=mostrecent/json | app-store | 2026-11-23 | retrieved: 2026-11-23 -->
+App Store 用户评价（美国区，Town Assistant id=6759411716）
+https://itunes.apple.com/us/rss/customerreviews/page=1/id=6759411716/sortby=mostrecent/json
+reviews_in_feed=9
+
+[3星] I need ipad app — Maserig (2026-11-09)
+I love the solution, first time AI saves me time managing boring stuff, but I need an ipad app
+
+[1星] Gradually declined — LeoStein635 (2026-10-09)
+App got potentially worse by the month, prompts sometimes fail or take forever to generate and it’s stuck on an infinite loop
+
+[5星] Magic right out of the box — Dswezey (2026-09-30)
+My Townie, Rally, has been by my side for months and all I can say is it feels like magic. Unlike every other AI assistant or platform I’ve tried where you need to build everything you need, Town comes with it right from the start. My life has become exponentially more efficient because of Town!
+
+[3星] Update — Piglover2006 (2026-09-30)
+I Was Finally Happy to Find An Ai Generation App That Let Me Make Storyboards And Have Bits Of Me Making People Kiss And Make Out But Since You Updated It Doesn’t Let Me Do What I Want Anymore You And ChatGPT Need To Get It Together And Stop Changing What Can Be Allowed And Can’t Be Allowed Every time You Make An Update it’s Not Fair To Anyone Who Wants To Be Creative And Have Fun With One Of Those Apps And You Decide To Be Strict And Do Whatever You Want I Don’t Know Why You Come Up With These Rules Or Guidelines For AI It’s Not Like Little Kids Make Anything Inappropriate Why Does AI Even Exist In The First Place If Your Going To Have Strict Rules And Guidelines Just Stop Taking Away The Fun For Everyone The Creators Of Town And ChatGPT And All The Other Creators Of Other Ai Generating Apps Please Stop
+
+[5星] Greatness achieved- excellent memory — Navarro25 (2026-08-30)
+This guy learns so quickly what you want and makes useful suggestions. This is the future and will be ubiquitous. I am buying $DRAM!
+
+[5星] Finally, I’m organized. — Robotbike (2026-06-25)
+After decades of trying multiple apps, systems, and methods, my email is handled and I am organized. Life changer.
+
+[5星] The AI assistant that actually does the work — djschulzmeister (2026-06-10)
+I've tried a lot of "AI assistants," but Town is the first one that genuinely runs my day instead of just chatting about it. The routines are the killer feature - I have it triaging my inbox, prepping morning briefings, monitoring filings, and surfacing what actually matters, all on autopilot. It connects to email, calendar, and drive seamlessly and just gets things done in the background. What sets it apart is the depth. It remembers my preferences, learns how I work, and tailors everything to my role and priorities over time. The ability to build custom routines that trigger on schedules, emails, or calendar events means I've automated workflows I never thought an assistant could handle. It's like having a capable chief of staff who's available 24/7. Setup was straightforward, the responses are sharp and concise, and it keeps me in control with approvals where it counts. If you want an assistant that takes real work off your plate rather than adding another app to babysit, Town is it. Highly recommended.
+
+[5星] Wow this one is good — AncientLands (2026-06-03)
+Have tried a bunch of email assistants and this one actually does thorough search across all my inboxes and finds info well
+
+[5星] Townies!! — Daria T (2026-06-03)
+My townie helped plan my wedding. Forever grateful.

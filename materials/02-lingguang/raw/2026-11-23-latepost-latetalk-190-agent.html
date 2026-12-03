@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta name="generator" content="Fireside 2.1">
+    <meta name="title" content="晚点聊 LateTalk 190: 对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么">
+    <title>晚点聊 LateTalk 190: 对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么</title>
+    <!--
+
+        ______________                   ______________
+        ___  ____/__(_)_____________________(_)_____  /____
+        __  /_   __  /__  ___/  _ \_  ___/_  /_  __  /_  _ \
+        _  __/   _  / _  /   /  __/(__  )_  / / /_/ / /  __/
+        /_/      /_/  /_/    \___//____/ /_/  \__,_/  \___/
+
+        Fireside v2.1
+
+-->
+    <link rel="canonical" href="https://podcast.latepost.com/190">
+    <meta name="description" content="“如果世界只剩一个前台，那是悲哀的”">
+    <meta name="author" content="晚点 LatePost">
+    <link rel="alternate" type="application/rss+xml" title="晚点聊 LateTalk — Podcast RSS" href="https://podcast.latepost.com/rss" />
+<link rel="alternate" type="application/feed+json" href="https://podcast.latepost.com/json" title="晚点聊 LateTalk — Podcast JSON Feed">
+
+    <link rel="shortcut icon" type="image/png" href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/favicon.png?v=7" />
+    <link rel="apple-touch-icon" type="image/png" href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/touch_icon_iphone.png?v=7" sizes="57x57" />
+    <link rel="apple-touch-icon" type="image/png" href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/touch_icon_iphone.png?v=7" sizes="114x114" />
+    <link rel="apple-touch-icon" type="image/png" href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/touch_icon_ipad.png?v=7" sizes="72x72" />
+    <link rel="apple-touch-icon" type="image/png" href="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/touch_icon_ipad.png?v=7" sizes="144x144" />
+
+      <link rel="stylesheet" href="https://a.fireside.fm/assets/v1/themes/classic-7908b13cee45cc6f1d9f521d2fb7e2e23bd4cef4a60a116746f0c603fb49cd88.css" media="all" data-turbolinks-track="true" />
+
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="HZPGAaCXgvvZeyPGP2yDUiAAC55Lg43ZYrSmFgiPBrM7NlZY5S9CMb7plqcduj4hPYmxXvY7KVR5Dv0eCXxyDQ" />
+    
+    
+    <script src="https://a.fireside.fm/assets/v1/sub-999087b5f3844cffa3534fe7a264d63eb0b1efd7385a6e6dfb7af68a44a56f5f.js" data-turbolinks-track="true"></script>
+    
+    
+
+      <meta property="og:title" content="对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么">
+<meta property="og:description" content="“如果世界只剩一个前台，那是悲哀的”">
+<meta property="og:url" content="https://podcast.latepost.com/190">
+<meta property="og:image" content="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/7/7bc6cc68-a934-4e3a-9f88-52564246590b/cover_medium.jpg?v=1">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="1400">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么 cover artwork">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="晚点聊 LateTalk">
+  <meta property="fb:app_id" content="373240746396508">
+  <meta property="og:audio" content="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3">
+<meta property="og:audio:secure_url" content="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+
+      <meta name="twitter:card" content="player">
+<meta name="twitter:title" content="晚点聊 LateTalk 190: 对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么">
+<meta name="twitter:description" content="“如果世界只剩一个前台，那是悲哀的”">
+<meta name="twitter:image" content="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/7/7bc6cc68-a934-4e3a-9f88-52564246590b/cover_medium.jpg?v=1">
+<meta name="twitter:image:alt" content="对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么 cover artwork">
+<meta name="twitter:url" content="https://podcast.latepost.com/190">
+<meta name="twitter:site" content="@firesidefm">
+  <meta name="twitter:player" content="https://player.fireside.fm/v3/ThYo7Csm+aCFhmpAj?accent=DC2626&amp;theme=light" />
+  <meta name="twitter:player:width" content="500" />
+  <meta name="twitter:player:height" content="200" />
+  <meta name="twitter:player:stream" content="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3" />
+  <meta name="twitter:player:stream:content_type" content="audio/mpeg" />
+
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastEpisode","name":"对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么","url":"https://podcast.latepost.com/190","description":"“如果世界只剩一个前台，那是悲哀的”","datePublished":"2026-11-23T09:00:00+08:00","duration":"PT1H52M1S","inLanguage":"zh-cn","image":"https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/7/7bc6cc68-a934-4e3a-9f88-52564246590b/cover_medium.jpg","associatedMedia":{"@type":"AudioObject","contentUrl":"https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3","encodingFormat":"audio/mpeg","duration":"PT1H52M1S"},"partOfSeries":{"@type":"PodcastSeries","name":"晚点聊 LateTalk","url":"https://podcast.latepost.com"}}</script>
+
+  </head>
+    <body>
+    <a class="skip-to-content" href="#main-content">Skip to content</a>
+    
+<div id="fb-root"></div>
+
+<header class="fixed-header">
+  <a class="fixed-header-logo" href="https://podcast.latepost.com">
+    <img id="cover-small" width="300" height="300" alt="晚点聊 LateTalk" src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/cover_small.jpg?v=7" />
+</a>  <div class="fixed-header-hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="fixed-header-nav">
+
+
+    <li><a href="/episodes">Episodes</a></li>
+
+      <li><a href="/hosts">Host</a></li>
+
+
+
+
+      <li><a href="/search">Search</a></li>
+
+
+
+      <li><a href="https://www.latepost.com/site/index">晚点 LatePost</a></li>
+
+    <li><a href="/subscribe">通过 RSS 订阅晚点聊 LateTalk</a></li>
+  </ul>
+</header>
+
+
+<main id="main-content" tabindex="-1">
+  
+
+
+<header class="hero large">
+  <div class="hero-background" style="background-image: url(https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/header.jpg?v=1)"></div>
+    <div class="hero-content ">
+        <h1>
+    对话蚂蚁灵光蔡伟：大厂首个「个人 Agent」，验证了什么
+  </h1>
+  <h6>
+      <span>
+        Episode 190
+      </span>
+      <span>·</span>
+      <span>
+        November 23rd, 2026
+      </span>
+      <span>·</span>
+    <span>
+      1 hr 52 mins
+    </span>
+  </h6>
+
+  </div>
+
+</header>
+
+
+
+
+  <div class="player-bar">
+    <!--
+      We serve the CDN url here to block Safari from auto-downloading
+      the MP3 file and creating potentially false downloads. Do not
+      direct-link this URL. Please use the download link instead.
+      When the user clicks Play, we send a request to our tracker to
+      record the one "true" play and update the play count.
+    -->
+    <audio id="audio_player" controls="controls" preload="none" width="100%" src="https://cdn.fireside.fm/file/fireside-audio-2024/podcasts/audio/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/episodes/7/7bc6cc68-a934-4e3a-9f88-52564246590b/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3"></audio>
+  </div>
+
+
+
+<nav class="links link-list-inline-row">
+  <ul>
+      <li><a class="btn btn--small" href="https://podcast.latepost.com/rss"><i class="fas fa-rss" aria-hidden="true"></i> RSS</a></li>
+      <li><a class="btn btn--small" href="https://open.spotify.com/show/5Bu94pX5FuOz0Rmo8lMord"><i class="fab fa-spotify" aria-hidden="true"></i> Spotify</a></li>
+      <li>
+    <a href="#share_modal" class="btn btn--small" data-modal><i class="fas fa-share-square fa-fw" aria-hidden="true"></i> Share</a>
+  </li>
+
+  </ul>
+</nav>
+
+
+<section class="split">
+  <div class="split-primary prose">
+    <header class="section-header">
+      <h3>
+        About this Episode
+      </h3>
+    </header>
+
+    <p><strong>「如果世界只剩一个前台，那是悲哀的。」</strong></p>
+
+<p>今年 9 月以来，Instinct、Muse 等 Personal Agent（个人 AI 助理）产品陆续爆火，一度被生产力主流淹没的 AI to C 领域再起变化。10 月 27 日，蚂蚁灵光 2.0 全量上线，给出新的明确定位：Personal Agent。</p>
+
+<p>但灵光不是一个新产品。2025 年 11 月 18 日，灵光 1.0 发布，将近一年后，它从之前很多人印象里的 Coding Agent 走到了 Personal Agent。</p>
+
+<p>“这是‘什么火做什么’吗？”我们的访谈直接从这个问题开始。</p>
+
+<p>蚂蚁集团副总裁、灵光产品负责人蔡伟描述了变化背后贯穿的线索：从 1.0 开始，灵光就明确面向 To C，想提升个人在工作和生活中的效率。做出一款国民级 To C 产品，也是蔡伟的执念之一。</p>
+
+<p>15 年前的 2011 年，在美国读博的蔡伟退学创业，开始第一次 AI To C 尝试：用视觉搜索匹配服装、鞋包等时尚品，类似后来淘宝推出的“拍立淘”，那时后来改变行业的 AlexNet 都还没有出现。</p>
+
+<p>公司被 Pinterest 收购后，蔡伟进入 Google，先后参与开发 Google Photos 和 Google Lens 两款拥有数亿用户的 AI 产品。</p>
+
+<p>此后，蔡伟回国、创业、投资。2024 年，他加入蚂蚁，在这一轮大模型革新和热潮中，他看到了一种做出 AI 大 C 端产品的新可能性。</p>
+
+<p>这期节目，蔡伟和我们一起回顾了今年春节以来，灵光团队对 2.0 升级的定义过程，他们在 6 个多月的开发过程中的坑和经验；我们也一起讨论了即将到来的更加激烈的竞争。</p>
+
+<p>从灵光发布以来的初步反馈中，蔡伟说，他更相信个人 Agent 未来会成为国民级的应用，虽然它不一定是我们现在看到的形态。</p>
+
+<p>但同时他也提到，个人 Agent 成为一个超级统一入口，所有目前存在的各种前端应用、超级 App 都会被颠覆乃至消失，也是小概率事件。</p>
+
+<p>这甚至是一种悲哀的未来，它背后是一套极致追求效率的假设。而这不是他设想中，AI 与人最好的相处方式。</p>
+
+<p><img src="https://s1.tuoguanyun.cn/autoupload/f/corys/20261123/LRNh/3840X2160/%E6%A8%AA%E7%89%88%E6%88%AA%E5%9B%BE_for_Shownotes.jpg/webp" alt=""></p>
+
+<p><strong>本期嘉宾：</strong>蔡伟，蚂蚁集团副总裁、蚂蚁灵光负责人<br>
+<strong>本期主播：</strong>程曼祺，《晚点 LatePost》科技报道负责人</p>
+
+<p><strong>时间线跳转：</strong><br>
+<strong>-产品定义：从 1.0 到 2.0 的变与不变</strong><br>
+01:12 to C 效率是一直的主线，Claude Code 与 OpenClaw 带来新启发<br>
+09:25 主动式是关键：真正的助理会持续跟进你关心的事情<br>
+14:40 春节到 4 月的两个判断：是独立产品还是 feature？模型能力到了吗？<br>
+19:46 半年开发的坑与经验：框架的弯路、定义“好”体验、安全与隐私底线<br>
+26:24 做好个人 Agent 的三个要素：智能、（服务）供给、安全可信<br>
+32:30 常驻 Agent 一定很贵吗？云主机方案的实际成本</p>
+
+<p><strong>-发布后的验证、</strong><strong>商业模式</strong><strong>和对现有互联网的冲击：“如果世界只剩一个前台，是悲哀的”</strong><br>
+37:40 Instinct 与 Muse 的启发：个人 Agent 不会只有一个入口，世界也不该只剩一个前台<br>
+48:39 独特产品表达：把“事项”而非对话作为基本单位<br>
+51:19 留存超预期，但被吐槽“打不透部门墙”，背后是服务供给问题<br>
+59:49 从一二线白领到更多元用户：个人 Agent 跨人群潜力的初步验证<br>
+01:02:30 商业模式的中美差异<br>
+01:10:16 在 AlexNet 之前开始创业→经历Google 两个数亿用户产品<br>
+01:24:53 大模型热潮后加入蚂蚁：做出大 C 端应用是“执念”</p>
+
+<p><strong>-今年春节大战的主题会是个人 Agent 吗？</strong><br>
+01:29:18 个人 Agent 的壁垒：上下文、迁移成本与服务生态<br>
+01:31:56 先发的窗口期有多长？<br>
+01:35:25 豆包手机是另一类个人 Agent<br>
+01:43:07 下一个里程碑：托管事项数再上一个数量级<br>
+01:47:14 从“帮你盯”到“帮你管”：AI 将承担更多责任</p>
+
+<p><strong>相关链接：</strong><br>
+<a href="https://mp.weixin.qq.com/s/lS0m51NO_R34RPU9Af1Emg" rel="nofollow noopener">《晚点 AI 季报：Muse 引爆个人助理，Astra 走进机器人，OpenAI 收入猛增》</a><br>
+183 期：<a href="https://www.xiaoyuzhoufm.com/episode/6abf021e238179133493798c" rel="nofollow noopener">与 Henry 的「AI 季报 26Q3」：Muse 引爆个人助理、Astra 进入机器人、OpenAI 收入猛增</a><br>
+130 期：<a href="https://www.xiaoyuzhoufm.com/episode/68a6546b7357a4b631fe8cd3" rel="nofollow noopener">手机 Agent 大幕拉开！从刚上线的 AutoGLM 2.0 聊起，大模型如何改造手机｜Agent #4</a><br>
+125 期：<a href="https://www.xiaoyuzhoufm.com/episode/687437ef3246f7333b55747a" rel="nofollow noopener">用 AI 复刻一个「我」，与心识宇宙陶芳波聊身份模型</a><br>
+110 期：<a href="https://www.xiaoyuzhoufm.com/episode/67fd8cafcc06f8ff48a73642" rel="nofollow noopener">与明势夏令聊 Agent 竞争：通用入口之战就要来，创业要做垂、做专｜Agent #2</a></p>
+
+<p><strong>附录：本期出现的产品、技术术语等</strong></p>
+
+<ul>
+<li>  <strong>蚂蚁百灵</strong><strong>大模型</strong>：蚂蚁集团自研的基础模型体系，也是灵光背后的模型底座。本期蔡伟提到，灵光团队与百灵团队从预训练、中期训练到后训练保持强耦合，以便围绕 Personal Agent 的工具调用、任务规划、效果、性能和成本共同优化。</li>
+<li>  <strong>Ling 系列：</strong>百灵旗下的通用大语言模型产品线，采用 MoE 架构，覆盖从轻量模型到万亿参数模型。代表模型包括 Ling-1T、Ling-2.6-1T，以及侧重真实任务效率和性价比的 Ling-3.x Flash 系列。</li>
+<li>  <strong>Ring 系列：</strong>百灵旗下的思考模型产品线，面向数学、推理和复杂问题求解。代表模型包括 Ring-1T、Ring-2.6-1T。</li>
+<li>  <strong>Ming 系列：</strong>百灵旗下的多模态模型产品线，覆盖文本、图像、音频和视频的理解与生成，包括图像生成、语音识别和语音合成等模型。</li>
+<li>  <strong>Agent Runtime：</strong>智能体的运行与调度层，负责决定何时调用什么工具、如何推进任务，以及如何响应时间、事件和状态变化。相比一次性问答，持续管理事项需要更复杂的任务状态、权限和触发机制。</li>
+<li>  <strong>云主机</strong><strong>（Cloud</strong> <strong>VM</strong><strong>）：</strong>运行在云端的虚拟计算环境，让 Personal Agent 在用户退出对话后仍能持续执行和调度任务。本期提到的“独立云主机”主要强调不同用户的任务与数据相互隔离，并不意味着每位用户独占一台物理服务器；底层计算资源仍可以采用资源池方式调度。</li>
+<li>  <strong>APASS：</strong>蚂蚁用于智能体授权与安全管理的体系。灵光 2.0 通过授权密钥与 Agent 分离托管等机制，让智能体执行任务时不直接接触用户密钥，用户也可以查看、调整或撤销授权。</li>
+</ul>
+
+<p><strong>小红书@<a href="https://www.xiaohongshu.com/user/profile/5dfa9e92000000000100626f?xsec_token=YBSKzbnOGWpnyJ5fxw_yafTdnAUIDw-EfCtqmFTkCIM2o=&amp;xsec_source=app_share&amp;xhsshare=CopyLink&amp;appuid=5dfa9e92000000000100626f&amp;apptime=1736682459&amp;share_id=331aecb9ca7941f498d81fb9c32ea810" rel="nofollow noopener">曼祺_火柴Q</a>即刻@<a href="https://okjk.co/FBoH1Q" rel="nofollow noopener">曼祺_火柴Q</a></strong></p>
+
+<p><img src="https://img.pagehost.cn/autoupload/heipn/20260902/CzNX/1412X292/11.png" alt=""></p>
+
+<p><strong>☆《晚点聊 LateTalk》建立「 播客听友群」啦！☆</strong></p>
+
+<p>欢迎关注科技、商业大公司动态和创业创新的小伙伴进群交流，第一时间收听新节目。<br>
+这里有更多互动，更多话题讨论。欢迎贡献选题 &amp; 推荐嘉宾。</p>
+
+<p>请先添加「晚点」小助手的微信号，<strong>备注：“晚点聊”</strong>，我们邀请您入群。</p>
+
+<p><img src="https://pic9.fukit.cn/autoupload/7qt2TZ8aBx6Rbe7VtyeHlpmesdO83n0jJRcmVXjsIsc/20260211/lsS9/998X396/IMG_0409.jpg" alt=""></p>
+
+<p><strong>关注公众号《晚点 LatePost》和《晚点对话》，阅读更多商业、科技文章：</strong></p>
+
+<p><img src="https://hv.z.wiki/autoupload/20250129/DqTi/1452X514/%E6%92%AD%E5%AE%A2%E7%BB%93%E5%B0%BE%E6%88%AA%E5%9B%BE.png" alt=""></p>
+
+
+    
+
+
+    
+
+
+
+  </div>
+
+  <aside class="split-secondary">
+      <header class="section-header">
+        <h3>
+          Episode Host
+        </h3>
+      </header>
+      <ul class="episode-hosts">
+          <li>
+            <a href="/hosts/manqi">
+              <img alt="" src="https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/1/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/hosts/2/2b0a5cb8-3589-411a-a83a-89dd7e6ca175/avatar_small.jpg?v=0" />
+              程曼祺 Manqi Cheng
+</a>          </li>
+      </ul>
+
+
+    <header class="section-header">
+      <h3>
+        Episode Details
+      </h3>
+    </header>
+    <div class="episode-details">
+        <p>
+          <i class="far fa-calendar-alt" aria-hidden="true"></i>
+          November 23rd, 2026
+        </p>
+      <p>
+        <i class="far fa-clock" aria-hidden="true"></i>
+        1 hr 52 mins 1 sec
+      </p>
+        <p>
+          <a id="timestamp_link" href="/190?t=0"><i class="fas fa-link" aria-hidden="true"></i> Link with Timestamp</a>
+        </p>
+        <p>
+          <a href="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3"><i class="fas fa-download" aria-hidden="true"></i> Download MP3 (105 MB)</a>
+        </p>
+    </div>
+  </aside>
+</section>
+
+
+  <nav class="episode-nav">
+      <a class="btn" href="/189">← Previous episode</a>
+      <a class="btn btn--disabled">
+        Next episode →
+</a>  </nav>
+</main>
+
+<footer class="footer">
+  <h5 class="footer-title">
+    <strong>
+      晚点聊 LateTalk
+    </strong>
+        by 北京晚达科技有限公司 is licensed under <a target="_blank" href="https://creativecommons.org/licenses/by-nc/4.0/">CC Attribution + NonCommercial (BY-NC)</a>
+  </h5>
+  <ul class="footer-nav">
+
+    <li><a href="/episodes">Episodes</a></li>
+
+      <li><a href="/hosts">Host</a></li>
+
+
+
+
+      <li><a href="/search">Search</a></li>
+
+
+
+      <li><a href="https://www.latepost.com/site/index">晚点 LatePost</a></li>
+
+    <li><a href="/subscribe">通过 RSS 订阅晚点聊 LateTalk</a></li>
+  </ul>
+</footer>
+
+
+<div id="share_modal" class="modal">
+  <header class="modal-header">
+    Share This Episode
+  </header>
+  <div class="modal-content">
+    <form action="#" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="dtqmgE-rzcO-Eiby6WxtnJbmREedXq32t2XtBOG15G6Hy2eS6pThxqmEs8lpddMY8prylPJwALGVINHGEk5YSw" autocomplete="off" />
+      <h5>Episode Link</h5>
+      <input type="text" name="share_url" id="share_url" value="https://podcast.latepost.com/190" />
+      <p>A direct link to this episode page.</p>
+
+      <h5>Embeddable Audio Player</h5>
+      <input type="text" name="embed" id="embed" value="&lt;iframe src=&quot;https://player.fireside.fm/v3/ThYo7Csm+aCFhmpAj?accent=DC2626&amp;theme=light&quot; title=&quot;Podcast Audio Player&quot; width=&quot;100%&quot; height=&quot;200&quot; frameborder=&quot;0&quot; scrolling=&quot;no&quot;&gt;&lt;/iframe&gt;" />
+      <p>Paste this code to embed an HTML5 audio player with controls.</p>
+      <h5>Download URL</h5>
+      <input type="text" name="share_url" id="download_url" value="https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3" />
+      <p>Useful if you want to create a direct download link, embed in your own player, post from another publishing engine, link to from Patreon, etc.'</p>
+</form>    <h5>Social Network Quick Links</h5>
+    <div class="modal-share">
+      <a class="twitter-share-button"
+        data-size="large"
+        data-url="https://podcast.latepost.com/190"
+        data-via="firesidefm"
+        href="https://twitter.com/intent/tweet?text=I%27m+listening+to+%E6%99%9A%E7%82%B9%E8%81%8A+LateTalk+190%3A+%E5%AF%B9%E8%AF%9D%E8%9A%82%E8%9A%81%E7%81%B5%E5%85%89%E8%94%A1%E4%BC%9F%EF%BC%9A%E5%A4%A7%E5%8E%82%E9%A6%96%E4%B8%AA%E3%80%8C%E4%B8%AA%E4%BA%BA+Agent%E3%80%8D%EF%BC%8C%E9%AA%8C%E8%AF%81%E4%BA%86%E4%BB%80%E4%B9%88">
+        Tweet</a>
+
+      <div class="fb-share-button"
+        data-href="https://podcast.latepost.com/190"
+        data-layout="button"
+        data-size="large">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  // Get the timecode (in seconds) from the URL
+  var seconds = getUrlParameter('t');
+
+  $(function() {
+    // Create a new instance of the MediaElement Player
+    $('#audio_player').mediaelementplayer({
+      audioHeight: 40,
+      startVolume: 1.0,
+      alwaysShowHours: true,
+      features: ['playpause','progress','current','|','duration','volume','speed'],
+      success: function(mediaElement, originalNode) {
+        mediaElement.addEventListener('loadedmetadata', function() {
+          // Player is ready
+          // Set the playhead based on URL parameters
+          if (parseInt(seconds) > 0) {
+            mediaElement.setCurrentTime(parseInt(seconds));
+          }
+        }, false);
+
+        // When the user actually presses play, send a request to Aphid to track
+        // the play and update the play-count in a more accurate fashion.
+        // This avoids the false-downloads that Safari generates on page-load.
+        var playcount = 0;
+        mediaElement.addEventListener('playing', function() {
+          if (playcount==0) {
+            jQuery.get("https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/7bc6cc68-a934-4e3a-9f88-52564246590b.mp3");
+            playcount += 1;
+          }
+        }, false);
+
+        // Listener to update the Link with Timecode URL
+        mediaElement.addEventListener('timeupdate', function(e) {
+          $("#timestamp_link").prop("href", "/190?t=" + parseInt(mediaElement.currentTime));
+        }, false);
+      }
+    });
+
+    // Activate modals
+    $('a[data-modal]').click(function(event) {
+      $(this).modal({
+        fadeDuration: 100,
+      });
+      return false;
+    });
+  });
+
+  // Twitter Share code
+  window.twttr = (function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0],
+      t = window.twttr || {};
+    if (d.getElementById(id)) return t;
+    js = d.createElement(s);
+    js.id = id;
+    js.src = "https://platform.twitter.com/widgets.js";
+    fjs.parentNode.insertBefore(js, fjs);
+
+    t._e = [];
+    t.ready = function(f) {
+      t._e.push(f);
+    };
+
+    return t;
+  }(document, "script", "twitter-wjs"));
+
+  // Facebook Share Code
+  (function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.7&appId=199922820059602";
+    fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));
+
+</script>
+
+    <footer class="site-footer">
+  <a title="Powered by Fireside" class="fireside-link" href="https://fireside.fm">
+    <img alt="" style="margin-bottom: .5em;" src="https://a.fireside.fm/assets/v1/logo/logo-256x256-cb70064014cf3a936afe95853012c1386e4be20a9e7ac677316e591a99fb2999.png" />
+    <span>Powered by Fireside</span>
+</a></footer>
+
+    
+  </body>
+</html>

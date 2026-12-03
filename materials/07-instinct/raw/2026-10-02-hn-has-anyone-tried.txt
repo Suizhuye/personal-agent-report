@@ -1,0 +1,15 @@
+<!-- source: https://news.ycombinator.com/item?id=49937498 | hn | 2026-10-02 | retrieved: 2026-11-23 -->
+# Has anyone tried Instinct's Personal Assistant?  (HN item 49937498, 2026-10-02, by Nik_26, points 1)
+https://news.ycombinator.com/item?id=49937498
+
+It’s currently private, but I recently got an invitation to try it. Admissions were paused, though, and I was added to the waitlist. Has anyone else tried it? What did you think?
+
+--- twitchard (2026-10-02):
+I used it to try and buy a gift for my mom and Capital One froze my credit card.
+
+I used it to try and work with my Obsidian and my GitHub but mostly I ran into snags with its permission model, basically there's no way for it to do anything useful here because it gets all weird about credentials.
+
+I did eventually use it to successfully make some purchases but mostly I think it has been more of a time suck than a time saver.
+
+  --- twitchard (2026-10-02):
+  although I'm unwilling to hook it ip to my main google account, I had it make its own. If you're willing to give it the keys to the kingdom maybe you get faster benefits.
