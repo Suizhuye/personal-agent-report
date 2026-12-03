@@ -1,0 +1,320 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Town · 产品深度档案 · Personal Agent 研究</title>
+<link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<div class="topbar"><a href="../index.html">首页</a><a href="../report.html">报告</a><a href="index.html">产品档案</a><a href="../materials/index.html">材料库</a><span class="crumb">DOSSIER 08 / 08</span></div>
+<header class="dhead">
+  <div class="eyebrow">PRODUCT DOSSIER · TOWN · 08</div>
+  <h1>Town：把邮箱当操作系统</h1>
+  <p class="lede">邮件/日历原生的个人工作助理：注册先交出邮箱，据此生成一份关于你的可编辑 wiki，再以一只可命名的动物 Townie 替你整理收件箱、起草回信、准备会议。</p>
+  <div class="stats"><div class="stat"><b>1.08 亿</b><span>B 轮融资（不是 10 亿）</span></div><div class="stat"><b>10 亿美元</b><span>投后估值</span></div><div class="stat"><b>30%</b><span>连接邮箱环节流失</span></div><div class="stat"><b>15%+</b><span>试用转付费</span></div><div class="stat"><b>$700+</b><span>付费用户年收入</span></div><div class="stat"><b>61 个</b><span>集成数</span></div></div>
+  <div class="verdict"><div class="k">判词</div><p>八家里最像「真产品」、也最像「用增长买时间」的一个——入口赌邮件赌对了，护城河还只是雏形，而最关键的动作至今停在审批按钮上。</p></div>
+</header>
+<nav class="sections"><a href="#s1">1. 一句话定位与判词</a><a href="#s2">2. 公司与下注的人</a><a href="#s3">3. 产品形态与完整路径</a><a href="#s4">4. 技术架构与模型策略</a><a href="#s5">5. 记忆与个性化</a><a href="#s6">6. 主动性与委派</a><a href="#s7">7. 执行与供给</a><a href="#s8">8. 商业模式与单位经济</a><a href="#s9">9. 体验实测与真实口碑</a><a href="#s10">10. 竞争与护城河</a><a href="#s11">11. 风险与争议</a><a href="#s12">12. 时间线与判词</a></nav>
+<article class="prose"><h2 id="s1">1. 一句话定位与判词</h2>
+<p>Town 是一个"邮件/日历原生"的个人工作助理。你注册后必须先交出邮箱和日历，否则不能用；它用你过去发过的邮件 infer 出你是谁、认识谁、怎么说话，生成一份可编辑的"关于你的 wiki"，然后以一只可命名、可选动物形象的 <strong>Townie</strong> 的身份，替你整理收件箱、起草回信、安排会议、准备会前简报、会后续写跟进。它不卖模型，卖的是"一个已经知道你全部上下文、并且会主动开口的同事"。</p>
+<p>判词：<strong>Town 是这一批 Personal Agent 里最像"真产品"的一个，也是最像"用增长买时间"的一个。</strong> 它把入口赌在邮件上——这是对的；它把护城河赌在"同事的 Agent 互相问话"上——这是聪明但尚未兑现的；它把最关键的动作（替你发一封邮件）交给了审批按钮——这是它今天全部天花板的来源。</p>
+<p>它给谁：不是给"愿意研究模型、折腾自动化"的重度 AI 玩家。Greze 说得直白：Town 想服务的是"会收消息、开会、安排时间，也会被各种零碎事务拖住"的普通人，以及一人公司——澳大利亚的水管工、染发师、独立记者（<a href="https://fortune.com/2026/06/03/towns-ai-assistants-andreessen-horowitz-forerunner-55-million/">Fortune, 2026-06-03</a>；<a href="https://arenamag.com/articles/the-ai-next-door">Arena Magazine, 2026-10-08</a>）。它替谁完成什么：替你把"记得"这件事接过去——会前记得准备、会后记得跟进、周一记得催那些你最后说话、对方没回的线程。</p>
+<p>这意味着，Town 卖的不是智能，是<strong>代记</strong>；它成不成，取决于你敢不敢把"记得"这件事真的交出去。</p>
+<h2 id="s2">2. 公司与下注的人</h2>
+<p>主体是旧金山的 Town.com, Inc.，2024 年下半年成立（Fortune 写"late 2024"，a16z 招聘页写 Founded 2024）。两位创始人：<strong>Jean-Denis Greze</strong>（公司内部头衔不是 CEO，是"mayor"/镇长，<a href="https://podscan.fm/podcasts/platformer/episodes/towns-ceo-on-the-self-organizing-company">Platformer, 2026-08-14</a>），Dropbox 工程总监出身，后在 Plaid 做了七年 CTO，亲历 Visa 收购 Plaid 被美国司法部拦下的全过程；<strong>Tony Vincent</strong>，Dropbox 设计负责人出身，后任 Google 应用 AI 产品总监，Greze 称他"既是世界级 PM，也是世界级设计师"（<a href="https://review.firstround.com/podcast/competing-with-openai-and-meta-for-your-inbox-jean-denis-greze-town-co-founder-ceo/">First Round In Depth, 2026-10-27</a>）。两人在 Dropbox 就是同事，主持这期播客的 Todd Jackson 也是当年 Dropbox 的产品同事。</p>
+<p>融资节奏是这条赛道里最陡的之一：</p>
+<table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>金额</th>
+<th>时间</th>
+<th>领投/参与</th>
+<th>估值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>种子</td>
+<td>1800 万美元</td>
+<td>2025 年（月份未披露）</td>
+<td>First Round 领投</td>
+<td>未披露</td>
+</tr>
+<tr>
+<td>A 轮</td>
+<td>5500 万美元</td>
+<td>2026-06-03</td>
+<td>a16z 领投；Forerunner、First Round、Alt Capital、Conviction</td>
+<td>未披露</td>
+</tr>
+<tr>
+<td>B 轮</td>
+<td>1.08 亿美元</td>
+<td>2026-10-19</td>
+<td>Forerunner + Menlo 联合领投；a16z、First Round、BTV、Precedent、Scribble、Serena、Sparked 及多位天使</td>
+<td>10 亿美元</td>
+</tr>
+</tbody>
+</table>
+<p>数据来源：A 轮为 Fortune 独家（2026-06-03）；B 轮为公司新闻稿（Business Insider 转载，2026-10-19），累计融资 1.81 亿美元（<a href="https://www.ic.work/article/ai-assistant-town-hits-unicorn-valuation-four-months-after-l">ic.work, 2026-10-20</a>）。<strong>这里必须纠正一个流传的口径：B 轮是"1.08 亿美元融资、10 亿美元估值"，不是"10 亿美元的 B 轮"。</strong> 本轮任务简报里"5500 万美元 A + 10 亿美元 B"的写法把融资额和估值混成了一件事，后续引用请以公司新闻稿为准。</p>
+<p>B 轮的交割过程本身有戏。2026-09-03 市场先传出 Town 要融约 9000 万美元，Index Ventures 因已投 Instinct（直接竞品）而退出；资本争抢把最终规模推高到 1.08 亿美元（ic.work 引 aventure.vc，2026-09-03）。团队规模：<a href="https://jobs.a16z.com/company/town">a16z 招聘页</a> 2026-09 显示"Under 40 employees"，16 个在招岗位，旧金山与纽约；<a href="https://www.ziprecruiter.com/c/Town.com/Job/Ios-Engineer/-in-San-Francisco,CA?jid=6784299f5255ab4e">ZipRecruiter</a> 上 iOS 工程师岗位写明 22.5 万–25 万美元、<strong>onsite 旧金山</strong>（2026-08-22）。也就是说，这是一支不到 40 人、全员坐班、在四个月里做出 10 亿美元估值的小队。</p>
+<p>组织上有一个细节值得记：Greze 把自己叫"镇长"，把产品叫"小镇"，把助理叫"镇民"（Townie）。名字来自 Tony Vincent 给两岁半孩子读的绘本《Busy, Busy Town》——"一个有身份、有社区的地方，但你在这里有自己的家"（Arena Magazine, 2026-10-08）。这不是品牌装饰，它直接决定了产品选择：一只动物、一个名字、一套语气，而不是一个模型选择器。</p>
+<p>这意味着，Town 的估值不是买它的模型能力，是买"一个不到 40 人的团队能在四个月里把邮件这件事做出付费转化"这件事本身。</p>
+<h2 id="s3">3. 产品形态与完整路径</h2>
+<p>Town 的第一次打开，是这一批产品里最"强硬"的。完整路径可以拆成十一步：</p>
+<p><strong>第一步，设时区，交出邮箱和日历。</strong> 不连接不能用。这不是引导页，是闸门。Fortune 的原话是"Users can't sign up without connecting their email and calendar"（2026-06-03）。代价被创始人量化过：约 30% 的新用户在这一步流失。Greze 的自我评价是："30%，你必须愿意承受这个损失。这有点像强制付费墙，只不过是数据连接而不是付款。"（20VC 访谈，极客公园/Founder Park 中文全译，2026-09-30）</p>
+<p><strong>第二步，五分钟内收到一份"传记"。</strong> 不是空白聊天框，是一份关于你的 dossier：你是谁、你认识谁、你在忙什么。Platformer 的记者写得更夸张："连上邮箱和日历大约 90 秒后，它给出了一份准得可怕的档案。"（Platformer, 2026-08-14）Fortune 的说法是"头五分钟先给你一份基于已知信息的人物传记，然后给出三到五件它现在就能替你做的事"。</p>
+<p><strong>第三步，给你的 Townie 取名字、选形象。</strong> 系统预设兔子、狐狸、水豚、猫头鹰、美西螈、袋熊等动物，可自定义性格与说话方式；Greze 自己那只是银狐 Ivy，"向我的早白发致敬"（Fortune）。中文实测者说它"看起来不像传统意义上的 AI 助手，更像一只电子宠物"，并指出联合创始人 Tony Vincent 借鉴了拓麻歌子（<a href="https://voice.newrank.cn/study/hot/AD17736F65CDDEB4">新榜/AI 资讯, 2026-07-27</a>）。</p>
+<p><strong>第四步，系统推荐三个预设 Routine。</strong> Auto-inbox（自动整理收件箱、打标签、协助排期、起草重要回信）、Morning Briefing（结合日程、邮件、兴趣话题生成每日早报，有播客版）、Meeting Briefing（会前整理背景）。一键开启，不用写 prompt。</p>
+<p><strong>第五步，进入主线程。</strong> Town 2.0（2026-09-30 改版）把界面改成消息应用的样子：日常小请求在主线程里说，大任务（研究一个市场、准备客户会议）另开 thread，后台继续跑（<a href="https://www.eesel.ai/blog/town-ai-review">eesel, 2026-10-07</a>）。首页还有 "Need to Know" 与 "Suggestions" 两块：前者是它认为你今天必须知道的，后者是它主动提议的动作。</p>
+<p><strong>第六步，Auto-inbox 跑一个五步循环。</strong> 判断发件人是不是已知联系人 → 打标签（新发件人、等待回复、需要处理、Newsletter、订单、旅行等）→ 需要时起草回复 → 从你所有已连接日历里提时间 → 可选归档。默认值很保守：草稿等你审、自动归档默认关、不在没问你的情况下敲定日历事件；缺信息时留 <code>[YOUR PREFERENCE: ...]</code> 占位符而不是猜（eesel 引 Town 文档，2026-10-07）。</p>
+<p><strong>第七步，把 Townie 抄进邮件线程（CC your Townie）。</strong> 这是它最像"同事"的一招：你在邮件里 CC 它，它跟着线程跟对方的助理来回协商，把时间定下来、把确认拟好；是否直接发出，取决于你的审批档位——这也是它口径最含糊的地方。Greze 说这个功能<strong>只推给新用户、没有给老用户</strong>——因为老用户已经学会了 agent-to-agent，不需要教；新用户需要被"演示"一次，才知道这东西能干什么（First Round, 2026-10-27）。</p>
+<p><strong>第八步，会议前中后。</strong> 会前 30 分钟收到简报：对方是谁、你们的邮件历史、建议谈什么；会中可用 iOS 录音转写；会后约一小时，它拉 transcript、更新对这个人的笔记、用你的语气起草 follow-up，并附一个待你点头的日历邀请（Arena Magazine 作者的三周实测）。</p>
+<p><strong>第九步，周扫"悬空的线头"。</strong> Loose-Ends Sweep 这类 Routine 每周一翻出"你最后说话、对方没回"的线程——提案、稿子、发票——把催稿预先写好。Arena 作者的原话是：草稿很少能直接用，她大多要改，"但它们是从无到有的起点，而且一半的价值是 motivational——一封预写好的催稿，把一件烦人的义务变成两分钟的编辑"。</p>
+<p><strong>第十步，审批。</strong> 聊天有三档权限：每次改动都问（默认）／安全动作自动放行（打标签、归档，对外沟通仍要批）／本次会话全自动。Routine 有三档模式：只读、需批准、自主，并可对单个工具做覆盖。手机 App 可以批。这是 Town 的信任架构，也是它的能力天花板。</p>
+<p><strong>第十一步，结果落回你原来的工具。</strong> 草稿躺在 Gmail/Outlook 的 Drafts 里，日历邀请进你的日历，Slack 消息进 Slack，文档导出到 Google Docs。Town 刻意不做邮件客户端——Greze 明确说"我们不认为自己是 email client，我们是从邮件里把事自动化出去"（First Round）。但同一个访谈里他也承认，有用户直接要求"那我为什么不能就在 Town 里回那七封信"，而他的反应是："如果明天我发现 75% 的用户想要这个，我 sure as heck 应该做。"</p>
+<p>为什么选邮件和日历？Greze 给的理由是产品经理式的，不是技术式的：<strong>这是能拿到的最小一份、又足以交付价值的数据。</strong> "如果我们做全知 Agent，销售动作就变成必须说服掌握所有系统的人把系统接进来——那是 enterprise sale，不是 PLG。最小的数据单位是什么？邮箱和日历。第三个才是你岗位的系统记录，招聘的 ATS、销售的 CRM。"（First Round）第二层理由更狠：全知 Agent 不可能知道你私人邮箱和私人日历里的事，"如果它知道，那公司里每个人都有权限；如果它给每个人不同人格，那还不如每人一个 Agent"。</p>
+<p>这意味着，Town 的交互不是"聊天框 + 工具"，而是"一份关于你的档案 + 一组持续运行的例行公事 + 一个审批收件箱"；它把助理从"问答"改成了"值班"。</p>
+<h2 id="s4">4. 技术架构与模型策略</h2>
+<p>Town 对外几乎不披露推理栈，能确认的只有几层：</p>
+<p><strong>耐久执行层。</strong> 2026-11-09 的 Temporal 案例研究给了最硬的数字：公开发布后使用量"一夜之间约 10 倍"，Temporal Actions 从约 1.5 亿/月涨到 <strong>15 亿/月</strong>；此前"延迟的简报、丢失的邮件处理"这类事故"基本消除"（CEO 口径）；日历重排逻辑在 Temporal 上约一天写完，Greze 估计自研系统要一个月（<a href="https://temporal.io/resources/case-studies/town">Temporal, 2026-11-09</a>）。这条信息量很大：Town 的可靠性问题不是模型问题，是工作流编排问题；一个"每天早上 8 点给一万人发生成简报"的系统，本质是一个分布式任务系统。</p>
+<p><strong>模型层：不是自研，是路由。</strong> Anthropic 是主要模型供应商（eesel 引 Town 的 model providers 页，2026-10-07）；语音用 OpenAI 的 GPT-Live（eesel 引 Town changelog）；图像、语音等任务按性价比在 Gemini、OpenAI、ElevenLabs 之间切换（Greze，极客公园 2026-09-30）。"大多数任务仍在用前沿模型"，邮件分类已经开始用前沿厂商的便宜小模型；开放权重模型还没有进入邮件分类（同上）。</p>
+<p><strong>"人格层锁定、推理层路由"——这是 Town 架构里最值得抄的一条。</strong> Greze 的原话："我们的技术栈里有一层负责用户界面的感觉与人格。在这一层，我很难任意路由，因为体验必须保持一致，不同模型家族很难做到。再往下，如果只是纯推理和智能，尤其不需要向用户展示太多推理轨迹时，就更适合针对任务选择最佳模型。"（极客公园，2026-09-30）他给了一个特别具体的例子：有用户真的提工单说，"三周前我已经给过明确指令，但我的短信 Agent 最近好像又开始频繁使用大写字母。"——换模型换出了人格断裂，用户是能感知的。</p>
+<p><strong>安全层：砍掉"致命三要素"的第三条腿。</strong> Town 的文档直接引 Simon Willison 的 "lethal trifecta"：私人数据 + 不可信输入（来信）+ 对外通信能力，三者同时具备就可能被一封恶意邮件指挥着把数据送出去。Town 的解法是<strong>不给自己对外发信的能力</strong>。Greze 在 2026-10 的公开访谈里说得很绝对："Town 不能给别人发邮件。它就是不能。它可以起草，放进你的收件箱，请你审，但它不能把邮件发给别人。"它也不浏览任意网页——"只去你给我们的地址，或者来自我们信任的搜索结果"（Arena Magazine, 2026-10-08）。这套设计还有一个配套：消息进入 harness 时被严格标注来源，靠 prompt 层抵抗注入；Greze 称早期对注入攻击的假设"今天基本不成立"，因为模型被大量 post-train 过（First Round）。</p>
+<p><strong>没有 VM、没有浏览器自动化。</strong> 这是 Town 与 Muse、Dots 的架构分水岭：后两者给你一台云电脑/浏览器，Town 给你一组受控的 API 工具与 61 个集成（eesel，2026-10-07），缺口用 MCP 补。代价是能力上限低；好处是攻击面小、可审计。</p>
+<p><strong>延迟与成本取舍。</strong> 官方没有公布端到端延迟。可确认的是成本压力真实存在：定价上线前的前五个月，有用户每月烧掉 2000–4000 美元算力，一位用户五个月花掉 2.6 万美元（Greze，极客公园）。Town 的做法不是优化成本，而是先要收入："当前限制公司成功的不是经济模型，所以我们把增长 PMF 放在理想成本之前。"（同上）</p>
+<p>这意味着，Town 的技术护城河不在模型，而在"把一件每天都要发生的事，做成一个不会漏、不会重、不会人格分裂的流水线"——这活儿不性感，但比调 prompt 难。</p>
+<h2 id="s5">5. 记忆与个性化</h2>
+<p>Town 的记忆不是"聊天历史"，是一份<strong>关于你的 wiki</strong>。官方文档的说法：wiki 存你的 profile、偏好、沟通风格、工作模式、目标与项目，<strong>每晚刷新</strong>；你可以逐行编辑、留评论、重写一整节，还有一个 Recent Updates 视图告诉你它改了什么；读、改、夜间维护都<strong>不消耗 credits</strong>（eesel 引 Town Wiki 文档，2026-10-07）。围绕 wiki 还有 Profile（角色、关键人物、写作风格）、Scheduling Preferences（工作时间、缓冲）、Skills（可复用的 playbook，它会自己判断何时调用）。</p>
+<p>按四层记忆框架拆：<strong>工作记忆</strong>是当前 thread 与 thread 里的文件；<strong>情景记忆</strong>是"上周和 Jamie 那通电话"这类事件，会后一小时自动落成笔记；<strong>语义记忆</strong>是 wiki 里"我是谁、我关心什么、我和谁是什么关系"；<strong>程序记忆</strong>是 Routine 与 Skill——"每周一扫悬空线程"这种行为被固化成了可执行物，而不是一段提示词。这是 Town 比多数竞品扎实的地方：它把"程序记忆"做成了产品的一等公民。</p>
+<p>记忆怎么影响行为？三步：先 infer（从你已发出的邮件里学语气与关系），再提议（"我注意到你每周都在催这类发票，要不要我固定做"），最后固化（你点头，它变成 Routine）。Greze 把"大量预处理"列为三大防御之一："甚至在用户提问之前，我们就会投入不少算力来构建用户的心智模型。"（极客公园）</p>
+<p>成本与时间口径要分开看。Platformer 说这份"关于你生活的私人 wiki"头两周生成，公司成本约 <strong>100 美元/用户</strong>（2026-08-14）。但"生成"不等于"有用"：第三方上手评测说，上下文模型需要 <strong>2–3 周</strong>的数据积累，助理才开始"有意义地好用"（<a href="https://www.readsignal.io/article/town-108m-series-b-per-employee-ai-assistant-enterprise-2026">readsignal, 2026-10-25</a>）。"90 秒给出吓人的档案"和"两周后才能干活"并不矛盾——前者是 infer 的快，后者是判断的准。</p>
+<p>可编辑性是这套记忆的信任支点。eesel 的评测说得很到位："任何'懂你'的助理，最吓人的地方不是它知道，而是你不知道它以为它知道。这里你能读、能改。"Greze 则把它上升成一个设计两难："藏太多，用户对输出没信心；露太多，你没省下多少时间；问太多，他们每次都说是。"（Arena Magazine）</p>
+<p>但记忆也是锁定的来源。第三方评测直说："学到的上下文不会跟着你迁移到别的工具，这构成实质性的锁定。"（<a href="https://www.saner.ai/blogs/town-review">Saner.AI, 2026-08-01</a>）这与 Greze 宣称的"数据是你的、你随时能搬走"（First Round）构成一对张力：<strong>wiki 可以导出，但"它对你的判断"没法导出。</strong> 官方文档写了取消订阅后"不删除任何东西，账户、历史、设置都保留，只是付费功能暂停"（<a href="https://www.town.com/docs/billing/cancellation-and-refunds">Town Docs, 2026-10-14</a>）——这既是友好，也意味着你的档案留在它那里。</p>
+<p>这意味着，Town 的记忆产品化程度是八家里最高的：它把"懂你"做成了一个可读、可改、每晚更新的文件；但也正因为它太好用，迁移成本被写进了产品结构里。</p>
+<h2 id="s6">6. 主动性与委派</h2>
+<p>按 L0 沉默／L1 直答／L2 提议／L3 后台执行四档拆，Town 的分布是明显偏 L2 的：</p>
+<ul>
+<li><strong>L0</strong>：几乎没有。它默认会说话——早报、会前简报、"我注意到…"的建议。唯一的 L0 是你不开 Routine 的时候。</li>
+<li><strong>L1</strong>：主线程问答，"给我看 Sarah 最近的邮件""明天日历上有什么"。</li>
+<li><strong>L2</strong>：主战场。"你的收件箱里大部分是自动通知，要不要我批量打标签""既然识别出了 Newsletter，要不要建一个每日摘要""这封信我拟好了，你审"。</li>
+<li><strong>L3</strong>：只在窄口径的 Routine 里成立——打标签、归档、生成简报、跑研究、更新 CRM、拒绝冷推销。凡是"对外沟通"的动作，默认都退回 L2。</li>
+</ul>
+<p>触发条件是三类：时间（每天 8 点、每周一）、事件（新邮件、会议开始前 30 分钟、会后 1 小时、webhook）、手动（CC 或 @）。中断机制是审批队列 + 手机推送。出错谁负责？产品层面的答案是"你批的，你负责"——这既是法律上的干净，也是体验上的甩锅。Town 没有对外公布过错率，只有第三方的一格评分：Cascade Insights 给"易用性 4.5/5、核心能力 3.5/5、使用成本 3/5"（ic.work 引述，2026-10-20）。</p>
+<p>最值得分析的是 <strong>95% 这个数字</strong>。First Round 那期播客的官方节目说明里写着一句："Why Town started rolling back its guardrails after users approved 95% of agent actions."（<a href="https://review.firstround.com/podcast/competing-with-openai-and-meta-for-your-inbox-jean-denis-greze-town-co-founder-ceo/">First Round In Depth 节目页, 2026-10-27</a>）请特别注意方向：是 <strong>rolling back（撤除/放宽）护栏</strong>，不是"收紧护栏"。任务简报里"95% 批准率后收护栏"的说法，如果理解成"收紧"，正好说反了。</p>
+<p>这个数字的方法论问题比数字本身重要。95% 的分母是什么？大概率是"进入审批队列的动作"，而不是"Agent 想做的所有事"。而进入队列的动作，本身已经被产品规则筛过一遍——只读的、打标签的、生成简报的，很多根本不进队列。于是 95% 是<strong>一个被预筛选过的批准率</strong>，它证明的是"当 Town 只提议它很有把握的事时，用户很少拒绝"，不能证明"Agent 的判断已经可信到可以放手"。Greze 在同一时期还强调，用户对助理的第三重要求是"不要让我显得蠢"——前两条是安全与隐私（Arena Magazine, 2026-10-08）。一个怕被弄得难看的用户，会倾向于批准，然后自己再复核一遍；这正好解释了"高批准率"与"低信任"为什么能同时存在。</p>
+<p>另一条被低估的设计：<strong>A2A 是"教"出来的，不是"放"出来的。</strong> Greze 说，agent-to-agent 功能上线后，只有约 10% 的用户自己发现了它；团队于是做了 CC your Townie，并且<strong>只给新用户</strong>，让新人在第一次排期时就"被演示"一遍。"产品的一部分，就是问自己：我有多少个地方可以把新功能端到用户面前，让他不用主动发现就能获得价值？"（First Round）这是一套很成熟的 onboarding 产品论，也暴露了一个事实：Town 的主动性有相当一部分是<strong>产品经理编排的主动性</strong>，不是模型自发的。</p>
+<p>这意味着，Town 今天卖的是"一个很会提议的助理"，不是"一个可以放手的代理"；95% 的批准率是这套模式的成绩单，不是它的毕业证。</p>
+<h2 id="s7">7. 执行与供给</h2>
+<p>能办成的事，按可靠度从高到低排：</p>
+<ol>
+<li><strong>收件箱整理</strong>：分类、打标签、归档、清理（有中文实测者用它清掉了 4700 封积压邮件，并建立了每日 Newsletter 摘要与播客早报）。</li>
+<li><strong>起草</strong>：回信、跟进、催稿、冷推销拒绝，草稿进 Drafts。</li>
+<li><strong>排期</strong>：从多个日历找空档、发邀请、CC 场景下与对方助理协商。</li>
+<li><strong>会议前后</strong>：简报、录音转写、行动项、follow-up。</li>
+<li><strong>研究</strong>：联系人 dossier、公司背景、竞品简报（Pro 每月 50 次人物研究，Power 150 次，Power Plus 无限）。</li>
+<li><strong>轻量写件</strong>：文档、Decks、表格，可导出 Google Docs。</li>
+<li><strong>系统写入</strong>：HubSpot/Salesforce 更新、Linear/Jira、Asana、Notion、Slack。</li>
+</ol>
+<p>供给面：官方 61 个集成，<strong>所有套餐（含 Free）都能用</strong>（eesel, 2026-10-07）；缺的用 MCP 自定义接入。这个"集成不设套餐墙"的选择很聪明——它把付费点放在"用量"而不是"能不能连"，降低了试用摩擦。</p>
+<p>办不成的事，同样清楚：</p>
+<ul>
+<li><strong>不能替你发邮件</strong>（至少 2026-10 的公开口径是"就是不能"）。所有对外沟通停在草稿。</li>
+<li><strong>不能操作电脑/浏览器</strong>。没有 VM，没有 computer use。</li>
+<li><strong>不能接管共享客服邮箱</strong>。Front 集成只能"给你起草"，每个同事各连各的账号，每次发送都要批；团队级的全自动队列不存在（eesel 的对比评测，2026-10-07）。</li>
+<li><strong>深度任务乏力</strong>。Cascade Insights 的评测说，重度用户反馈"在日常邮件汇总和早报之外，Town 在处理深度逻辑分析与财务核算时表现乏力，输出结论仍需人工逐项复核"（ic.work, 2026-10-20）。</li>
+<li><strong>上下文缺口只能靠"再连一个"补</strong>。Arena 作者三周实测里最诚实的一段：Tock 一直缺她工作电话的上下文，因为记录在 Fireflies 里，直到她把两个 AI 连起来才好；"Tock 知识里的每一个缺口，解法都一样：更多连接、更多权限。棘轮只朝一个方向转。"</li>
+</ul>
+<p>失败率没有官方数字。可确认的事故形态有三类：<strong>误判日历</strong>（Greze 自己承认，他主账号连了七个日历，Town 第一次把他的 on-call 日历读成"你这周一直忙"，其实他空着）；<strong>误报完成</strong>（iOS 1.34 版更新日志原文："Fixed voice repeating itself and falsely reporting tasks done"，2026-11-14，<a href="https://apps.apple.com/us/app/town-assistant/id6759411716">App Store</a>）；<strong>infer 失败</strong>（中文实测者的 Gmail 里没有足够职业信号，Townie 直接得不出结论）。</p>
+<p>必须人工兜底的清单：所有对外发送、所有破坏性操作、跨系统的一致性判断（比如"这个数对不对"）、以及"我到底要不要接这件事"的价值判断。</p>
+<p>这意味着，Town 的供给策略是"深而不广"——它把邮件这一条链路做穿了，但每往外扩一寸，都要靠再连一个系统、再要一次权限，边际信任成本递增。</p>
+<h2 id="s8">8. 商业模式与单位经济</h2>
+<p>定价是 credit 制，官方页面（2026-11 核对）如下：</p>
+<table>
+<thead>
+<tr>
+<th>档位</th>
+<th>年付（美元/月）</th>
+<th>月付</th>
+<th>每月 credits</th>
+<th>关键限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free</td>
+<td>0</td>
+<td>0</td>
+<td>30 条对话</td>
+<td>周报，1 个邮箱</td>
+</tr>
+<tr>
+<td>Starter</td>
+<td>15</td>
+<td>15</td>
+<td>1,250</td>
+<td>2 个自定义 Routine（每天最多一次），无超额</td>
+</tr>
+<tr>
+<td>Pro</td>
+<td>49</td>
+<td>59</td>
+<td>5,000</td>
+<td>无限 Routine、全触发器、Agent-to-Agent</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>99</td>
+<td>119</td>
+<td>12,000</td>
+<td>优先模型路由、更高并发</td>
+</tr>
+<tr>
+<td>Power Plus</td>
+<td>199</td>
+<td>239</td>
+<td>40,000</td>
+<td>无限人物研究、早期功能</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>59/席</td>
+<td>71/席</td>
+<td>6,000/席（池化）</td>
+<td>共享 Routine 与集成</td>
+</tr>
+<tr>
+<td>Team Plus</td>
+<td>149/席</td>
+<td>179/席</td>
+<td>18,000（池化）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>个人档位逐项核对自 town.com/pricing（2026-11-23）；团队档的席位价与 credits 来自 <a href="https://agenticindex.io/vendors/town">Agentic Index, 2026-10-28</a> 及 eesel 对官方定价页的转载——官方页面在抓取中未完整呈现团队档，此处标注为第三方转录。</p>
+<p>超额按 $0.03–0.044/credit 计（Saner 引官方，2026-08-01）。三个容易被忽略的条款：<strong>credits 每月清零、不结转；官方不退费；默认支出上限是 $0，额度一满 Routine 与对话直接停</strong>（<a href="https://www.usecarly.com/blog/town-ai-pricing/">usecarly, 2026-10-22</a>；eesel 日文版引官方文档）。另外，早期报道说"14 天 Pro 试用"，官方文档现在是 <strong>7 天或试用 credits 用完为止，先到先算</strong>（<a href="https://www.town.com/docs/billing/trials">Town Docs, 2026-10-29</a>）——以官方为准，早期媒体的 14 天已过期。</p>
+<p>数字口径必须逐条拆：</p>
+<ul>
+<li><strong>"试用转付费 &gt;15%"</strong>：Greze 在 20VC 说的，分母是走到试用的人。结合 30% 的连接流失，粗算全量注册用户的付费转化约 10.5%（15% × 70%）——这是我的算术，不是官方数字。</li>
+<li><strong>"每用户年收入 &gt;700 美元"</strong>：Greze 原话"现在 Town 每名用户每年收入超过 700 美元"（极客公园，2026-09-30）。注意是<strong>付费用户</strong>的年化收入，不是含免费用户的 ARPU。700 美元/年 ≈ 58 美元/月，正好落在 Pro 月付（59）附近，说明付费结构以 Pro 为主、少量 Power/Team 拉高。</li>
+<li><strong>"30% 流失"</strong>：是在<strong>连接这一步</strong>流失，不是"连接之后 30% 流失"。任务简报的表述需要修正——这个区别很大：前者是获客成本问题，后者是留存问题。</li>
+<li><strong>ARR</strong>：官方口径"公开发布数周内 ARR 冲上七位数美元"（ic.work 引官方，2026-10-20）；Menlo 的说法是"multi-million-dollar run rate within weeks of its June launch"（<a href="https://mindpattern.ai/f/30260">mindpattern 引 Menlo, 2026-10-19</a>）。</li>
+<li><strong>增长</strong>：付费客户自 7 月以来 4 倍，付费团队 9 倍（公司新闻稿，2026-10-19）。</li>
+<li><strong>留存</strong>：官方对 Fortune 说"接近 1 万用户，在至少建过一个自定义自动化的用户中，两个月留存 99%"（2026-06-03）。<strong>这是一个被挑选过的队列</strong>——"建过自动化的人"本来就是最投入的那批；Arena 在四个月后重复了同一个数字和同一个限定语，说明官方没有更新口径。</li>
+</ul>
+<p>估值与节奏是否合理？10 亿美元 / 七位数 ARR ≈ 100 倍出头；即便按 2000 万美元 ARR 算，也是 50 倍。这个倍数只能由"网络效应即将成立"来解释，不能由"SaaS 复购"解释。节奏上，从 A 轮到 B 轮只隔 4 个半月、估值翻数倍，且 B 轮比原计划（约 9000 万）超募 20%——这是典型的"资本抢筹"而非"业绩驱动"。</p>
+<p>单位经济的真实压力在成本侧。Greze 自己给了三个数：定价前五个月有用户月烧 2000–4000 美元；单用户五个月最高 2.6 万美元；公司今天的定价假设是"模型成本每 9–12 个月减半，18 个月后做到 20%–30% 毛利"（极客公园）。翻译一下：<strong>今天的毛利率大概率为负或极薄，盈利依赖未来两年的成本曲线。</strong> 15 美元档他自己承认"单位经济最差、补贴最多"，99 美元档"可能整体最赚钱"。</p>
+<p>谁在买？三层：一层是硅谷的 founder/VC/recruiter/sales（a16z 内部"像野火一样蔓延"，First Round 93% 的人在用——但这两家都是股东，属于"友好证词"）；二层是 SMB 到 mid-market 的销售、招聘、行政助理、Chief of Staff、HR、初级财务（Greze 说这些岗位"被 AI 轰炸了三年，但真正落到日常工作的很少"）；三层是没人预料到的一人公司——澳大利亚水管工一天 300 封邮件、染发师、独立记者（Fortune、Arena）。</p>
+<p>这意味着，Town 的商业模式本质是"高客单 + 配额制 + 成本外包给未来"；它今天卖得动，是因为买家买的不是效率，是"少记一件事"的安心感。</p>
+<h2 id="s9">9. 体验实测与真实口碑</h2>
+<p>先看好评，因为它们是具体的。Moin Nadeem 在 X 上写："我成了 Town 的 DAU，而且惊讶地发现它比 Claude 更有价值。我觉得 Town 是我能跟上收件箱的唯一原因。"（转引自 eesel, 2026-10-07）swyx 写的是传播方式："我把它带进公司，几周后震惊地发现它已经自己扩散到 Liam 和整个团队，我没有任何后续的推销或培训。"Arena 作者三周后的总结更细：她不再为电话会做准备（原来至少 10 分钟），把排期、后勤邮件、退订 unused subscription 的认知负担全交了出去，"工作像在打游戏，Town 处理后台机制"。</p>
+<p>再看差评，因为 brief 要求至少两条，而这里能给出五条，且都不是"黑稿"：</p>
+<p><strong>第一，入口本身就是筛子。</strong> 30% 的人在连接邮箱那一步走掉，这是创始人自己在播客里说的。一个产品主动放弃三成新用户，换来的是信号密度；但它同时把"不想交出工作邮箱的人"整体排除了——包括所有合规敏感行业的从业者。第三方评测的直接建议是："如果你所在的公司合规不允许连接工作邮箱和日历，跳过 Town。"（<a href="https://rightaichoice.com/tools/town">rightaichoice, 2026-11-08</a>）</p>
+<p><strong>第二，credits 是一笔算不清的账。</strong> "Town 不说一个任务要花多少 credit。credits 每月过期，而且 Town 不退费。"（usecarly, 2026-10-22）Saner 的评测把"定价透明度"打到 5.8/10，理由是"credit 表 + 超额计费让真实月成本难以预估"。Cascade Insights 则直接给"使用成本 3/5"，并记录"系统内置的 credits 额度极易触顶，持续续费带来显著的投入产出比焦虑"（ic.work, 2026-10-20）。</p>
+<p><strong>第三，桌面端有实打实的 bug。</strong> 一位总体好评的早期用户在 Product Hunt 说"Mac app 在编辑文档时有点 buggy"（转引自 Saner）。更硬的是官方自己的更新日志：iOS 1.34（2026-11-14）修的是"语音重复自己"和"<strong>错误地报告任务已完成</strong>"。后者不是 UI 瑕疵，是可靠性问题——一个会告诉你"已经办好了"其实没办好的助理，比一个说"我做不到"的助理危险得多。</p>
+<p><strong>第四，它会误读你的日历，而且你需要手动纠正。</strong> Greze 自己举的例子：主账号连了七个日历，Town 第一次的结论是"你一直很忙"——那个日历是 on-call 日历，他那周其实有空。"最后一公里的交付，就是一千个这样的判断。"（Arena Magazine）这句话既是辩护，也是招供：这类错误不会因为模型变强而自动消失，它需要产品一层层打补丁。</p>
+<p><strong>第五，公共评价基座极薄，且高度集中在利益相关方。</strong> Town 在 G2、Capterra、Reddit 上没有可查足迹，Trustpilot 页面是空的（eesel, 2026-10-07；Saner, 2026-08-01）。我用 <a href="https://hn.algolia.com/api/v1/search?query=town%20AI%20assistant%20email&amp;tags=story">Hacker News 的 Algolia 接口</a>检索 "town AI assistant email"，只返回 4 条不相关的结果——这家公司几乎没有开发者社区的公开讨论（检索时间 2026-11-23）。App Store 评分 4.54，但<strong>只有 26 个评分</strong>（<a href="https://itunes.apple.com/lookup?id=6759411716&amp;country=us">iTunes Lookup API, 2026-11-23</a>）。与此同时，最响亮的证词来自股东：First Round 93% 的员工在用，Menlo 在 6 月"把整家公司都搬上了 Town"。eesel 的评价很克制也很准："缺的是一个批评的声音。还没有人写出'用了三个月，这些地方让我烦'那种文章。"</p>
+<p>演示与日常的差别也在这里。发布会的 demo 是 CC your Townie 把会议定掉；日常是草稿要改、日历要纠、credits 要看、Mac 版要重启。Arena 作者三周记录里最动人的用例最不性感：每月自动检查 COBRA 医保通知、把保费记进报销表，只在异常时 ping 她。<strong>这才是日常</strong>——不是替你谈判，是替你记住。</p>
+<p>这意味着，Town 的口碑是"早期采用者的真诚喜爱 + 利益相关方的结构性吹捧 + 批评声音的缺席"三者的混合物；它现在最缺的不是赞美，是一篇用了三个月之后的抱怨。</p>
+<h2 id="s10">10. 竞争与护城河</h2>
+<p>直接竞品分三类，威胁度不同：</p>
+<p><strong>第一类，系统级入口：Microsoft Copilot 与 Google Gemini。</strong> 这是真正的天花板。微软 2026 年 7 月的 declarative agent manifest 1.8 已经加了 <code>EmailActions</code>（分类、监督式发送、删除、收件箱规则、自动回复、文件夹管理）与 <code>MeetingActions</code>（排期、找时间、时间洞察）（<a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new">Microsoft Learn, 2026-07</a>）。Google 那边，Gemini at Work 已经讲"持久执行 + 云端记忆 + 多 Agent 编排 + 作为同事的 coworker agent"（<a href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-at-work-2026">Google Cloud Blog, 2026-11</a>）。这两家的优势不是产品，是<strong>分发与原生数据权限</strong>：它们不需要你"授权邮箱"，它们就在邮箱里。ic.work 的判断很尖："微软 Copilot 正在把自动化流程直接写入 Windows 与 Office 套件，谷歌 Gemini 也在持续收编 Workspace 的操作入口。Town 不掌握底层大模型，其赖以生存的上下文记忆与跨端调度，正处于系统级供应商的射程之内。"（2026-10-20）</p>
+<p><strong>第二类，同代产品：Dots、Muse、Instinct、Grok Bot。</strong> Dots 是 OpenAI 在 2026-09-29 DevDay 发布的常驻助理，跑 GPT-6 Astra，有自己的云电脑和浏览器，连 4000+ 应用；同日 OpenAI 还发布了 500 美元/月的 Pro 500 档（<a href="https://www.digitaltoday.co.kr/en/view/109025/openai-launches-500-a-month-pro-500-plan-cuts-existing-pro-limits-in-half">DigitalToday, 2026-09-30</a>）。Dots 与 Town 的差别是"能力上限 vs 交付完成度"：Dots 能操作电脑，Town 只能调 API；但 Town 敢说自己"每天早上的简报不会漏"。Greze 对 Instinct 的判断是"产品能力可能类似，但 ICP 和变现方式不同"——Instinct 用全补贴免费获客，Town 从企业侧收钱（极客公园）。Instinct 在 2026-09 以 25 亿美元估值融资（Greze 在同一访谈中提及），是 Town 的 2.5 倍。</p>
+<p><strong>第三类，替代品：Claude/ChatGPT 直连 Gmail。</strong> 这是最容易被忽略、也最伤的一类。Greze 自己承认："10% 到 20% 的用户是硅谷人。他们试完产品说，哦我挺喜欢——但我可以直接把 Claude 接到我的邮箱做这件事。"他的反驳是："你把裸 Gmail 连接器接上模型、不加限制，十次里有一次它会直接起草并发送，而不只是起草。"（Arena Magazine）这个反驳成立，但它证明的是"工程完成度值钱"，不是"护城河值钱"。</p>
+<p>那护城河到底是什么？Greze 的答案是 <strong>Agent-to-Agent</strong>："品类最终的赢家会在 Agent 层拥有网络效应。你问自己的 Townie，它没答案，但某位同事的 Townie 知道，它就去问对方的 Agent，把答案带回来。一旦整个团队都在用，很难想象他们会迁移到别的产品。今天还没有人真正解决多用户协作的 AI，这可能才是最终的护城河。"（极客公园）</p>
+<p>这套论证有三个漏洞，必须点出来：</p>
+<ol>
+<li><strong>密度前提</strong>。A2A 的价值随"公司里用 Town 的人数"平方增长。一个 5 人团队里 2 人用，网络效应是负的（你要问的人不在）。所以它天然偏好"整队 adoption"，而 Town 的获客是 PLG 单点——这两件事在产品上是矛盾的。官方数据说付费团队 9 倍增长，但没披露"平均每队多少席"。这是我认为最该被追问、却没人问的数字。</li>
+<li><strong>权限前提</strong>。A2A 要成立，必须让 AI 决定"哪些信息可以在同事之间流动"。Greze 自己说得很清楚：销售团队内部互问 pipeline 没问题，1000 人公司里任何人问任何人的 Townie 就不行；"我们非常清楚我们是 SMB 到 mid-market 产品"，Fortune 100 "no way"（First Round）。也就是说，护城河的适用半径，正好等于"高信任小组织"这个细分市场。</li>
+<li><strong>可见性前提</strong>。A2A 藏在产品深处，只有 10% 的用户自己发现，还是 Pro 及以上的付费功能。一个要被"教"才会用、还要加钱才能用的网络效应，扩散速度注定慢于窗口期。</li>
+</ol>
+<p>Greze 对窗口期的估计，比任何外部评论都狠："过去你有两年时间建立网络效应和真正的护城河，现在我只有一个季度，运气好两个季度。"（First Round）同一场访谈里他又说："谈护城河多少是一种奢侈……今天没有任何产品已经拥有很深的 PMF。"（极客公园）——<strong>这两句话放在一起，就是 Town 护城河问题的完整答案：他知道护城河应该是什么，也知道现在还没有。</strong></p>
+<p>被谁偷袭最危险？不是 OpenAI（Dots 打的是"能力"，与 Town 的"完成度"错位），也不是 Muse（打的是消费场景）。最危险的是<strong>微软把 Copilot 的 EmailActions 默认打开、并捆进 M365 订阅</strong>——那一刻，Town 的 49 美元/月就要和一个"已经付过钱、不用授权、不额外收费"的功能竞争。</p>
+<p>这意味着，Town 的护城河目前是一个<strong>有理论、有雏形、缺密度</strong>的网络效应；它能否成立，取决于它能不能在巨头把"邮件助理"变成系统自带功能之前，先让足够多的整队人互相问起来。</p>
+<h2 id="s11">11. 风险与争议</h2>
+<p><strong>隐私边界：它读你全部邮件。</strong> 这是产品定义，不是副作用。官方的边界说法是：不把整个邮箱复制到服务器，按需调 Gmail API、拉到某个 thread 才分析、分析完 30 天删除；不用 Gmail/Calendar/Drive 数据训练模型；SOC 2 Type 2；CASA 评估；数据托管在 Convex 与 AWS（美国）；未声称 HIPAA 或 ISO 27001；自定义数据驻留仅 Enterprise（eesel, 2026-10-07；Arena Magazine）。Greze 的表述是"你不需要你不拥有的数据。我们不是广告公司，永远不转卖数据"。</p>
+<p>但"读全部邮件"这件事本身，就足以让一部分人和一部分公司说不。ic.work 的判断是："对于掌控核心数据的中大型政企而言，将组织通讯资产暴露给第三方 AI 中枢依然充满阻力。"（2026-10-20）这不是可以靠 SOC 2 证书解决的，是采购政治。</p>
+<p><strong>提示注入与"致命三要素"。</strong> Town 的解法是自断"对外发信"这条腿，这在安全上是聪明的，在产品上是自损的——它同时解决了风险和想象力。更麻烦的是，一旦它为了体验把"发信"放开（95% 批准率之后的"roll back guardrails"就是这个方向），三要素就重新凑齐。Arena 引了微软 Copilot 的 EchoLeak 零点击案例作为前车之鉴：一封精心构造的邮件就能让 Copilot 静默外泄企业数据。Town 现在赌的是"harness 标注 + 模型 post-train"能挡住；这个赌注没有第三方审计背书。</p>
+<p><strong>"AI 决定分享什么"的治理风险。</strong> Greze 公开主张：五年后你会信任 Agent 自己决定哪些数据可以分享给别人，不必逐次许可（极客公园）。他甚至用 Facebook 信息流做类比，说当年人们也觉得"AI 决定你看到什么"不可接受。这个类比很诚实，也很危险：信息流的后果是注意力被重新分配，Agent 分享的后果是<strong>薪酬、病史、并购</strong>这类信息被重新分配。Town 的缓解设计是"一切发生在人前、有审计轨迹"——"有人问老板的 AI 我团队薪资多少，AI 不会答，而且这个人大概会被开除，因为所有人都看得见"（First Round）。这套设计在 50 人公司成立，在 5000 人公司不成立，而后者才是 10 亿美元估值需要的市场。</p>
+<p><strong>计费与退款争议。</strong> credits 不结转、不退费、单任务成本不公开、默认 $0 上限会让服务直接停——这些条款单看都合理，合起来就是"账单不可预测"。对 CFO 来说，这是采购障碍；对个人用户来说，这是续费前的最后一脚刹车。另有操作层面的坑：部分非美国信用卡会失败（官方文档举例印度），结账时不支持 VAT 号（eesel 日文版引官方文档，2026-10-05）。</p>
+<p><strong>模型依赖的终局风险。</strong> Greze 自己把这个问题问得比谁都清楚："我真正担心的是一家公司最终有多大比例的工作负载必须留在前沿，是 10%、20% 还是 30%……前沿任务没有定价权。这就是 Cursor 后来遇到的问题：即便拥有巨大市场份额，用户也热爱你的产品，但如果你既要把 70% 的收入交给供应商，又要与供应商竞争，最终就会变得很困难。"（极客公园）Town 现在的答案是"大部分任务仍在前沿"。它没有自研基座，也没有把成本压下来的时间表，只有一条"18 个月后 20%–30% 毛利"的假设。</p>
+<p><strong>组织与估值风险。</strong> 不到 40 人、全员坐班、产品与设计由两位创始人主导、四个月估值翻数倍。这种结构执行力极强，单点依赖也极强；任何一位创始人离开，产品方向都会出现真空。10 亿美元估值对应的容错空间，比它现在的收入规模小得多。</p>
+<p>这意味着，Town 的风险不是"做不出来"，而是"做出来了但撞在三堵墙上"：合规墙（不能连邮箱）、成本墙（前沿模型没有定价权）、治理墙（大公司不敢让 AI 决定分享）。</p>
+<h2 id="s12">12. 时间线与判词</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>事件</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024 年下半年</td>
+<td>公司在旧金山成立，首产品是 AI 中小企业报税</td>
+<td>Fortune, 2026-06-03</td>
+</tr>
+<tr>
+<td>2025 年</td>
+<td>报税产品首年营收略低于 100 万美元，次年预测 250–300 万；种子轮 1800 万美元（First Round 领投，月份未披露）</td>
+<td><a href="https://m.thepaper.cn/newsDetail_forward_34293412">澎湃/至顶, 2026-10-21</a>；Arena, 2026-10-08</td>
+</tr>
+<tr>
+<td>2025-10 前后</td>
+<td>用一周决定关掉报税业务，转向"吸收工作周边的杂务"</td>
+<td>澎湃, 2026-10-21</td>
+</tr>
+<tr>
+<td>2026-03-05</td>
+<td>iOS App 上架（公开发布前）</td>
+<td>App Store 元数据</td>
+</tr>
+<tr>
+<td>2026-06-03</td>
+<td>公开发布 + 5500 万美元 A 轮（a16z 领投）</td>
+<td>Fortune, 2026-06-03</td>
+</tr>
+<tr>
+<td>2026-07</td>
+<td>用户数较 6 月初增长 4 倍，几乎全靠口碑</td>
+<td>新榜, 2026-07-27</td>
+</tr>
+<tr>
+<td>2026-08</td>
+<td>传以 10 亿美元估值融约 9000 万美元</td>
+<td>极客公园, 2026-09-30</td>
+</tr>
+<tr>
+<td>2026-09-03</td>
+<td>Index Ventures 因已投 Instinct 退出本轮</td>
+<td>ic.work 引 aventure.vc, 2026-10-20</td>
+</tr>
+<tr>
+<td>2026-09-30</td>
+<td>Town 2.0：消息式界面、thread、多人协作</td>
+<td>eesel, 2026-10-07</td>
+</tr>
+<tr>
+<td>2026-10-19</td>
+<td>1.08 亿美元 B 轮，估值 10 亿美元；付费客户 4 倍、付费团队 9 倍</td>
+<td>公司新闻稿</td>
+</tr>
+<tr>
+<td>2026-11-09</td>
+<td>Temporal 案例：月 15 亿次 Action，发布后一夜 10 倍</td>
+<td>Temporal</td>
+</tr>
+<tr>
+<td>2026-11-14</td>
+<td>iOS 1.34 修复"语音重复"与"错误报告任务完成"</td>
+<td>App Store</td>
+</tr>
+</tbody>
+</table>
+<p><strong>六个月判断（2027-05 前可证伪）</strong>：Town 会把"低风险对外发送"的默认权放开——至少在回复已知联系人的场景——因为 95% 批准率已经把"审批"变成了一种形式主义的仪式；如果六个月后它的默认设置仍然是"每封都批"，那说明 95% 这个数字背后的真实拒绝率被低估了，或者企业客户把审批当成了采购前提。同时我判断，届时有 A2A 实际使用行为的付费席位占比仍低于 30%。</p>
+<p><strong>两年判断（2028-11 前可证伪）</strong>：Town 最可能的结局不是独立长成入口，而是被前沿实验室或微软/谷歌之一买走——买的是那份"关于一个人的 wiki"和它的关系密度，而不是它的模型。如果两年后 Town 仍独立、且 ARR 超过 2 亿美元，我这个判断就错了。</p>
+<p><strong>如果只能记住一件事</strong>：Town 用 30% 的流失换来了 &gt;15% 的付费转化和 700 美元的年客单，证明了"强制交出邮箱"是一条能走通的商业化路径；但它也证明了这条路径的尽头是一个审批按钮——你越是把助理做得可靠，它就越像一台很好的草稿机。</p>
+<p><strong>如果明天它关停，用户会失去什么？</strong> 不是"一个 App"，是四样具体的东西：一份关于你的、每晚更新的 wiki（它知道你和谁是什么关系、你说话什么调子、你在忙哪三个项目，重建成同等质量大约要两周和 100 美元的公司成本）；一套已经调好的 Routine（早报、会前简报、周一催稿、每月 COBRA）；一个别人已经存进通讯录的 <code>@town.com</code> 地址；以及一张"同事的 Agent 可以互相问话"的网——最后这条最贵，因为它不是你的资产，是你们团队的资产，散了就没了。</p>
+<p>这也回答了那个判断产品真假的问题：<strong>一个产品越难被替代，用户失去的东西就越具体。</strong> Town 让人失去的东西已经足够具体了——具体到你会先算一遍"我重新教一个助理要多久"，然后决定再续一个月。</p>
+<p>这意味着，Town 已经跨过了"demo 好看"那道线，但还没跨过"关不掉"那道线；它现在的全部工作，就是在窗口关闭之前，把"我失去的那张网"变成真的。</p></article>
+<div class="dfoot"><span><a href="instinct.html">← Instinct</a></span><span><a href="md/08-town.md">下载 Markdown</a> · <a href="../materials/08-town/README.md">本产品材料清单</a></span><span></span></div>
+</div></body></html>
